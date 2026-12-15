@@ -1,4 +1,21 @@
 {
+ "rewrites": [
+  {
+   "source": "/",
+   "has": [
+    {
+     "type": "header",
+     "key": "accept-language",
+     "value": "(?i)^pt.*"
+    }
+   ],
+   "destination": "/pt/index.html"
+  },
+  {
+   "source": "/",
+   "destination": "/en/index.html"
+  }
+ ],
  "headers": [
   {
    "source": "/(.*)\\.(md|txt)",
@@ -6,6 +23,15 @@
     {
      "key": "Content-Type",
      "value": "text/markdown; charset=utf-8"
+    }
+   ]
+  },
+  {
+   "source": "/",
+   "headers": [
+    {
+     "key": "Vary",
+     "value": "Accept-Language"
     }
    ]
   }

@@ -1,5 +1,7 @@
 # Monte seu cérebro: Obsidian + Graphify
 
+🇺🇸 [English](BRAIN.md) · 🇧🇷 Português
+
 O "cérebro" é o que faz o Claude lembrar de você entre uma conversa e outra.
 Você não precisa explicar tudo de novo a cada conversa: ele consulta o cérebro antes de agir.
 

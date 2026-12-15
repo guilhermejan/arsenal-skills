@@ -1,5 +1,7 @@
 # Lições: o que funcionou
 
+🇺🇸 [English](LESSONS.md) · 🇧🇷 Português
+
 Só os acertos, depois de muita tentativa. Valem para quem está começando e para quem já usa todo dia.
 
 ## Segurança

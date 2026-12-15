@@ -1,5 +1,7 @@
 # Comece aqui (do zero)
 
+🇺🇸 [English](START-HERE.md) · 🇧🇷 Português
+
 Nunca usou nada disso? Este é o caminho completo. Leva uns 15 minutos.
 
 ## 1. O que é uma "skill"
