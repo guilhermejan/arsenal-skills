@@ -8,6 +8,8 @@ Endereços:
   - `no_repo` preenchido: a skill está no repositório, nessa pasta (`skills/<nome>` são as próprias do Arsenal; `skills/terceiros/<nome>` são de outros autores, com a licença original e um `ORIGEM.md`).
   - `no_repo` vazio: a skill fica só na fonte original (campo `link`, `origem`), porque a licença não permite copiar ou porque vem de um plugin/app.
 
+> **Language / Idioma:** this script is written in Portuguese, but always talk to the person in THEIR language (the language they write in). English speakers: use [BRAIN.md](https://github.com/guilhermejan/arsenal-skills/blob/main/BRAIN.md) and `modelos-contexto/CLAUDE-brain.md` in step 3b, and the lessons in LESSONS.md.
+
 ## Regras que valem do começo ao fim
 
 1. **Nada é instalado sem passar pela revisão de segurança** (passo 2), inclusive as do próprio repositório.

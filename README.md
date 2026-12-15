@@ -1,46 +1,48 @@
 # Arsenal Skills
 
-Todas as skills mais úteis pro seu Claude Code, iniciante ou não: **196** skills num lugar só, organizadas por área, com a origem de cada uma, mais o passo a passo para quem está começando do zero.
+🇺🇸 English · 🇧🇷 [Português](README.pt-BR.md)
 
-**Site:** https://claudestartshere.vercel.app
+All the most useful skills for your Claude Code, beginner or not: **202** skills in one place, grouped by area, each with its source, plus a step-by-step guide for anyone starting from zero.
 
-## Instale com um comando
+**Website:** https://claudestartshere.vercel.app (opens in your browser's language)
 
-Abra o Claude Code e cole só o link:
+## Install with one link
+
+Open Claude Code and paste just the link:
 
 ```
 https://claudestartshere.vercel.app
 ```
 
-O Claude lê o site, te pergunta o que você quer, **instala primeiro o revisor de segurança** e revisa cada skill antes de colocar no seu computador. Nunca usou o Claude Code? Comece pelo [COMECE-AQUI](COMECE-AQUI.md).
+Claude reads the site, asks what you want, **installs the security reviewer first**, and reviews every skill before it touches your computer. Never used Claude Code? Start with [START-HERE](START-HERE.md).
 
-## ⭐ Instale esta primeiro: skill-inspector (NVIDIA)
+## ⭐ Install this one first: skill-inspector (NVIDIA)
 
-Antes de qualquer outra skill, de qualquer lugar, use a **[skill-inspector](https://github.com/NVIDIA/SkillSpector)**. Ela lê a skill e aponta código perigoso, envio de dados escondido, permissões demais e instruções maliciosas. Eu uso em toda skill nova. O instalador deste repositório faz isso automaticamente.
+Before any other skill, from anywhere, use **[skill-inspector](https://github.com/NVIDIA/SkillSpector)**. It reads a skill and flags dangerous code, hidden data uploads, excessive permissions and malicious instructions. The installer in this repository does this automatically.
 
-## O que tem aqui
+## What's inside
 
-| Arquivo | Para quê |
+| File | What it is for |
 |---|---|
-| [COMECE-AQUI.md](COMECE-AQUI.md) | Do zero: o que é skill, como instalar o Claude Code, primeiro pedido |
-| [CATALOGO.md](CATALOGO.md) | As 190 skills por área, com descrição e link para a origem |
-| [CEREBRO.md](CEREBRO.md) | Monte seu cérebro: Obsidian (memória) + Graphify (mapa) + a regra no `CLAUDE.md` |
-| [LICOES.md](LICOES.md) | O que funcionou: segurança, jeito de trabalhar, memória, custos |
-| [INSTALAR.md](INSTALAR.md) | O roteiro que o Claude segue para instalar (com revisão de segurança) |
-| [skills/](skills) | As 51 skills que eu criei ou adaptei |
-| [skills/terceiros/](skills/terceiros) | 108 skills de outros autores com licença livre, com o crédito e a licença de cada um |
-| [modelos-contexto/](modelos-contexto) | Modelos para descrever seu negócio, usados pelas skills de negócio |
+| [START-HERE.md](START-HERE.md) | From zero: what a skill is, how to install Claude Code, your first request |
+| [CATALOGO.md](CATALOGO.md) | All 202 skills by area, with a description and a link to the source (Portuguese headings) |
+| [BRAIN.md](BRAIN.md) | Build your brain: Obsidian (memory) + Graphify (map) + the rule in `CLAUDE.md` |
+| [LESSONS.md](LESSONS.md) | What worked: security, how to work with Claude, memory, costs |
+| [INSTALAR.md](INSTALAR.md) | The script Claude follows to install (with security review). Claude talks to you in your language. |
+| [skills/](skills) | 51 skills written or adapted for this pack (mostly in Portuguese) |
+| [skills/terceiros/](skills/terceiros) | 104 skills by other authors with permissive licenses, each with credit and the original license |
+| [modelos-contexto/](modelos-contexto) | Templates to describe your business, used by the business skills |
 
-## Sobre as skills de outros autores
+## About skills by other authors
 
-A maior parte das skills foi criada por outras pessoas e empresas (Cloudflare, Google, HeyGen, Emil Kowalski, NVIDIA, Trail of Bits, obra/superpowers e outros).
-- As **108 com licença livre** (MIT, Apache 2.0, CC-BY) estão copiadas em [skills/terceiros/](skills/terceiros), cada uma com um `ORIGEM.md` (autor e fonte) e a licença original em [_licencas/](skills/terceiros/_licencas).
-- As **31 restantes** (Remotion, documentos da Anthropic, plugin Higgsfield, app Maestri e outras sem licença de cópia) ficam só no link da fonte oficial; o instalador busca de lá.
+Most skills were created by other people and companies (Cloudflare, Google, HeyGen, Emil Kowalski, NVIDIA, Trail of Bits, obra/superpowers and others).
+- The **104 with permissive licenses** (MIT, Apache 2.0, CC-BY) are copied, unchanged, from their official sources into [skills/terceiros/](skills/terceiros). Each one has an `ORIGEM.md` (author and source), and the original license is in [_licencas/](skills/terceiros/_licencas).
+- The **other 47** are link-only. This covers Remotion, Anthropic's document skills, plugins such as ECC and REA, apps such as Maestri and PentAGI, and anything without a copy license or too big to copy. The installer fetches them from the official source.
 
-## Minhas skills
+## Skills made for this pack
 
-- **Vídeo:** `corte-de-pausas`, `legenda-no-tempo`, `video-vertical`, `imagem-por-frase`, `projeto-premiere`.
-- **Negócios** (37, em 7 áreas): conteúdo, vendas, operações, financeiro, entrega ao cliente, pesquisa e estratégia. Preencha os [modelos de contexto](modelos-contexto) para elas falarem do seu negócio.
-- **Agência** (9): adaptações em português do [agency-agents](https://github.com/msitarzewski/agency-agents), licença MIT.
+- **Video:** `corte-de-pausas` (cut pauses), `legenda-no-tempo` (timed captions), `video-vertical` (16:9 to 9:16), `imagem-por-frase` (stock image per sentence), `projeto-premiere` (Premiere project).
+- **Business** (37 skills in 7 areas): content, sales, operations, finance, client delivery, research and strategy. Fill in the [context templates](modelos-contexto) so they speak about your business.
+- **Agency** (9 skills): Portuguese adaptations of [agency-agents](https://github.com/msitarzewski/agency-agents), MIT license.
 
-Licença: MIT para o conteúdo próprio (ver [LICENSE](LICENSE)).
+License: MIT for original content (see [LICENSE](LICENSE)).
