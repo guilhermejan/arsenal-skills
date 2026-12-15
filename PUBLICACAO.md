@@ -47,3 +47,15 @@ Aprovada pelo dono em 15/12/2026 ("Sim, publica").
   - o catálogo tem 196 skills, incluindo `stitch-skills`, `video-shotcraft`, `knowledge-work-plugins`, `obsidian-skills`, `marketingskills` e `ecc`;
   - o roteiro tem o passo 3b (cérebro);
   - nenhum dado pessoal na página.
+
+## Publicação 3 (15/12/2026): REA
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:** PRs #4 e #5 juntados na `main` (commit `19168f0`).
+- **Vercel:** site gerado a partir da `main` e publicado em https://claudestartshere.vercel.app.
+- **Conferido no ar:**
+  - o site responde 200;
+  - o catálogo tem 197 skills, com `rea` na categoria Segurança;
+  - o roteiro tem a orientação sobre o `rea-agents setup`;
+  - o topo mostra "as 197 skills mais úteis".
