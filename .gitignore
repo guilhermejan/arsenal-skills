@@ -1,0 +1,4 @@
+ferramentas/privadas.txt
+__pycache__/
+*.pyc
+.vercel/

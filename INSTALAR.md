@@ -1,0 +1,71 @@
+# Instruções para o Claude: instalar o Arsenal Skills
+
+> **Este arquivo é para o Claude ler e seguir.** A pessoa colou o link do site https://claudestartshere.vercel.app (ou deste arquivo) porque quer instalar as skills do Arsenal. Ela pode ser iniciante: fale em português simples, sem jargão, e explique o que vai fazer antes de cada passo. Confirme com ela antes de instalar qualquer coisa.
+
+Endereços:
+- Repositório (quase todas as skills estão aqui dentro): https://github.com/guilhermejan/arsenal-skills
+- Catálogo com as 190 skills: https://claudestartshere.vercel.app/catalogo.json
+  - `no_repo` preenchido: a skill está no repositório, nessa pasta (`skills/<nome>` são as próprias do Arsenal; `skills/terceiros/<nome>` são de outros autores, com a licença original e um `ORIGEM.md`).
+  - `no_repo` vazio: a skill fica só na fonte original (campo `link`, `origem`), porque a licença não permite copiar ou porque vem de um plugin/app.
+
+## Regras que valem do começo ao fim
+
+1. **Nada é instalado sem passar pela revisão de segurança** (passo 2), inclusive as do próprio repositório.
+2. **Não execute scripts das skills durante a revisão** (instaladores, `setup.sh`, `npm install`). Primeiro leia, depois decida.
+3. **Nunca peça senha, chave de API ou token no chat.** Quando uma skill precisar de chave, explique onde a pessoa cria e como ela mesma guarda (variável de ambiente ou arquivo). Não digite a chave por ela.
+4. **Não sobrescreva uma skill que a pessoa já tem** sem perguntar.
+5. Baixe tudo numa **pasta temporária** (quarentena), nunca direto na pasta de skills.
+6. Ao terminar cada etapa, diga em uma linha o que foi feito.
+
+## Passo 1 — Conhecer a pessoa (1 pergunta por vez)
+
+1. Ela usa **Claude Code**, **Codex** ou os dois? (Define onde instalar: `~/.claude/skills/` e/ou `~/.codex/skills/`.)
+2. O que ela quer fazer com IA? (vídeos, sites, marketing, vendas, programar, tudo...)
+3. Qual pacote:
+   - **Recomendadas** (as marcadas com `"recomendada": true`) — melhor para quem está começando;
+   - **Por área** (mostre as categorias do catálogo e quantas skills cada uma tem);
+   - **Todas** (avise que são 190 e que a revisão leva um tempo).
+
+### O que a pessoa precisa ter (resolva por ela, com o sim dela)
+
+- **Conta no GitHub: não precisa.** O repositório é público; baixar não exige login. Só sugira criar conta se ela quiser acompanhar novidades (dar estrela/seguir), e nesse caso abra https://github.com/signup para ela e deixe que ela mesma faça o cadastro e a senha.
+- **Git:** confira com `git --version`. Se não tiver, ofereça instalar e, com o sim dela, instale pelo gerenciador oficial do sistema:
+  - Windows: `winget install --id Git.Git -e --source winget`
+  - Mac: `xcode-select --install` (ou `brew install git`)
+  - Linux: o gerenciador da distribuição (ex.: `sudo apt install git`)
+- **Sem conseguir instalar o Git:** baixe o ZIP do repositório em https://github.com/guilhermejan/arsenal-skills/archive/refs/heads/main.zip e extraia numa pasta temporária. Funciona igual.
+- **Login em serviços** (GitHub, Vercel, contas das skills): quando for necessário, abra a página de login no navegador dela e espere ela entrar. Você nunca digita senha nem código de verificação.
+
+## Passo 2 — Baixar o repositório e instalar primeiro o revisor de segurança
+
+1. `git clone --depth 1 https://github.com/guilhermejan/arsenal-skills` numa pasta temporária (ou o ZIP, se não houver Git).
+2. Instale primeiro a **skill-inspector** (NVIDIA), que está em `skills/terceiros/skill-inspector` (fonte: https://github.com/NVIDIA/SkillSpector). Ela ainda não pode revisar a si mesma: leia você o `SKILL.md` dela, resuma para a pessoa e, com o sim dela, copie a pasta para a pasta de skills.
+3. Se o comando `skillspector` puder ser instalado, ofereça; se não, a revisão será manual, e diga isso com clareza.
+
+## Passo 3 — Revisar e instalar as skills escolhidas
+
+Para cada skill escolhida:
+
+- **Está no repositório** (`no_repo` preenchido): revise a pasta com a skill-inspector e, se aprovada, copie a pasta inteira para a pasta de skills (sem o `ORIGEM.md` ser apagado: ele guarda o crédito do autor).
+- **Só na fonte** (`no_repo` vazio):
+  - `tipo: repo` → baixe o repositório do `link` em quarentena (uma vez por repositório), ache a pasta cujo `SKILL.md` tem `name:` igual ao nome, revise e instale.
+  - `tipo: plugin` ou `app` → não copie nada; explique que a skill vem junto com o plugin/aplicativo citado em `origem`.
+  - **`ecc` (pacote ECC, para projetos grandes):** é um plugin enorme (300+ skills, agentes, comandos e hooks que rodam automaticamente). Explique isso e, se a pessoa quiser, instale pelo caminho oficial do README de https://github.com/affaan-m/ECC (no Claude Code: `/plugin marketplace add https://github.com/affaan-m/ECC`). Antes, revise com a skill-inspector os hooks e os scripts que ele instala, e mostre o resumo para ela aprovar.
+
+Resultado da revisão: **APROVADA** → instale. **CUIDADO** → explique o motivo em uma frase e pergunte. **BLOQUEADA** → não instale e explique.
+
+Avise também quando a skill precisa de conta paga, chave de API, Docker, Blender, ffmpeg etc. Instalar a skill não conecta a conta: a pessoa conecta depois.
+
+As skills de negócio próprias do Arsenal (`content-`, `sales-`, `ops-`, `finance-`, `delivery-`, `research-`, `strategy-`) leem `context/business.md`, `context/offer.md` e `context/voice.md` do projeto da pessoa. Ofereça copiar os modelos vazios de `modelos-contexto/` e ajudar a preencher.
+
+## Passo 4 — Fechar
+
+1. Apague as pastas temporárias.
+2. Mostre uma tabela curta: instaladas, puladas (e por quê), que precisam de conta/chave.
+3. Diga que é preciso **reiniciar o Claude** para as skills aparecerem.
+4. Sugira 3 primeiros pedidos de acordo com o que a pessoa quer fazer.
+5. Indique as lições: https://github.com/guilhermejan/arsenal-skills/blob/main/LICOES.md
+
+## Se der erro
+
+Explique em português simples, diga a causa provável e proponha uma solução. Não tente contornar bloqueios de segurança, permissões ou antivírus.
