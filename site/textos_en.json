@@ -282,5 +282,21 @@
  [
   "const LOC='pt-BR';const TEST='estrelas no GitHub em __ESTRELAS_DATA__';",
   "const LOC='en-US';const TEST='GitHub stars as of __ESTRELAS_DATA__';"
+ ],
+ [
+  "<h3><span class=\"ok\">✓</span> Skills deste repositório: verificadas</h3>",
+  "<h3><span class=\"ok\">✓</span> Skills in this repository: checked</h3>"
+ ],
+ [
+  "<p>As __NREPO__ skills guardadas no repositório (as próprias e as de outros autores, copiadas sem alteração da fonte oficial) foram verificadas em 15/12/2026 e <strong>não encontramos nada malicioso</strong>: nenhum envio escondido de arquivos ou senhas, nenhuma instrução escondida para enganar o Claude, nenhum código disfarçado.</p>",
+  "<p>The __NREPO__ skills stored in the repository (this pack's own and other authors', copied unchanged from the official source) were checked on 15 Dec 2026 and <strong>we found nothing malicious</strong>: no hidden sending of files or passwords, no hidden instructions to trick Claude, no disguised code.</p>"
+ ],
+ [
+  "<p class=\"vnote\">Bom saber, mesmo não sendo malicioso: a <code>media-use</code> manda estatísticas de uso para a HeyGen, e, se você entrar na conta HeyGen, vai junto o seu e-mail (para desligar: <code>DO_NOT_TRACK=1</code>). A <code>watch</code> instala o <code>uv</code> com o instalador oficial se você não tiver.</p>",
+  "<p class=\"vnote\">Good to know, though not malicious: <code>media-use</code> sends usage statistics to HeyGen, and if you sign in to HeyGen your email goes with them (to turn it off: <code>DO_NOT_TRACK=1</code>). <code>watch</code> installs <code>uv</code> with its official installer if you don't have it.</p>"
+ ],
+ [
+  "<p class=\"vnote\">As skills que ficam só no link da fonte não estão no repositório e podem mudar lá: o seu Claude revisa cada uma com a skill-inspector na hora de instalar. Nenhuma verificação é garantia absoluta, por isso a skill-inspector continua obrigatória. <a href=\"__REPO__/blob/main/VERIFICACAO.md\">Como verificamos</a>.</p>",
+  "<p class=\"vnote\">Skills that are link-only are not in the repository and can change at their source: your Claude reviews each one with skill-inspector at install time. No check is an absolute guarantee, which is why skill-inspector stays mandatory. <a href=\"__REPO__/blob/main/VERIFICACAO.md\">How we checked</a> (in Portuguese).</p>"
  ]
 ]
