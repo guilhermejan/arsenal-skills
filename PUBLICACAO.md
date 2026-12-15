@@ -128,3 +128,20 @@ Aprovada pelo dono em 15/12/2026 ("Sim, publica").
   - a página tem 4 etiquetas PAGO, e a versão em inglês mostra PAID;
   - ocasioes.md tem 3 "(pago)" e diz que o MiroFish é open source;
   - nenhum erro no console.
+
+## Publicação 9 (15/12/2026): estrelas do GitHub
+
+Aprovada pelo dono em 15/12/2026 ("ja publica, gostei").
+
+- **GitHub:** PR #15 juntada na `main` (commit `1c176ab`).
+- **Mudança:**
+  - cada skill mostra as estrelas do repositório de origem, com a estrela em amarelo;
+  - a lista vai da que tem mais estrelas para a que tem menos;
+  - os números vêm de `ferramentas/buscar_estrelas.py` e foram contados em 15/12/2026.
+
+## Publicação 10 (15/12/2026): sem a nota explicativa das estrelas
+
+Aprovada pelo dono em 15/12/2026 ("tira isso, ngm precisa saber").
+
+- **GitHub:** PR #16 juntada na `main` (commit `e3a94a9`). Tira só o parágrafo explicativo; as estrelas e a ordem continuam.
+- **Conferido no ar:** `/pt/` e `/en/` estão sem a nota, mas continuam com a ordenação por estrelas e a estrela amarela.
