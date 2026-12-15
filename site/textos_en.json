@@ -282,9 +282,5 @@
  [
   "const LOC='pt-BR';const TEST='estrelas no GitHub em __ESTRELAS_DATA__';",
   "const LOC='en-US';const TEST='GitHub stars as of __ESTRELAS_DATA__';"
- ],
- [
-  "<p class=\"hint\"><span class=\"ghs\">★</span> = estrelas no GitHub do repositório de origem (pessoas que favoritaram), em __ESTRELAS_DATA__. Várias skills do mesmo repositório mostram o mesmo número. A lista vai da que tem mais estrelas para a que tem menos.</p>",
-  "<p class=\"hint\"><span class=\"ghs\">★</span> = GitHub stars of the source repository (people who starred it), as of __ESTRELAS_DATA__. Skills from the same repository show the same number. The list goes from the most starred to the least.</p>"
  ]
 ]
