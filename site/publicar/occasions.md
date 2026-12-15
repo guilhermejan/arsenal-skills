@@ -43,10 +43,11 @@ Claude uses this guide to understand what the person does, recommend what is goo
 - `narrator`: Produces video-ready narration with a consistent voice.
 - `faceless-channel`: Produces a full narrated video for a faceless channel.
 - `hyperframes`: Makes videos and animations in HTML: captions, titles, transitions.
+- `doomscroll`: Shows what's worth seeing about a topic across social media, so you don't scroll.
 
 **Cheapest:** `youtube-agent-skill`, `watch`
 
-**Cost:** Free (no API key). AI voice narration may be paid.
+**Cost:** Free (no API key). AI voice narration may be paid. doomscroll costs cents per search.
 
 ## Launch or product promo video
 
@@ -129,10 +130,11 @@ Claude uses this guide to understand what the person does, recommend what is goo
 - `humanizer-pt-br`: Removes the AI feel from Portuguese texts.
 - `content-hook-writing`: Writes hooks (opening lines) that grab attention.
 - `upload-post`: Publishes and schedules posts on 15 social networks at once.
+- `doomscroll`: Shows what's worth seeing about a topic across social media, so you don't scroll.
 
 **Cheapest:** `instagram-marketing`, `humanizer-pt-br`
 
-**Cost:** Free; auto-posting to many networks (upload-post) has a paid plan.
+**Cost:** Free; auto-posting to many networks (upload-post) has a paid plan. doomscroll costs cents per search.
 
 ## Marketing and ads
 
@@ -244,10 +246,11 @@ Claude uses this guide to understand what the person does, recommend what is goo
 - `research-competitor-research`: Compares competitors using current sources.
 - `research-source-verification`: Checks claims against their original sources.
 - `mirofish`: Simulates scenarios with thousands of agents to forecast outcomes.
+- `doomscroll`: Shows what's worth seeing about a topic across social media, so you don't scroll.
 
 **Cheapest:** `research-market-scans`, `research-source-verification`
 
-**Cost:** Free; MiroFish uses model credits.
+**Cost:** Free; MiroFish and doomscroll use credits (cents per search for doomscroll).
 
 ## Memory: Claude remembering you
 

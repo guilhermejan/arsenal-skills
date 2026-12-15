@@ -1652,6 +1652,20 @@
   "no_repo": "skills/ops-workload-planning"
  },
  {
+  "nome": "doomscroll",
+  "categoria": "Pesquisa",
+  "descricao": "Rola X, TikTok, YouTube, Reddit, Hacker News e Product Hunt sobre um assunto nas últimas horas e devolve só os posts que valem a pena, agrupados por história, com links. Lembra o que já mostrou. Roda no treg (catálogo de ferramentas pago por chamada).",
+  "origem": "superdesigndev/treg",
+  "tipo": "app",
+  "recomendada": false,
+  "por_que": "Saber o que está bombando sobre um assunto sem rolar o feed. É pago por chamada (centavos por busca; o treg dá US$ 1 de crédito inicial) e precisa de conta no treg.to. O instalador oficial é curl | sh: leia antes. Licença Apache 2.0 com termos extras.",
+  "licenca": "Apache-2.0 + termos extras",
+  "link": "https://github.com/superdesigndev/treg/tree/main/skills/doomscroll",
+  "serve": "Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.",
+  "serve_en": "Shows what's worth seeing about a topic across social media, so you don't scroll.",
+  "no_repo": ""
+ },
+ {
   "nome": "mirofish",
   "categoria": "Pesquisa",
   "descricao": "Motor de \"inteligência de enxame\": cria milhares de agentes a partir de um material (notícia, relatório, rascunho de política) e simula como a situação evolui, gerando um relatório de previsão.",

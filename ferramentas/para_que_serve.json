@@ -834,5 +834,9 @@
  "youtube-skill": [
   "Envia vídeos e organiza playlists no YouTube pela API.",
   "Uploads videos and manages playlists on YouTube via the API."
+ ],
+ "doomscroll": [
+  "Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.",
+  "Shows what's worth seeing about a topic across social media, so you don't scroll."
  ]
 }
