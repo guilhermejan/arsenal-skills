@@ -274,5 +274,9 @@
  [
   "'. Busque, escolha uma área ou veja todas.'",
   "'. Search, pick an area or see them all.'"
+ ],
+ [
+  "const PAGO='pago';const TPAGO='Cobra para usar: créditos, API ou plano';",
+  "const PAGO='paid';const TPAGO='Costs money to use: credits, API or plan';"
  ]
 ]

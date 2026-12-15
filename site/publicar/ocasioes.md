@@ -43,7 +43,7 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `narrator`: Gera narração pronta para vídeo, com voz consistente.
 - `faceless-channel`: Produz vídeo narrado completo para canal sem rosto.
 - `hyperframes`: Faz vídeos e animações em HTML: legendas, títulos, transições.
-- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
+- `doomscroll` **(pago)**: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `youtube-agent-skill`, `watch`
 
@@ -130,7 +130,7 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `humanizer-pt-br`: Tira a cara de texto de IA de textos em português.
 - `content-hook-writing`: Escreve ganchos (as primeiras frases) que prendem atenção.
 - `upload-post`: Publica e agenda posts em 15 redes sociais de uma vez.
-- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
+- `doomscroll` **(pago)**: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `instagram-marketing`, `humanizer-pt-br`
 
@@ -217,9 +217,9 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 
 **Melhores:**
 - `VibeSec-Skill`: Escreve sites e apps evitando falhas de segurança comuns.
-- `find-security-vulnerabilities-in-code`: Acha falhas de segurança no código e prova cada uma.
+- `find-security-vulnerabilities-in-code` **(pago)**: Acha falhas de segurança no código e prova cada uma.
 - `differential-review`: Revisa a segurança das mudanças de código de um PR.
-- `pentagi`: Agentes de IA que testam a segurança do seu sistema (pentest).
+- `pentagi` **(pago)**: Agentes de IA que testam a segurança do seu sistema (pentest).
 
 **Mais barato:** `VibeSec-Skill`, `differential-review`
 
@@ -245,8 +245,8 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `research-market-scans`: Pesquisa um mercado com fontes datadas.
 - `research-competitor-research`: Compara concorrentes com fontes atuais.
 - `research-source-verification`: Confere se uma afirmação bate com a fonte original.
-- `mirofish`: Simula cenários com milhares de agentes para prever resultados.
-- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
+- `mirofish` **(pago)**: Simula cenários com milhares de agentes para prever resultados.
+- `doomscroll` **(pago)**: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `research-market-scans`, `research-source-verification`
 

@@ -9,7 +9,7 @@ out = os.path.join(R, 'site', 'publicar'); os.makedirs(out, exist_ok=True)
 oc = json.load(open(os.path.join(R, 'ocasioes.json'), encoding='utf-8'))
 def ocas(lang, serve):
     m = {x['nome']: x for x in c}
-    return [dict(id=o['id'], nome=o[lang][0], quem=o[lang][1], custo=o['custo'][0 if lang=='pt' else 1], melhor=[[n, m[n][serve]] for n in o['melhor']], barato=o['barato']) for o in oc]
+    return [dict(id=o['id'], nome=o[lang][0], quem=o[lang][1], custo=o['custo'][0 if lang=='pt' else 1], melhor=[[n, m[n][serve], bool(m[n].get('pago'))] for n in o['melhor']], barato=o['barato']) for o in oc]
 
 def pagina(html, dados, lang='pt'):
     html = html.replace('__OCAS__', json.dumps(ocas(lang, 'serve' if lang=='pt' else 'serve_en'), ensure_ascii=False).replace('</', '<\\/'))
