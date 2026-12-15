@@ -196,7 +196,7 @@
 
 | Skill | Para que serve | Origem |
 |---|---|---|
-| `doomscroll` | Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed. | [superdesigndev/treg](https://github.com/superdesigndev/treg/tree/main/skills/doomscroll) |
+| `doomscroll` **(pago)** | Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed. | [superdesigndev/treg](https://github.com/superdesigndev/treg/tree/main/skills/doomscroll) |
 | `mirofish` | Simula cenários com milhares de agentes para prever resultados. | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) |
 | `research-competitor-research` | Compara concorrentes com fontes atuais. | [própria](skills/research-competitor-research) |
 | `research-customer-language` | Extrai as palavras e objeções que seus clientes usam. | [própria](skills/research-customer-language) |

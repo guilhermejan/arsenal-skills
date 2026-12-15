@@ -386,8 +386,8 @@
    "differential-review"
   ],
   "custo": [
-   "Grátis; Strix e PentAGI gastam créditos de modelo. Só em sistemas seus ou com autorização.",
-   "Free; Strix and PentAGI use model credits. Only on your own systems or with permission."
+   "Grátis e open source. O PentAGI roda com modelo local (Ollama) ou com uma chave sua. Só em sistemas seus ou com autorização.",
+   "Free and open source. PentAGI runs with a local model (Ollama) or your own key. Only on your own systems or with permission."
   ]
  },
  {
@@ -434,8 +434,8 @@
    "research-source-verification"
   ],
   "custo": [
-   "Grátis; MiroFish e doomscroll gastam créditos (centavos por busca no doomscroll).",
-   "Free; MiroFish and doomscroll use credits (cents per search for doomscroll)."
+   "Grátis. O MiroFish é open source e roda com modelo local; o doomscroll é pago (centavos por busca).",
+   "Free. MiroFish is open source and runs with a local model; doomscroll is paid (cents per search)."
   ]
  },
  {

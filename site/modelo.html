@@ -77,6 +77,7 @@ h2 em{font-style:normal;color:var(--accent)}
 .oca .bar{font-size:.85rem;margin:0}
 .oca .bar b{color:var(--accent)}
 .more{margin-top:1rem;background:none;border:1px solid var(--accent);color:var(--accent);font:600 .95rem var(--body);padding:.7rem 1.2rem;cursor:pointer;width:100%}.more:hover{background:var(--accent);color:var(--bg)}
+.paid{display:inline-block;font:700 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--accent);padding:.05rem .4rem;margin-left:.35rem;vertical-align:middle;border-radius:2px}
 .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
 .rec{background:var(--bg);padding:1.3rem 1.2rem}
 .rec code{font:700 .95rem var(--mono);color:var(--paper)}
@@ -215,10 +216,12 @@ $('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#nav').classL
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=u=>/^https:\/\//.test(u)?esc(u):'#';
 const origem=x=>(x.tipo==='proprio'?`<a href="__REPO__/tree/main/${esc(x.link)}">própria</a>`:(x.link?`<a href="${url(x.link)}">${esc(x.origem)}</a>`:esc(x.origem)))+(x.no_repo?`<a class="badge" href="__REPO__/tree/main/${esc(x.no_repo)}">no repo</a>`:'');
+const PAGO='pago';const TPAGO='Cobra para usar: créditos, API ou plano';
+const pg=b=>b?` <span class="paid" title="${TPAGO}">${PAGO}</span>`:'';
 const OCAS=__OCAS__;
-$('#ocas').innerHTML=OCAS.map(o=>`<div class="oca"><h3>${esc(o.nome)}</h3><p class="quem">${esc(o.quem)}</p><ul>${o.melhor.map(([n,d])=>`<li><code>${esc(n)}</code> ${esc(d)}</li>`).join('')}</ul><p class="bar"><b>Mais barato:</b> ${o.barato.map(n=>`<code>${esc(n)}</code>`).join(' ')}<br>${esc(o.custo)}</p></div>`).join('');
+$('#ocas').innerHTML=OCAS.map(o=>`<div class="oca"><h3>${esc(o.nome)}</h3><p class="quem">${esc(o.quem)}</p><ul>${o.melhor.map(([n,d,p])=>`<li><code>${esc(n)}</code>${pg(p)} ${esc(d)}</li>`).join('')}</ul><p class="bar"><b>Mais barato:</b> ${o.barato.map(n=>`<code>${esc(n)}</code>${pg((DATA.find(x=>x.nome===n)||{}).pago)}`).join(' ')}<br>${esc(o.custo)}</p></div>`).join('');
 const TOP=['skill-inspector','find-skills','brainstorming','graphify','design-taste-frontend','hyperframes','marketingskills','youtube-agent-skill'];
-$('#recs').innerHTML=TOP.map(n=>DATA.find(x=>x.nome===n)).filter(Boolean).map(x=>`<div class="rec"><code>${esc(x.nome)}</code><p>${esc(x.serve||x.por_que)}</p>${x.link?`<a href="${x.tipo==='proprio'?'__REPO__/tree/main/'+esc(x.link):esc(x.link)}">${esc(x.origem)} →</a>`:''}</div>`).join('');
+$('#recs').innerHTML=TOP.map(n=>DATA.find(x=>x.nome===n)).filter(Boolean).map(x=>`<div class="rec"><code>${esc(x.nome)}</code>${pg(x.pago)}<p>${esc(x.serve||x.por_que)}</p>${x.link?`<a href="${x.tipo==='proprio'?'__REPO__/tree/main/'+esc(x.link):esc(x.link)}">${esc(x.origem)} →</a>`:''}</div>`).join('');
 const cats=[...new Set(DATA.map(x=>x.categoria))].sort((a,b)=>a.localeCompare(b,'pt'));
 let cat='';
 $('#chips').innerHTML=['Todas',...cats].map((c,i)=>`<button class="chip" type="button" data-c="${i?esc(c):''}" aria-pressed="${i===0}">${esc(c)}</button>`).join('');
@@ -227,7 +230,7 @@ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let all=false;
 function draw(){const q=norm($('#q').value.trim());const curto=!all&&!q&&!cat;const xs=DATA.filter(x=>(!cat||x.categoria===cat)&&(!q||norm(x.nome+' '+(x.serve||'')+' '+x.descricao+' '+x.categoria+' '+x.origem).includes(q))&&(!curto||x.recomendada));
 $('#more').hidden=!curto;
-$('#rows').innerHTML=xs.map(x=>`<tr><td>${x.recomendada?'<span class="star" title="Recomendada">★</span> ':''}${esc(x.nome)}</td><td class="d">${esc(x.por_que||x.serve||x.descricao)}</td><td class="o hide-m">${origem(x)}</td></tr>`).join('');
+$('#rows').innerHTML=xs.map(x=>`<tr><td>${x.recomendada?'<span class="star" title="Recomendada">★</span> ':''}${esc(x.nome)}${pg(x.pago)}</td><td class="d">${esc(x.por_que||x.serve||x.descricao)}</td><td class="o hide-m">${origem(x)}</td></tr>`).join('');
 $('#count').textContent=curto?xs.length+' recomendadas de '+DATA.length+'. Busque, escolha uma área ou veja todas.':xs.length+(xs.length===1?' skill':' skills');}
 $('#more').addEventListener('click',()=>{all=true;draw()});
 $('#q').addEventListener('input',draw);draw();
