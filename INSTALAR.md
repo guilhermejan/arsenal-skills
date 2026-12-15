@@ -4,7 +4,8 @@
 
 Endereços:
 - Repositório (quase todas as skills estão aqui dentro): https://github.com/guilhermejan/arsenal-skills
-- Catálogo com as 190 skills: https://claudestartshere.vercel.app/catalogo.json
+- Catálogo com todas as skills: https://claudestartshere.vercel.app/catalogo.json
+- Guia "o melhor e o mais barato para cada ocasião": https://claudestartshere.vercel.app/ocasioes.md (inglês: /occasions.md). Use-o para recomendar.
   - `no_repo` preenchido: a skill está no repositório, nessa pasta (`skills/<nome>` são as próprias do Arsenal; `skills/terceiros/<nome>` são de outros autores, com a licença original e um `ORIGEM.md`).
   - `no_repo` vazio: a skill fica só na fonte original (campo `link`, `origem`), porque a licença não permite copiar ou porque vem de um plugin/app.
 
@@ -23,10 +24,12 @@ Endereços:
 
 1. Ela usa **Claude Code**, **Codex** ou os dois? (Define onde instalar: `~/.claude/skills/` e/ou `~/.codex/skills/`.)
 2. O que ela quer fazer com IA? (vídeos, sites, marketing, vendas, programar, tudo...)
-3. Qual pacote:
+3. Com as respostas, abra o guia de ocasiões e diga, em poucas linhas, **quais ocasiões combinam com ela** e o que você recomenda em cada uma (o melhor e o mais barato, e quanto custa). Se ela fizer várias coisas, junte as ocasiões.
+4. Qual pacote:
+   - **Para o que ela faz** (as skills das ocasiões dela) — o padrão, recomendado;
    - **Recomendadas** (as marcadas com `"recomendada": true`) — melhor para quem está começando;
    - **Por área** (mostre as categorias do catálogo e quantas skills cada uma tem);
-   - **Todas** (avise que são 190 e que a revisão leva um tempo).
+   - **Todas** (diga quantas são pelo catálogo e avise que a revisão leva um tempo).
 
 ### O que a pessoa precisa ter (resolva por ela, com o sim dela)
 
@@ -69,6 +72,14 @@ Pergunte: "Quer que eu monte o seu cérebro (Obsidian + Graphify), para eu lembr
 2. Com a skill `graphify` instalada e revisada, instale o programa (`uv tool install graphifyy` ou `pipx install graphifyy`) e gere o primeiro mapa da pasta.
 3. Acrescente a regra de `modelos-contexto/CLAUDE-cerebro.md` (com o caminho dela) ao **começo** do `CLAUDE.md` global dela, sem apagar o que já existe. Mostre o texto antes de gravar.
 4. Crie a primeira nota com o que ela contou no passo 1 (o que quer fazer com IA).
+
+## Passo 3c — Regra "o melhor e o mais barato" (sempre ofereça)
+
+Explique em uma frase: "Vou deixar uma regra no seu Claude para ele sempre usar o melhor e o mais barato para cada coisa que você fizer, e perguntar quando tiver dúvida." Com o sim da pessoa:
+
+1. Baixe `modelos-contexto/CLAUDE-escolha.md` (em inglês: `CLAUDE-choice.md`).
+2. Acrescente o conteúdo ao final do `CLAUDE.md` global dela (`~/.claude/CLAUDE.md`; no Codex, `~/.codex/AGENTS.md`). Não apague nada que já estiver lá; se o arquivo não existir, crie.
+3. Se ela contou o que faz no passo 1, acrescente logo abaixo uma linha: `O que eu faço: <ocasiões dela>`.
 
 ## Passo 4 — Fechar
 

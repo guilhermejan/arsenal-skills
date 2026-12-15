@@ -44,7 +44,14 @@
   "screenshot-to-code": "Fast starting point: from a screen image to code. Use it as a base and refine it; do not copy another company's site.",
   "free-claude-code": "Use free models in Claude Code. Warning: it changes Claude's ANTHROPIC_BASE_URL, your prompts go to the chosen provider (do not use with client data) and the installer downloads and runs other installers. AGPL-3.0 license.",
   "pentagi": "An AI pentest team to test the security of YOUR website or app. Only use it on your own systems or with written permission. Needs Docker and a model API key.",
-  "rea": "To understand how an app, site or program works inside (yours or with permission). Install: npx rea-agents setup (needs Node.js; may install Ghidra/Hopper for binary analysis)."
+  "rea": "To understand how an app, site or program works inside (yours or with permission). Install: npx rea-agents setup (needs Node.js; may install Ghidra/Hopper for binary analysis).",
+  "ponytail": "Spends fewer tokens and writes less code when programming. It is always on (hooks in every conversation): enable it for code projects, not video/design. In Claude Code: /plugin marketplace add DietrichGebert/ponytail and /plugin install ponytail@ponytail",
+  "seo-god": "Free SEO for your website: audit, fixes, rankings and showing up in AI answers. Needs Docker. Install: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god",
+  "reverse-api-engineer": "Automate a website that has no API (yours or with permission). Skill: npx skills add kalil0321/reverse-api-engineer; tool: uv tool install reverse-api-engineer.",
+  "calculadora-rtc": "Calculate Brazil's tax-reform CBS/IBS with the official Receita Federal tool, for free. Runs locally (Java or Docker); good for systems that issue invoices.",
+  "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Needs Docker and a model API key (uses credits). AGPL-3.0 license.",
+  "youtube-agent-skill": "For YouTube creators: from script to title, thumbnail, Shorts and retention. Free, no key. In Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill and /plugin install youtube-agent",
+  "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat)."
  },
  "descricao": {
   "ecc": "Everything Claude Code: full package with 300+ skills, agents, commands and hooks for big projects. Installs as a plugin.",
@@ -74,6 +81,13 @@
   "openverse-api": "WordPress's open API to search and download 5M+ Creative Commons and public-domain audio files and images.",
   "screenshot-to-code": "Turns a screenshot, mockup, Figma design or screen recording into HTML/Tailwind, React or Vue code. Hosted at screenshottocode.com or local with an API key.",
   "free-claude-code": "Local proxy that lets Claude Code, Codex and others use models from 61 providers, many with free tiers (NVIDIA NIM, OpenRouter, local models).",
-  "pentagi": "Autonomous AI agents for penetration testing, self-hosted with Docker Compose, isolated in containers, with 10+ model providers."
+  "pentagi": "Autonomous AI agents for penetration testing, self-hosted with Docker Compose, isolated in containers, with 10+ model providers.",
+  "ponytail": "\"Lazy senior dev\" mode: forces the simplest, shortest solution that works (YAGNI, standard library first). The author measures -45% tokens and -26% cost.",
+  "seo-god": "SEO operator for your own site: audits and fixes it with OpenSEO, tracks rankings and Google Search Console, works to get cited by ChatGPT, and schedules it daily. Free path, no paid keys.",
+  "reverse-api-engineer": "Turns a website without an API into a typed API client (Python, TypeScript, Go and more): a browser does the task while it reads the real traffic.",
+  "calculadora-rtc": "Receita Federal's official calculator for Brazil's consumption tax reform (CBS, IBS, Selective Tax, LC 214/2025), regular regime: a local REST API that calculates, queries official tables and builds/validates the invoice XML.",
+  "mirofish": "Swarm-intelligence engine: creates thousands of agents from source material (news, reports, policy drafts) and simulates how things unfold, producing a forecast report.",
+  "youtube-agent-skill": "11 skills to run a YouTube channel: scripts off 21 hook formulas, title and thumbnail as one pairing, edits from the transcript, chapters, Shorts, SEO, retention, comments, upload plan and what is going viral in your niche. No API key.",
+  "youtube-skill": "Manages YouTube through the official API: uploads videos, organizes playlists, searches and exports lists. Needs Google Cloud OAuth credentials."
  }
 }
