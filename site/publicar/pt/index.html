@@ -68,6 +68,7 @@ h2 em{font-style:normal;color:var(--accent)}
 .guard-card strong{display:block;font-family:var(--display);font-size:clamp(1.6rem,3vw,2.2rem);margin:.5rem 0 .8rem}
 .guard-card ul{padding-left:1.1rem;color:var(--muted)}
 .guard-card li{margin:.3rem 0}
+.verif{margin-top:2.6rem;border:1px solid var(--line);border-left:3px solid var(--ok);padding:1.4rem 1.6rem;background:var(--ink)}.verif h3{font-size:1.1rem;margin-bottom:.6rem}.verif .ok{color:var(--ok)}.verif p{margin:.5rem 0}.verif strong{color:var(--ok)}.verif .vnote{color:var(--muted);font-size:.92rem}
 .ocas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
 .oca{background:var(--bg);padding:1.3rem 1.3rem 1.4rem}
 .oca h3{font-size:1.05rem;margin:0 0 .3rem}
@@ -163,6 +164,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="guard-card"><small>Recomendação nº 1</small><strong>skill-inspector · NVIDIA</strong>
 <ul><li>Lê a skill inteira antes de instalar</li><li>Aponta código perigoso e envio de dados escondido</li><li>Dá o veredito: aprovada, cuidado ou bloqueada</li></ul>
 <a class="copy" style="display:inline-block;margin-top:1.2rem;text-decoration:none" href="https://github.com/NVIDIA/SkillSpector">Ver no GitHub</a></div>
+</div>
+<div class="wrap verif">
+<h3><span class="ok">✓</span> Skills deste repositório: verificadas</h3>
+<p>As 154 skills guardadas no repositório (as próprias e as de outros autores, copiadas sem alteração da fonte oficial) foram verificadas e <strong>não encontramos nada malicioso</strong>: nenhum envio escondido de arquivos ou senhas, nenhuma instrução escondida para enganar o Claude, nenhum código disfarçado.</p>
+<p class="vnote">Bom saber, mesmo não sendo malicioso: a <code>media-use</code> manda estatísticas de uso para a HeyGen, e, se você entrar na conta HeyGen, vai junto o seu e-mail (para desligar: <code>DO_NOT_TRACK=1</code>). A <code>watch</code> instala o <code>uv</code> com o instalador oficial se você não tiver.</p>
+<p class="vnote">As skills que ficam só no link da fonte não estão no repositório e podem mudar lá: o seu Claude revisa cada uma com a skill-inspector na hora de instalar. Nenhuma verificação é garantia absoluta, por isso a skill-inspector continua obrigatória. <a href="https://github.com/guilhermejan/arsenal-skills/blob/main/VERIFICACAO.md">Como verificamos</a>.</p>
 </div></section>
 
 <section id="recomendadas"><div class="wrap">
