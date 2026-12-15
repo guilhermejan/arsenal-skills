@@ -50,6 +50,7 @@ Para cada skill escolhida:
 - **Só na fonte** (`no_repo` vazio):
   - `tipo: repo` → baixe o repositório do `link` em quarentena (uma vez por repositório), ache a pasta cujo `SKILL.md` tem `name:` igual ao nome, revise e instale.
   - `tipo: plugin` ou `app` → não copie nada; explique que a skill vem junto com o plugin/aplicativo citado em `origem`.
+  - **`rea` (engenharia reversa):** plugin com servidor MCP local e instalador próprio (`npx rea-agents setup`), que pode baixar ferramentas de análise (Ghidra, Hopper). Explique isso, revise o plugin com a skill-inspector e só rode o instalador com o sim da pessoa. Lembre que é para analisar software dela ou com autorização.
   - **`ecc` (pacote ECC, para projetos grandes):** é um plugin enorme (300+ skills, agentes, comandos e hooks que rodam automaticamente). Explique isso e, se a pessoa quiser, instale pelo caminho oficial do README de https://github.com/affaan-m/ECC (no Claude Code: `/plugin marketplace add https://github.com/affaan-m/ECC`). Antes, revise com a skill-inspector os hooks e os scripts que ele instala, e mostre o resumo para ela aprovar.
 
 Resultado da revisão: **APROVADA** → instale. **CUIDADO** → explique o motivo em uma frase e pergunte. **BLOQUEADA** → não instale e explique.

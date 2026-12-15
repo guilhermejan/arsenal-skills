@@ -1430,6 +1430,17 @@
   "licenca": "Apache-2.0"
  },
  {
+  "nome": "rea",
+  "categoria": "Segurança",
+  "descricao": "Reverse Engineer Anything: engenharia reversa com agentes, do comportamento de um app até binários nativos, apps Electron/JavaScript, Android e firmware. Plugin com servidor MCP local.",
+  "origem": "morluto/rea",
+  "tipo": "plugin",
+  "link": "https://github.com/morluto/rea",
+  "recomendada": false,
+  "por_que": "Para entender por dentro um app, site ou programa (seu ou com autorização). Instale: npx rea-agents setup (precisa do Node.js; pode instalar Ghidra/Hopper para análise de binários).",
+  "licenca": "MIT"
+ },
+ {
   "nome": "agents-sdk",
   "categoria": "Sites, nuvem e deploy",
   "descricao": "Build, debug, or review Cloudflare Agents SDK applications using the agents package.",

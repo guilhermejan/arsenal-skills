@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-196 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
+197 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
 
 ## ⭐ Recomendadas
 
@@ -213,7 +213,7 @@
 | `writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | [obra/superpowers](https://github.com/obra/superpowers) |
 | `writing-skills` | Use when creating new skills, editing existing skills, or verifying skills work before deployment | [obra/superpowers](https://github.com/obra/superpowers) |
 
-## Segurança (5)
+## Segurança (6)
 
 | Skill | Descrição | Origem |
 |---|---|---|
@@ -221,6 +221,7 @@
 | `differential-review` | Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers,… | [trailofbits/skills](https://github.com/trailofbits/skills) |
 | `find-security-vulnerabilities-in-code` | Find security vulnerabilities in a codebase or repository with Strix — a white-box AI security review that reads your source, reasons about the actual data flow and… | [usestrix/strix](https://github.com/usestrix/strix) |
 | `fix-security-vulnerabilities-with-strix` | Fix security vulnerabilities found by a Strix pentest (open-source CLI or app.strix.ai cloud) — triage by severity, patch the root cause rather than the symptom, and re-run… | [usestrix/strix](https://github.com/usestrix/strix) |
+| `rea` | Reverse Engineer Anything: engenharia reversa com agentes, do comportamento de um app até binários nativos, apps Electron/JavaScript, Android e firmware. Plugin com servidor… | [morluto/rea](https://github.com/morluto/rea) |
 | `skill-inspector` | Review AI agent skills before installation using NVIDIA SkillSpector and source-aware semantic review. Use when asked whether a skill or downloaded skill folder is safe,… | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
 
 ## Sites, nuvem e deploy (19)
