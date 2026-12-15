@@ -31,14 +31,14 @@ Before any other skill, from anywhere, use **[skill-inspector](https://github.co
 | [LESSONS.md](LESSONS.md) | What worked: security, how to work with Claude, memory, costs |
 | [INSTALAR.md](INSTALAR.md) | The script Claude follows to install (with security review). Claude talks to you in your language. |
 | [skills/](skills) | 51 skills written or adapted for this pack (mostly in Portuguese) |
-| [skills/terceiros/](skills/terceiros) | 104 skills by other authors with permissive licenses, each with credit and the original license |
+| [skills/terceiros/](skills/terceiros) | 103 skills by other authors with permissive licenses, each with credit and the original license |
 | [modelos-contexto/](modelos-contexto) | Templates to describe your business, used by the business skills |
 
 ## About skills by other authors
 
 Most skills were created by other people and companies (Cloudflare, Google, HeyGen, Emil Kowalski, NVIDIA, Trail of Bits, obra/superpowers and others).
-- The **104 with permissive licenses** (MIT, Apache 2.0, CC-BY) are copied, unchanged, from their official sources into [skills/terceiros/](skills/terceiros). Each one has an `ORIGEM.md` (author and source), and the original license is in [_licencas/](skills/terceiros/_licencas).
-- The **other 54** are link-only. This covers Remotion, Anthropic's document skills, plugins such as ECC and REA, apps such as Maestri and PentAGI, and anything without a copy license or too big to copy. The installer fetches them from the official source.
+- The **103 with permissive licenses** (MIT, Apache 2.0, CC-BY) are copied, unchanged, from their official sources into [skills/terceiros/](skills/terceiros). Each one has an `ORIGEM.md` (author and source), and the original license is in [_licencas/](skills/terceiros/_licencas).
+- The **other 55** are link-only. This covers Remotion, Anthropic's document skills, plugins such as ECC and REA, apps such as Maestri and PentAGI, and anything without a copy license or too big to copy. The installer fetches them from the official source.
 
 ## Skills made for this pack
 

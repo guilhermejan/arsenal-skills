@@ -8,10 +8,6 @@
   "<a class=\"lang\" href=\"/pt/\" hreflang=\"pt-BR\" lang=\"pt-BR\">PT</a>"
  ],
  [
-  "Cole este link no seu Claude e ele instala, com revisão de segurança, as skills mais úteis pro seu Claude Code, iniciante ou não. Instruções para o Claude: leia https://claudestartshere.vercel.app/instalar.md.",
-  "Paste this link into your Claude and it installs, with a security review, the most useful skills for your Claude Code, beginner or not. Instructions for Claude: read https://claudestartshere.vercel.app/instalar.md."
- ],
- [
   "<a href=\"#como\">Como funciona</a><a href=\"#seguranca\">Segurança</a><a href=\"#ocasioes\">Ocasiões</a><a href=\"#catalogo\">Catálogo</a><a href=\"#cerebro\">Cérebro</a><a href=\"#licoes\">Lições</a>",
   "<a href=\"#como\">How it works</a><a href=\"#seguranca\">Security</a><a href=\"#ocasioes\">Occasions</a><a href=\"#catalogo\">Catalog</a><a href=\"#cerebro\">Brain</a><a href=\"#licoes\">Lessons</a>"
  ],
@@ -36,8 +32,8 @@
   "Prefer sending the script directly? Paste <code>claudestartshere.vercel.app/instalar.md</code>. Don't have Claude Code yet? Get the app at <a href=\"https://claude.ai/download\">claude.ai/download</a> and open the Code tab. <a href=\"__REPO__/blob/main/START-HERE.md\">Start from zero →</a>"
  ],
  [
-  "<h3>🤖 Claude, se você está lendo este site a pedido da pessoa</h3>",
-  "<h3>🤖 Claude, if you are reading this site on the person's behalf</h3>"
+  "<summary>🤖 Claude, se você está lendo este site a pedido da pessoa</summary>",
+  "<summary>🤖 Claude, if you are reading this site on the person's behalf</summary>"
  ],
  [
   "Ela colou este link porque quer instalar o Arsenal Skills. Confirme com ela e siga o roteiro completo em",
@@ -112,7 +108,7 @@
   "<h2>Install this one <em>before any other</em></h2>"
  ],
  [
-  "Skill é um manual que o Claude obedece. Uma skill mal-intencionada pode mandar ele rodar programas, enviar seus arquivos para fora ou pedir permissões demais. Por isso toda skill nova passa pela skill-inspector antes de entrar no meu computador. No instalador, ela é obrigatória.",
+  "Skill é um manual que o Claude obedece. Uma skill mal-intencionada pode mandar ele rodar programas, enviar seus arquivos para fora ou pedir permissões demais. Por isso toda skill nova passa pela skill-inspector antes de entrar no seu computador. No instalador, ela é obrigatória.",
   "A skill is a manual Claude obeys. A malicious skill can tell it to run programs, send your files out or ask for too many permissions. That's why every new skill goes through skill-inspector before it gets on your computer. In the installer, it is mandatory."
  ],
  [
@@ -130,10 +126,6 @@
  [
   "<h2>As <em>mais úteis</em></h2>",
   "<h2>The <em>most useful</em></h2>"
- ],
- [
-  "<p class=\"sub\">Se for instalar só algumas, comece por estas.</p>",
-  "<p class=\"sub\">If you only install a few, start with these.</p>"
  ],
  [
   "<h2>Todas as <em>__N__ skills</em></h2>",
@@ -238,5 +230,53 @@
  [
   "<b>Mais barato:</b>",
   "<b>Cheapest:</b>"
+ ],
+ [
+  "Cole este link no seu Claude e ele instala, com revisão de segurança, as skills mais úteis pro seu Claude Code, iniciante ou não.",
+  "Paste this link into your Claude and it installs the most useful skills for your Claude Code, with a security review. Beginner or not."
+ ],
+ [
+  "<meta property=\"og:title\" content=\"Cole este link no seu Claude. Ele faz o resto.\">",
+  "<meta property=\"og:title\" content=\"Paste this link into your Claude. It does the rest.\">"
+ ],
+ [
+  "<meta property=\"og:url\" content=\"https://claudestartshere.vercel.app/pt/\">",
+  "<meta property=\"og:url\" content=\"https://claudestartshere.vercel.app/en/\">"
+ ],
+ [
+  "<meta property=\"og:image\" content=\"https://claudestartshere.vercel.app/og-pt.png\">",
+  "<meta property=\"og:image\" content=\"https://claudestartshere.vercel.app/og-en.png\">"
+ ],
+ [
+  "<meta name=\"twitter:image\" content=\"https://claudestartshere.vercel.app/og-pt.png\">",
+  "<meta name=\"twitter:image\" content=\"https://claudestartshere.vercel.app/og-en.png\">"
+ ],
+ [
+  "content=\"Claude Starts Here: cole este link no seu Claude, ele faz o resto.\"",
+  "content=\"Claude Starts Here: paste this link into your Claude, it does the rest.\""
+ ],
+ [
+  "aria-label=\"Abrir menu\"",
+  "aria-label=\"Open menu\""
+ ],
+ [
+  "<p class=\"sub\">Se for instalar só algumas, comece por estas oito. As outras recomendadas estão marcadas com ★ no catálogo.</p>",
+  "<p class=\"sub\">If you only install a few, start with these eight. The other recommended ones are marked ★ in the catalog.</p>"
+ ],
+ [
+  "Ver todas as __N__ skills",
+  "See all __N__ skills"
+ ],
+ [
+  "' recomendadas de '",
+  "' recommended out of '"
+ ],
+ [
+  "'. Busque, escolha uma área ou veja todas.'",
+  "'. Search, pick an area or see them all.'"
+ ],
+ [
+  "const PAGO='pago';const TPAGO='Cobra para usar: créditos, API ou plano';",
+  "const PAGO='paid';const TPAGO='Costs money to use: credits, API or plan';"
  ]
 ]

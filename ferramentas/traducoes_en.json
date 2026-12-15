@@ -20,7 +20,7 @@
  },
  "por_que": {
   "skill-inspector": "Reviews any skill BEFORE you install it. Always use it; it is the first one to install.",
-  "ecc": "Full package for big projects: 300+ skills, agents, commands and automations. Installs as a plugin.",
+  "ecc": "Full package for big projects: one pack with hundreds of skills, agents, commands and automations inside. Installs as a plugin.",
   "find-skills": "Finds and installs new skills for you.",
   "graphify": "Maps a whole project so Claude understands it without reading everything.",
   "knowledge-work-plugins": "A whole team (sales, legal, finance...) in official Anthropic plugins. In the terminal: claude plugin marketplace add anthropics/knowledge-work-plugins, then claude plugin install sales@knowledge-work-plugins (swap sales for the area you need).",
@@ -49,12 +49,13 @@
   "seo-god": "Free SEO for your website: audit, fixes, rankings and showing up in AI answers. Needs Docker. Install: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god",
   "reverse-api-engineer": "Automate a website that has no API (yours or with permission). Skill: npx skills add kalil0321/reverse-api-engineer; tool: uv tool install reverse-api-engineer.",
   "calculadora-rtc": "Calculate Brazil's tax-reform CBS/IBS with the official Receita Federal tool, for free. Runs locally (Java or Docker); good for systems that issue invoices.",
-  "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Needs Docker and a model API key (uses credits). AGPL-3.0 license.",
+  "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Open source: needs Docker and an AI model, which can be local (Ollama) or free, plus Zep, which has a free monthly quota. AGPL-3.0 license.",
   "youtube-agent-skill": "For YouTube creators: from script to title, thumbnail, Shorts and retention. Free, no key. In Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill and /plugin install youtube-agent",
-  "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat)."
+  "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat).",
+  "doomscroll": "Know what's trending about a topic without scrolling the feed. Paid per call (cents per search; treg gives US$1 of starting credit) and needs a treg.to account. The official installer is curl | sh: read it first. Apache 2.0 license with extra terms."
  },
  "descricao": {
-  "ecc": "Everything Claude Code: full package with 300+ skills, agents, commands and hooks for big projects. Installs as a plugin.",
+  "ecc": "Everything Claude Code: package with hundreds of its own skills, agents, commands and hooks (counted as one item here) for big projects. Installs as a plugin.",
   "knowledge-work-plugins": "Official Anthropic plugins for everyday work: sales, legal, finance, marketing, HR, support, data and product.",
   "stitch-skills": "16 Google skills to create app screens and websites from a prompt with Stitch (design system, components, export to code).",
   "marketingskills": "53 marketing skills: conversion (CRO), copywriting, SEO, ads, email, launches, pricing and analytics.",
@@ -88,6 +89,7 @@
   "calculadora-rtc": "Receita Federal's official calculator for Brazil's consumption tax reform (CBS, IBS, Selective Tax, LC 214/2025), regular regime: a local REST API that calculates, queries official tables and builds/validates the invoice XML.",
   "mirofish": "Swarm-intelligence engine: creates thousands of agents from source material (news, reports, policy drafts) and simulates how things unfold, producing a forecast report.",
   "youtube-agent-skill": "11 skills to run a YouTube channel: scripts off 21 hook formulas, title and thumbnail as one pairing, edits from the transcript, chapters, Shorts, SEO, retention, comments, upload plan and what is going viral in your niche. No API key.",
-  "youtube-skill": "Manages YouTube through the official API: uploads videos, organizes playlists, searches and exports lists. Needs Google Cloud OAuth credentials."
+  "youtube-skill": "Manages YouTube through the official API: uploads videos, organizes playlists, searches and exports lists. Needs Google Cloud OAuth credentials.",
+  "doomscroll": "Scrolls X, TikTok, YouTube, Reddit, Hacker News and Product Hunt for a topic over the last hours and returns only the posts worth seeing, grouped into stories, with links. Remembers what it already showed. Runs on treg (a pay-per-call tool catalog)."
  }
 }

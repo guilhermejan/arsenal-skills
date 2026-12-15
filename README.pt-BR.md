@@ -31,14 +31,14 @@ Antes de qualquer outra skill, de qualquer lugar, use a **[skill-inspector](http
 | [LICOES.md](LICOES.md) | O que funcionou: segurança, jeito de trabalhar, memória, custos |
 | [INSTALAR.md](INSTALAR.md) | O roteiro que o Claude segue para instalar (com revisão de segurança) |
 | [skills/](skills) | As 51 skills que eu criei ou adaptei |
-| [skills/terceiros/](skills/terceiros) | 104 skills de outros autores com licença livre, com o crédito e a licença de cada um |
+| [skills/terceiros/](skills/terceiros) | 103 skills de outros autores com licença livre, com o crédito e a licença de cada um |
 | [modelos-contexto/](modelos-contexto) | Modelos para descrever seu negócio, usados pelas skills de negócio |
 
 ## Sobre as skills de outros autores
 
 A maior parte das skills foi criada por outras pessoas e empresas (Cloudflare, Google, HeyGen, Emil Kowalski, NVIDIA, Trail of Bits, obra/superpowers e outros).
-- As **104 com licença livre** (MIT, Apache 2.0, CC-BY) estão copiadas em [skills/terceiros/](skills/terceiros), cada uma com um `ORIGEM.md` (autor e fonte) e a licença original em [_licencas/](skills/terceiros/_licencas).
-- As **54 restantes** (Remotion, documentos da Anthropic, plugins como ECC e REA, apps como Maestri e PentAGI, e outras sem licença de cópia ou grandes demais) ficam só no link da fonte oficial; o instalador busca de lá.
+- As **103 com licença livre** (MIT, Apache 2.0, CC-BY) estão copiadas em [skills/terceiros/](skills/terceiros), cada uma com um `ORIGEM.md` (autor e fonte) e a licença original em [_licencas/](skills/terceiros/_licencas).
+- As **55 restantes** (Remotion, documentos da Anthropic, plugins como ECC e REA, apps como Maestri e PentAGI, e outras sem licença de cópia ou grandes demais) ficam só no link da fonte oficial; o instalador busca de lá.
 
 ## Minhas skills
 

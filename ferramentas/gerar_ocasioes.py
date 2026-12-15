@@ -30,8 +30,8 @@ Applies to every task, in every conversation.
 5. **At the end, say what you used** and what it cost (or that it was free).
 """}
 T = {
- 'pt': dict(titulo='# O melhor e o mais barato para cada ocasião', intro='O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom e escolher sempre a opção mais barata que entrega o resultado.', quem='Para quem', melhor='Melhores', barato='Mais barato', custo='Custo', regra='A regra que vai no CLAUDE.md da pessoa', serve='serve'),
- 'en': dict(titulo='# The best and the cheapest for each occasion', intro="Claude uses this guide to understand what the person does, recommend what is good, and always pick the cheapest option that gets the result.", quem='Who it is for', melhor='Best', barato='Cheapest', custo='Cost', regra="The rule that goes in the person's CLAUDE.md", serve='serve_en'),
+ 'pt': dict(titulo='# O melhor e o mais barato para cada ocasião', intro='O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom e escolher sempre a opção mais barata que entrega o resultado.', quem='Para quem', melhor='Melhores', barato='Mais barato', custo='Custo', pago='pago', regra='A regra que vai no CLAUDE.md da pessoa', serve='serve'),
+ 'en': dict(titulo='# The best and the cheapest for each occasion', intro="Claude uses this guide to understand what the person does, recommend what is good, and always pick the cheapest option that gets the result.", quem='Who it is for', melhor='Best', barato='Cheapest', custo='Cost', pago='paid', regra="The rule that goes in the person's CLAUDE.md", serve='serve_en'),
 }
 for lang, nome in (('pt', 'OCASIOES.md'), ('en', 'OCCASIONS.md')):
     t = T[lang]
@@ -39,7 +39,7 @@ for lang, nome in (('pt', 'OCASIOES.md'), ('en', 'OCCASIONS.md')):
     for o in oc:
         nm, quem = o[lang]
         L += [f'## {nm}', '', f"**{t['quem']}:** {quem}", '', f"**{t['melhor']}:**"]
-        L += [f"- `{n}`: {cat[n][t['serve']]}" for n in o['melhor']]
+        L += [f"- `{n}`{' **(' + t['pago'] + ')**' if cat[n].get('pago') else ''}: {cat[n][t['serve']]}" for n in o['melhor']]
         L += ['', f"**{t['barato']}:** " + ', '.join(f'`{n}`' for n in o['barato']), '', f"**{t['custo']}:** {o['custo'][0 if lang == 'pt' else 1]}", '']
     L += ['---', '', f"## {t['regra']}", '', '```markdown', REGRA[lang].strip(), '```', '']
     open(os.path.join(R, nome), 'w', encoding='utf-8').write('\n'.join(L))
