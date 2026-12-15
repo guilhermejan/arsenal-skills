@@ -217,13 +217,13 @@ Claude uses this guide to understand what the person does, recommend what is goo
 
 **Best:**
 - `VibeSec-Skill`: Writes websites and apps that avoid common security flaws.
-- `find-security-vulnerabilities-in-code` **(paid)**: Finds security flaws in code and proves each one.
+- `find-security-vulnerabilities-in-code`: Finds security flaws in code and proves each one.
 - `differential-review`: Security review of the code changes in a PR.
 - `pentagi` **(paid)**: AI agents that pentest your own systems.
 
 **Cheapest:** `VibeSec-Skill`, `differential-review`
 
-**Cost:** Free; Strix and PentAGI use model credits. Only on your own systems or with permission.
+**Cost:** Free; PentAGI uses model credits. Only on your own systems or with permission.
 
 ## Integrate or automate a site with no API
 

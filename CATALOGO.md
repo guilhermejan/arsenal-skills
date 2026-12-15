@@ -231,8 +231,8 @@
 |---|---|---|
 | `VibeSec-Skill` | Escreve sites e apps evitando falhas de segurança comuns. | [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) · [cópia aqui](skills/terceiros/VibeSec-Skill) |
 | `differential-review` | Revisa a segurança das mudanças de código de um PR. | [trailofbits/skills](https://github.com/trailofbits/skills) · [cópia aqui](skills/terceiros/differential-review) |
-| `find-security-vulnerabilities-in-code` **(pago)** | Acha falhas de segurança no código e prova cada uma. | [usestrix/strix](https://github.com/usestrix/strix) · [cópia aqui](skills/terceiros/find-security-vulnerabilities-in-code) |
-| `fix-security-vulnerabilities-with-strix` **(pago)** | Corrige falhas achadas pelo Strix e confirma a correção. | [usestrix/strix](https://github.com/usestrix/strix) · [cópia aqui](skills/terceiros/fix-security-vulnerabilities-with-strix) |
+| `find-security-vulnerabilities-in-code` | Acha falhas de segurança no código e prova cada uma. | [usestrix/strix](https://github.com/usestrix/strix) · [cópia aqui](skills/terceiros/find-security-vulnerabilities-in-code) |
+| `fix-security-vulnerabilities-with-strix` | Corrige falhas achadas pelo Strix e confirma a correção. | [usestrix/strix](https://github.com/usestrix/strix) · [cópia aqui](skills/terceiros/fix-security-vulnerabilities-with-strix) |
 | `pentagi` **(pago)** | Agentes de IA que testam a segurança do seu sistema (pentest). | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) |
 | `rea` | Engenharia reversa: entende como um app ou programa funciona. | [morluto/rea](https://github.com/morluto/rea) |
 | `skill-inspector` | Revisa se uma skill é segura antes de você instalar. | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [cópia aqui](skills/terceiros/skill-inspector) |

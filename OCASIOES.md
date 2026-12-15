@@ -217,13 +217,13 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 
 **Melhores:**
 - `VibeSec-Skill`: Escreve sites e apps evitando falhas de segurança comuns.
-- `find-security-vulnerabilities-in-code` **(pago)**: Acha falhas de segurança no código e prova cada uma.
+- `find-security-vulnerabilities-in-code`: Acha falhas de segurança no código e prova cada uma.
 - `differential-review`: Revisa a segurança das mudanças de código de um PR.
 - `pentagi` **(pago)**: Agentes de IA que testam a segurança do seu sistema (pentest).
 
 **Mais barato:** `VibeSec-Skill`, `differential-review`
 
-**Custo:** Grátis; Strix e PentAGI gastam créditos de modelo. Só em sistemas seus ou com autorização.
+**Custo:** Grátis; o PentAGI gasta créditos de modelo. Só em sistemas seus ou com autorização.
 
 ## Integrar ou automatizar um site sem API
 

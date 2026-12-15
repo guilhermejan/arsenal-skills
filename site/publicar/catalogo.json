@@ -2079,7 +2079,7 @@
   "recomendada": false,
   "por_que": "",
   "licenca": "Apache-2.0",
-  "pago": true,
+  "pago": false,
   "serve": "Acha falhas de segurança no código e prova cada uma.",
   "serve_en": "Finds security flaws in code and proves each one.",
   "no_repo": "skills/terceiros/find-security-vulnerabilities-in-code"
@@ -2094,7 +2094,7 @@
   "recomendada": false,
   "por_que": "",
   "licenca": "Apache-2.0",
-  "pago": true,
+  "pago": false,
   "serve": "Corrige falhas achadas pelo Strix e confirma a correção.",
   "serve_en": "Fixes flaws found by Strix and confirms each fix.",
   "no_repo": "skills/terceiros/fix-security-vulnerabilities-with-strix"

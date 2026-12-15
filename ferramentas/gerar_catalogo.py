@@ -115,7 +115,7 @@ out.sort(key=lambda x:(not x['recomendada'], x['nome']!='skill-inspector', x['ca
 DUPLICADAS={'zach-3d-films'}
 out=[_x for _x in out if _x['nome'] not in DUPLICADAS]
 # Ferramentas que cobram para usar (créditos, API ou plano): ganham a etiqueta "pago" no site
-PAGOS={'doomscroll','mirofish','pentagi','find-security-vulnerabilities-in-code','fix-security-vulnerabilities-with-strix'}
+PAGOS={'doomscroll','mirofish','pentagi'}
 for _x in out: _x['pago']=_x['nome'] in PAGOS
 # "para que serve": frase curta em PT e EN para TODAS as skills (ferramentas/para_que_serve.json)
 import json as _json
