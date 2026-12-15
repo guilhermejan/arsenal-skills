@@ -13,6 +13,7 @@ def ocas(lang, serve):
 
 def pagina(html, dados, lang='pt'):
     html = html.replace('__OCAS__', json.dumps(ocas(lang, 'serve' if lang=='pt' else 'serve_en'), ensure_ascii=False).replace('</', '<\\/'))
+    html = html.replace('__ESTRELAS_DATA__', json.load(open(os.path.join(R, 'ferramentas', 'estrelas.json'), encoding='utf-8'))['data'])
     return html.replace('__DATA__', json.dumps(dados, ensure_ascii=False).replace('</', '<\\/')).replace('__REPO__', REPO).replace('__N__', str(len(dados)))
 
 # Português (o modelo já está em português)

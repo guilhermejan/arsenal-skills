@@ -278,5 +278,13 @@
  [
   "const PAGO='pago';const TPAGO='Cobra para usar: créditos, API ou plano';",
   "const PAGO='paid';const TPAGO='Costs money to use: credits, API or plan';"
+ ],
+ [
+  "const LOC='pt-BR';const TEST='estrelas no GitHub em __ESTRELAS_DATA__';",
+  "const LOC='en-US';const TEST='GitHub stars as of __ESTRELAS_DATA__';"
+ ],
+ [
+  "<p class=\"hint\">☆ = estrelas no GitHub do repositório de origem (pessoas que favoritaram), em __ESTRELAS_DATA__. Várias skills do mesmo repositório mostram o mesmo número.</p>",
+  "<p class=\"hint\">☆ = GitHub stars of the source repository (people who starred it), as of __ESTRELAS_DATA__. Skills from the same repository show the same number.</p>"
  ]
 ]
