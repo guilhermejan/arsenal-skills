@@ -101,6 +101,12 @@ out.append({'nome':'screenshot-to-code','categoria':'Design e frontend','descric
 out.append({'nome':'free-claude-code','categoria':'Agentes e organização','descricao':'Proxy local que faz o Claude Code, o Codex e outros usarem modelos de 61 provedores, muitos com cota grátis (NVIDIA NIM, OpenRouter, locais).','origem':'Alishahryar1/free-claude-code','tipo':'app','link':GH+'Alishahryar1/free-claude-code','recomendada':False,'por_que':'Usa modelos grátis no Claude Code. Atenção: muda o ANTHROPIC_BASE_URL do Claude, seus prompts vão para o provedor escolhido (não use com dados de clientes) e o instalador baixa e roda outros instaladores. Licença AGPL-3.0.','licenca':'AGPL-3.0'})
 out.append({'nome':'pentagi','categoria':'Segurança','descricao':'Sistema de agentes de IA autônomos para testes de invasão (pentest), self-hosted com Docker Compose, isolado em contêineres e com mais de 10 provedores de modelo.','origem':'vxcontrol/pentagi','tipo':'app','link':GH+'vxcontrol/pentagi','recomendada':False,'por_que':'Um time de pentest com IA para testar a segurança do SEU site ou app. Só use em sistemas seus ou com autorização por escrito. Precisa de Docker e chave de API de um modelo.','licenca':'MIT'})
 out.sort(key=lambda x:(not x['recomendada'], x['nome']!='skill-inspector', x['categoria'], x['nome']))
+# "para que serve": frase curta em PT e EN para TODAS as skills (ferramentas/para_que_serve.json)
+import json as _json
+_serve=_json.load(open('ferramentas/para_que_serve.json',encoding='utf-8'))
+_faltam=[_x['nome'] for _x in out if _x['nome'] not in _serve]
+assert not _faltam, 'falta "para que serve" de: '+', '.join(_faltam)
+for _x in out: _x['serve'], _x['serve_en'] = _serve[_x['nome']]
 # no_repo: onde a skill está neste repositório (vazio = só link para a fonte oficial).
 # Preenchido a partir das pastas existentes, para não se perder quando o catálogo é regenerado.
 import os as _os

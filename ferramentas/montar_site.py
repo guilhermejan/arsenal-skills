@@ -24,6 +24,7 @@ for x in c:
     y['categoria'] = tr['categorias'].get(x['categoria'], x['categoria'])
     y['por_que'] = tr['por_que'].get(x['nome'], '') if x.get('por_que') else ''
     y['descricao'] = tr['descricao'].get(x['nome'], x['descricao'])
+    y['serve'] = x['serve_en']
     c_en.append(y)
 faltam = [x['nome'] for x in c if x.get('por_que') and x['nome'] not in tr['por_que']]
 assert not faltam, 'falta tradução de por_que: ' + ', '.join(faltam)
