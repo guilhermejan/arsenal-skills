@@ -1,13 +1,13 @@
 # Catálogo de skills
 
-210 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
+209 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
 
 ## ⭐ Recomendadas
 
 | Skill | Para quê | Origem |
 |---|---|---|
 | `skill-inspector` | Revisa qualquer skill ANTES de instalar. Use sempre, é a primeira a instalar. | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [cópia aqui](skills/terceiros/skill-inspector) |
-| `ecc` | Pacote completo para projetos grandes: mais de 300 skills, agentes, comandos e automações. Instala como plugin. | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
+| `ecc` | Pacote completo para projetos grandes: um pacote só, com centenas de skills, agentes, comandos e automações dentro. Instala como plugin. | [affaan-m/ECC](https://github.com/affaan-m/ECC) |
 | `find-skills` | Procura e instala skills novas por você. | [vercel-labs/skills](https://github.com/vercel-labs/skills) · [cópia aqui](skills/terceiros/find-skills) |
 | `graphify` | Mapeia um projeto inteiro para o Claude entender sem ler tudo. | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) · [cópia aqui](skills/terceiros/graphify) |
 | `knowledge-work-plugins` | Um time inteiro (vendas, jurídico, finanças...) em plugins oficiais da Anthropic. No terminal: claude plugin marketplace add anthropics/knowledge-work-plugins e depois claude plugin install sales@knowledge-work-plugins (troque sales pela área). | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
@@ -273,7 +273,7 @@
 | `sales-proposal-drafting` | Escreve a proposta comercial a partir da reunião. | [própria](skills/sales-proposal-drafting) |
 | `sales-prospect-research` | Pesquisa um possível cliente antes do contato. | [própria](skills/sales-prospect-research) |
 
-## Vídeo e animação (48)
+## Vídeo e animação (47)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
@@ -323,5 +323,4 @@
 | `website-to-hyperframes` | Captura um site e transforma em vídeo. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `youtube-agent-skill` | Tudo para um canal no YouTube: roteiro, título, thumbnail, Shorts e SEO. | [jakeschincariol/youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) |
 | `youtube-skill` | Envia vídeos e organiza playlists no YouTube pela API. | [idanbeck/claude-skills](https://github.com/idanbeck/claude-skills) |
-| `zach-3d-films` | Vídeo curto 3D de "e se..." em código (three.js). | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) · [cópia aqui](skills/terceiros/zach-3d-films) |
 | `zach-d-films` | Vídeo curto 3D de "e se..." em código (three.js). | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) · [cópia aqui](skills/terceiros/zach-d-films) |

@@ -88,7 +88,7 @@ EXTRAS = [
  ('skill-creator','Ajuda a criar e melhorar as suas próprias skills.')]
 for n,d in EXTRAS:
     out.append({'nome':n,'categoria':'Documentos e planilhas','descricao':d,'origem':'anthropics/skills','tipo':'repo','link':GH+'anthropics/skills','recomendada':False,'por_que':'','licenca':'ver repositório'})
-out.append({'nome':'ecc','categoria':'Agentes e organização','descricao':'Everything Claude Code: pacote completo com mais de 300 skills, agentes, comandos e hooks para projetos grandes. Instala como plugin.','origem':'affaan-m/ECC','tipo':'plugin','link':GH+'affaan-m/ECC','recomendada':True,'por_que':'Pacote completo para projetos grandes: mais de 300 skills, agentes, comandos e automações. Instala como plugin.','licenca':'MIT'})
+out.append({'nome':'ecc','categoria':'Agentes e organização','descricao':'Everything Claude Code: pacote com centenas de skills, agentes, comandos e hooks próprios (aqui conta como um item só) para projetos grandes. Instala como plugin.','origem':'affaan-m/ECC','tipo':'plugin','link':GH+'affaan-m/ECC','recomendada':True,'por_que':'Pacote completo para projetos grandes: um pacote só, com centenas de skills, agentes, comandos e automações dentro. Instala como plugin.','licenca':'MIT'})
 out.append({'nome':'stitch-skills','categoria':'Design e frontend','descricao':'16 skills do Google para criar telas de app e sites a partir de um pedido, com o Stitch (design system, componentes, exportar para código).','origem':'google-labs-code/stitch-skills','tipo':'repo','link':GH+'google-labs-code/stitch-skills','recomendada':True,'por_que':'Seu designer: telas de app a partir de um pedido. Instale: npx skills add google-labs-code/stitch-skills (precisa da conta e do MCP do Stitch).','licenca':'Apache-2.0'})
 out.append({'nome':'video-shotcraft','categoria':'Vídeo e animação','descricao':'Filmes promocionais com cara de cinema a partir do seu próprio site, editáveis, feitos com Remotion (152 receitas de plano).','origem':'Vincentwei1021/video-shotcraft','tipo':'repo','link':GH+'Vincentwei1021/video-shotcraft','recomendada':True,'por_que':'Seu editor de vídeo: promo do seu produto a partir do site. Instale: npx skills add Vincentwei1021/video-shotcraft','licenca':'Apache-2.0'})
 out.append({'nome':'knowledge-work-plugins','categoria':'Agentes e organização','descricao':'Plugins oficiais da Anthropic para trabalho do dia a dia: vendas, jurídico, finanças, marketing, RH, suporte, dados e produto.','origem':'anthropics/knowledge-work-plugins','tipo':'plugin','link':GH+'anthropics/knowledge-work-plugins','recomendada':True,'por_que':'Um time inteiro (vendas, jurídico, finanças...) em plugins oficiais da Anthropic. No terminal: claude plugin marketplace add anthropics/knowledge-work-plugins e depois claude plugin install sales@knowledge-work-plugins (troque sales pela área).','licenca':'Apache-2.0'})
@@ -111,6 +111,9 @@ _d={'nome': 'doomscroll', 'categoria': 'Pesquisa', 'descricao': 'Rola X, TikTok,
 _d['link']=GH+'superdesigndev/treg/tree/main/skills/doomscroll'
 out.append(_d)
 out.sort(key=lambda x:(not x['recomendada'], x['nome']!='skill-inspector', x['categoria'], x['nome']))
+# Apelidos do mesmo conteúdo ficam fora (zach-3d-films é a zach-d-films com outro nome)
+DUPLICADAS={'zach-3d-films'}
+out=[_x for _x in out if _x['nome'] not in DUPLICADAS]
 # "para que serve": frase curta em PT e EN para TODAS as skills (ferramentas/para_que_serve.json)
 import json as _json
 _serve=_json.load(open('ferramentas/para_que_serve.json',encoding='utf-8'))

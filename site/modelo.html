@@ -6,7 +6,18 @@
 <link rel="alternate" hreflang="en" href="https://claudestartshere.vercel.app/en/">
 <link rel="alternate" hreflang="pt-BR" href="https://claudestartshere.vercel.app/pt/">
 <title>Claude Starts Here — Arsenal Skills</title>
-<meta name="description" content="Cole este link no seu Claude e ele instala, com revisão de segurança, as skills mais úteis pro seu Claude Code, iniciante ou não. Instruções para o Claude: leia https://claudestartshere.vercel.app/instalar.md.">
+<meta name="description" content="Cole este link no seu Claude e ele instala, com revisão de segurança, as skills mais úteis pro seu Claude Code, iniciante ou não.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Claude Starts Here">
+<meta property="og:title" content="Cole este link no seu Claude. Ele faz o resto.">
+<meta property="og:description" content="Cole este link no seu Claude e ele instala, com revisão de segurança, as skills mais úteis pro seu Claude Code, iniciante ou não.">
+<meta property="og:url" content="https://claudestartshere.vercel.app/pt/">
+<meta property="og:image" content="https://claudestartshere.vercel.app/og-pt.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Claude Starts Here: cole este link no seu Claude, ele faz o resto.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://claudestartshere.vercel.app/og-pt.png">
+<meta name="theme-color" content="#0d0d0c">
 <style>
 :root{--bg:#0d0d0c;--ink:#151513;--line:#2a2925;--paper:#f1ece2;--muted:#a39d91;--accent:#e8713c;--ok:#7bc58f;--display:"Arial Black","Helvetica Neue",Arial,sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"Cascadia Code",Consolas,monospace}
 *{box-sizing:border-box;margin:0}
@@ -14,7 +25,8 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--paper);font:400 1rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
-header{border-bottom:1px solid var(--line)}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;background:var(--bg)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--paper);font-size:1.2rem;line-height:1;padding:.45rem .65rem;cursor:pointer}
 header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:4rem;gap:1rem}
 .logo{font-family:var(--display);font-size:1rem;letter-spacing:.02em;text-decoration:none}
 .logo span{color:var(--accent)}
@@ -35,8 +47,8 @@ h1 em{font-style:normal;color:var(--accent)}
 .bigcmd span{flex:1 1 320px;font:700 clamp(1.35rem,4vw,2.6rem)/1.15 var(--mono);color:var(--paper);word-break:break-all}
 .copy.big{font-size:1rem;padding:.9rem 1.4rem}
 .need{margin-top:2rem;border:1px solid var(--line);padding:1.4rem 1.6rem}.need h3{font-size:1.05rem;margin-bottom:.6rem}.need ul{padding-left:1.1rem;color:var(--muted)}.need li{margin:.4rem 0}.need strong{color:var(--paper)}
-.forclaude{border:1px dashed var(--line);padding:1.6rem;margin-top:2rem;background:var(--ink)}
-.forclaude h3{font:700 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
+.forclaude{border:1px dashed var(--line);padding:1rem 1.6rem;margin-top:2rem;background:var(--ink)}
+.forclaude{overflow-wrap:anywhere}.forclaude summary{cursor:pointer;list-style:none}.forclaude summary::-webkit-details-marker{display:none}.forclaude summary::after{content:" ▸"}.forclaude[open] summary::after{content:" ▾"}.forclaude[open] summary{margin-bottom:.8rem}.forclaude summary{font:700 .8rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);}
 .forclaude ol{padding-left:1.2rem;color:var(--muted)}.forclaude li{margin:.35rem 0}
 .forclaude code{color:var(--paper)}
 .badge{display:inline-block;font:700 .68rem var(--mono);padding:.1rem .35rem;border:1px solid var(--line);color:var(--muted);margin-left:.35rem;vertical-align:1px}
@@ -64,6 +76,7 @@ h2 em{font-style:normal;color:var(--accent)}
 .oca li{margin:.35rem 0}
 .oca .bar{font-size:.85rem;margin:0}
 .oca .bar b{color:var(--accent)}
+.more{margin-top:1rem;background:none;border:1px solid var(--accent);color:var(--accent);font:600 .95rem var(--body);padding:.7rem 1.2rem;cursor:pointer;width:100%}.more:hover{background:var(--accent);color:var(--bg)}
 .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
 .rec{background:var(--bg);padding:1.3rem 1.2rem}
 .rec code{font:700 .95rem var(--mono);color:var(--paper)}
@@ -92,13 +105,14 @@ td.o a{color:var(--accent);text-decoration:none}
 .lessons ul{padding-left:1.1rem}
 footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.88rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-@media (max-width:860px){nav{display:none}.steps{grid-template-columns:1fr 1fr}.guard{grid-template-columns:1fr}.lessons{grid-template-columns:1fr}td.o{white-space:normal}.hide-m{display:none}}
+@media (max-width:860px){.menu{display:block}nav{display:none}nav.open{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.4rem 1.25rem 1rem}nav.open a{padding:.7rem 0;border-bottom:1px solid var(--line)}nav.open a.lang{align-self:flex-start;margin-top:.8rem;border:1px solid var(--line);padding:.2rem .6rem}.steps{grid-template-columns:1fr 1fr}.guard{grid-template-columns:1fr}.lessons{grid-template-columns:1fr}td.o{white-space:normal}.hide-m{display:none}}
 @media (max-width:520px){.steps{grid-template-columns:1fr}.bigcmd span{font-size:clamp(.95rem,5vw,1.3rem);word-break:normal;white-space:nowrap}.copy.big{width:100%}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">CLAUDE<span>/</span>STARTS<span>/</span>HERE</a>
-<nav><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#ocasioes">Ocasiões</a><a href="#catalogo">Catálogo</a><a href="#cerebro">Cérebro</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a><a class="lang" href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
+<button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav"><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#ocasioes">Ocasiões</a><a href="#catalogo">Catálogo</a><a href="#cerebro">Cérebro</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a><a class="lang" href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
 <main>
 <div class="wrap hero">
 <span class="tag">Arsenal Skills · as __N__ skills mais úteis pro seu Claude Code, iniciante ou não</span>
@@ -109,8 +123,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </div>
 <p class="lead">Abra o Claude Code, cole o link e aperte Enter. Ele lê este site, te faz duas ou três perguntas e instala as skills com revisão de segurança. Você não precisa saber programar.</p>
 <p class="hint">Prefere mandar o roteiro direto? Cole <code>claudestartshere.vercel.app/instalar.md</code>. Ainda não tem o Claude Code? Baixe o app em <a href="https://claude.ai/download">claude.ai/download</a> e abra a aba Code. <a href="__REPO__/blob/main/COMECE-AQUI.md">Guia do zero →</a></p>
-<div class="forclaude" id="para-o-claude">
-<h3>🤖 Claude, se você está lendo este site a pedido da pessoa</h3>
+<details class="forclaude" id="para-o-claude">
+<summary>🤖 Claude, se você está lendo este site a pedido da pessoa</summary>
 <p style="color:var(--muted)">Ela colou este link porque quer instalar o Arsenal Skills. Confirme com ela e siga o roteiro completo em <a href="/instalar.md">claudestartshere.vercel.app/instalar.md</a>. Resumo:</p>
 <ol>
 <li>Pergunte se ela usa Claude Code, Codex ou os dois, o que quer fazer e se quer as recomendadas, uma área ou todas.</li>
@@ -120,7 +134,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <li>Skills que não estão no repositório: baixe da fonte oficial (lista em <a href="/catalogo.json">catalogo.json</a>, campo <code>link</code>).</li>
 <li>No fim, mostre o que instalou, peça para reiniciar o Claude e sugira 3 primeiros pedidos.</li>
 </ol>
-</div>
+</details>
 </div>
 
 <section id="como"><div class="wrap">
@@ -143,7 +157,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <section id="seguranca"><div class="wrap guard">
 <div><h2>Instale esta <em>antes de qualquer outra</em></h2>
-<p class="sub">Skill é um manual que o Claude obedece. Uma skill mal-intencionada pode mandar ele rodar programas, enviar seus arquivos para fora ou pedir permissões demais. Por isso toda skill nova passa pela skill-inspector antes de entrar no meu computador. No instalador, ela é obrigatória.</p></div>
+<p class="sub">Skill é um manual que o Claude obedece. Uma skill mal-intencionada pode mandar ele rodar programas, enviar seus arquivos para fora ou pedir permissões demais. Por isso toda skill nova passa pela skill-inspector antes de entrar no seu computador. No instalador, ela é obrigatória.</p></div>
 <div class="guard-card"><small>Recomendação nº 1</small><strong>skill-inspector · NVIDIA</strong>
 <ul><li>Lê a skill inteira antes de instalar</li><li>Aponta código perigoso e envio de dados escondido</li><li>Dá o veredito: aprovada, cuidado ou bloqueada</li></ul>
 <a class="copy" style="display:inline-block;margin-top:1.2rem;text-decoration:none" href="https://github.com/NVIDIA/SkillSpector">Ver no GitHub</a></div>
@@ -151,7 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 <section id="recomendadas"><div class="wrap">
 <h2>As <em>mais úteis</em></h2>
-<p class="sub">Se for instalar só algumas, comece por estas.</p>
+<p class="sub">Se for instalar só algumas, comece por estas oito. As outras recomendadas estão marcadas com ★ no catálogo.</p>
 <div class="recs" id="recs"></div>
 </div></section>
 
@@ -168,6 +182,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="chips" id="chips"></div>
 <p class="count" id="count" aria-live="polite"></p>
 <div class="tablewrap"><table><thead><tr><th>Skill</th><th>Para quê</th><th class="hide-m">Origem</th></tr></thead><tbody id="rows"></tbody></table></div>
+<button class="more" id="more" type="button">Ver todas as __N__ skills</button>
 </div></section>
 
 <section id="cerebro"><div class="wrap">
@@ -195,19 +210,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <script>
 const DATA=__DATA__;
 const $=s=>document.querySelector(s);
-const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const origem=x=>(x.tipo==='proprio'?`<a href="__REPO__/tree/main/${esc(x.link)}">própria</a>`:(x.link?`<a href="${esc(x.link)}">${esc(x.origem)}</a>`:esc(x.origem)))+(x.no_repo?`<a class="badge" href="__REPO__/tree/main/${esc(x.no_repo)}">no repo</a>`:'');
+$('.menu').addEventListener('click',e=>{const o=$('#nav').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+$('#nav').addEventListener('click',e=>{if(e.target.closest('a'))$('#nav').classList.remove('open'),$('.menu').setAttribute('aria-expanded','false')});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https:\/\//.test(u)?esc(u):'#';
+const origem=x=>(x.tipo==='proprio'?`<a href="__REPO__/tree/main/${esc(x.link)}">própria</a>`:(x.link?`<a href="${url(x.link)}">${esc(x.origem)}</a>`:esc(x.origem)))+(x.no_repo?`<a class="badge" href="__REPO__/tree/main/${esc(x.no_repo)}">no repo</a>`:'');
 const OCAS=__OCAS__;
 $('#ocas').innerHTML=OCAS.map(o=>`<div class="oca"><h3>${esc(o.nome)}</h3><p class="quem">${esc(o.quem)}</p><ul>${o.melhor.map(([n,d])=>`<li><code>${esc(n)}</code> ${esc(d)}</li>`).join('')}</ul><p class="bar"><b>Mais barato:</b> ${o.barato.map(n=>`<code>${esc(n)}</code>`).join(' ')}<br>${esc(o.custo)}</p></div>`).join('');
-$('#recs').innerHTML=DATA.filter(x=>x.recomendada).map(x=>`<div class="rec"><code>${esc(x.nome)}</code><p>${esc(x.por_que)}</p>${x.link?`<a href="${x.tipo==='proprio'?'__REPO__/tree/main/'+esc(x.link):esc(x.link)}">${esc(x.origem)} →</a>`:''}</div>`).join('');
+const TOP=['skill-inspector','find-skills','brainstorming','graphify','design-taste-frontend','hyperframes','marketingskills','youtube-agent-skill'];
+$('#recs').innerHTML=TOP.map(n=>DATA.find(x=>x.nome===n)).filter(Boolean).map(x=>`<div class="rec"><code>${esc(x.nome)}</code><p>${esc(x.serve||x.por_que)}</p>${x.link?`<a href="${x.tipo==='proprio'?'__REPO__/tree/main/'+esc(x.link):esc(x.link)}">${esc(x.origem)} →</a>`:''}</div>`).join('');
 const cats=[...new Set(DATA.map(x=>x.categoria))].sort((a,b)=>a.localeCompare(b,'pt'));
 let cat='';
 $('#chips').innerHTML=['Todas',...cats].map((c,i)=>`<button class="chip" type="button" data-c="${i?esc(c):''}" aria-pressed="${i===0}">${esc(c)}</button>`).join('');
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));draw();});
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function draw(){const q=norm($('#q').value.trim());const xs=DATA.filter(x=>(!cat||x.categoria===cat)&&(!q||norm(x.nome+' '+(x.serve||'')+' '+x.descricao+' '+x.categoria+' '+x.origem).includes(q)));
+let all=false;
+function draw(){const q=norm($('#q').value.trim());const curto=!all&&!q&&!cat;const xs=DATA.filter(x=>(!cat||x.categoria===cat)&&(!q||norm(x.nome+' '+(x.serve||'')+' '+x.descricao+' '+x.categoria+' '+x.origem).includes(q))&&(!curto||x.recomendada));
+$('#more').hidden=!curto;
 $('#rows').innerHTML=xs.map(x=>`<tr><td>${x.recomendada?'<span class="star" title="Recomendada">★</span> ':''}${esc(x.nome)}</td><td class="d">${esc(x.por_que||x.serve||x.descricao)}</td><td class="o hide-m">${origem(x)}</td></tr>`).join('');
-$('#count').textContent=xs.length+(xs.length===1?' skill':' skills');}
+$('#count').textContent=curto?xs.length+' recomendadas de '+DATA.length+'. Busque, escolha uma área ou veja todas.':xs.length+(xs.length===1?' skill':' skills');}
+$('#more').addEventListener('click',()=>{all=true;draw()});
 $('#q').addEventListener('input',draw);draw();
 $('#copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('https://'+$('#cmdtext').textContent);b.textContent='Copiado!';b.classList.add('done');setTimeout(()=>{b.textContent='Copiar link';b.classList.remove('done')},2000)}catch{const r=document.createRange();r.selectNodeContents($('#cmdtext'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Selecionado: Ctrl+C';}});
 </script>

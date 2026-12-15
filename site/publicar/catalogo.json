@@ -16,12 +16,12 @@
  {
   "nome": "ecc",
   "categoria": "Agentes e organização",
-  "descricao": "Everything Claude Code: pacote completo com mais de 300 skills, agentes, comandos e hooks para projetos grandes. Instala como plugin.",
+  "descricao": "Everything Claude Code: pacote com centenas de skills, agentes, comandos e hooks próprios (aqui conta como um item só) para projetos grandes. Instala como plugin.",
   "origem": "affaan-m/ECC",
   "tipo": "plugin",
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": true,
-  "por_que": "Pacote completo para projetos grandes: mais de 300 skills, agentes, comandos e automações. Instala como plugin.",
+  "por_que": "Pacote completo para projetos grandes: um pacote só, com centenas de skills, agentes, comandos e automações dentro. Instala como plugin.",
   "licenca": "MIT",
   "serve": "Pacote enorme de skills, agentes e comandos para projetos grandes.",
   "serve_en": "Huge pack of skills, agents and commands for big projects.",
@@ -2910,20 +2910,6 @@
   "serve": "Envia vídeos e organiza playlists no YouTube pela API.",
   "serve_en": "Uploads videos and manages playlists on YouTube via the API.",
   "no_repo": ""
- },
- {
-  "nome": "zach-3d-films",
-  "categoria": "Vídeo e animação",
-  "descricao": "Makes a 3D cartoon \"what if\" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type videos. The same skill as /zach-d-films under the name used in the reel. Procedural cartoon people, props and effects, slow-motion impacts, a red force ripple and 1 to 3 word captio",
-  "origem": "artemnovitckii/claude-animation-skills",
-  "tipo": "repo",
-  "link": "https://github.com/artemnovitckii/claude-animation-skills",
-  "recomendada": false,
-  "por_que": "",
-  "licenca": "",
-  "serve": "Vídeo curto 3D de \"e se...\" em código (three.js).",
-  "serve_en": "Short 3D \"what if\" explainer made in code (three.js).",
-  "no_repo": "skills/terceiros/zach-3d-films"
  },
  {
   "nome": "zach-d-films",
