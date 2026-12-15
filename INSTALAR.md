@@ -58,6 +58,15 @@ Avise também quando a skill precisa de conta paga, chave de API, Docker, Blende
 
 As skills de negócio próprias do Arsenal (`content-`, `sales-`, `ops-`, `finance-`, `delivery-`, `research-`, `strategy-`) leem `context/business.md`, `context/offer.md` e `context/voice.md` do projeto da pessoa. Ofereça copiar os modelos vazios de `modelos-contexto/` e ajudar a preencher.
 
+## Passo 3b — Cérebro (opcional, pergunte)
+
+Pergunte: "Quer que eu monte o seu cérebro (Obsidian + Graphify), para eu lembrar das suas decisões entre conversas?". Se ela disser sim, siga o guia `CEREBRO.md` do repositório (também em https://claudestartshere.vercel.app/cerebro.md), pedindo o ok dela em cada passo:
+
+1. Mostre o link oficial do Obsidian (https://obsidian.md) para ela baixar e instalar; crie a pasta de notas que ela escolher (sugestão `C:\cerebro` ou `~/cerebro`) com `Projetos`, `Decisões` e `Aprendizados`.
+2. Com a skill `graphify` instalada e revisada, instale o programa (`uv tool install graphifyy` ou `pipx install graphifyy`) e gere o primeiro mapa da pasta.
+3. Acrescente a regra de `modelos-contexto/CLAUDE-cerebro.md` (com o caminho dela) ao **começo** do `CLAUDE.md` global dela, sem apagar o que já existe. Mostre o texto antes de gravar.
+4. Crie a primeira nota com o que ela contou no passo 1 (o que quer fazer com IA).
+
 ## Passo 4 — Fechar
 
 1. Apague as pastas temporárias.

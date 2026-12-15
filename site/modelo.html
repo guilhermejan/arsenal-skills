@@ -66,7 +66,9 @@ h2 em{font-style:normal;color:var(--accent)}
 .chip{background:transparent;border:1px solid var(--line);color:var(--muted);font:600 .8rem var(--body);padding:.4rem .75rem;cursor:pointer}
 .chip[aria-pressed=true]{border-color:var(--accent);color:var(--paper);background:rgb(232 113 60/.12)}
 .count{color:var(--muted);font-size:.88rem;margin-top:1rem}
-table{width:100%;border-collapse:collapse;margin-top:1rem;font-size:.93rem}
+.tablewrap{overflow-x:auto;margin-top:1rem}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td.d{overflow-wrap:anywhere}
 th{text-align:left;font:700 .72rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:.7rem .6rem;border-bottom:1px solid var(--line)}
 td{padding:.8rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{font:600 .88rem var(--mono);white-space:nowrap}
@@ -86,7 +88,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">CLAUDE<span>/</span>STARTS<span>/</span>HERE</a>
-<nav><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#catalogo">Catálogo</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a></nav></div></header>
+<nav><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#catalogo">Catálogo</a><a href="#cerebro">Cérebro</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a></nav></div></header>
 <main>
 <div class="wrap hero">
 <span class="tag">Arsenal Skills · __N__ skills</span>
@@ -149,7 +151,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="tools"><input id="q" type="search" placeholder="Buscar: vídeo, site, instagram, segurança..." aria-label="Buscar skill"></div>
 <div class="chips" id="chips"></div>
 <p class="count" id="count" aria-live="polite"></p>
-<table><thead><tr><th>Skill</th><th>Para quê</th><th class="hide-m">Origem</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="tablewrap"><table><thead><tr><th>Skill</th><th>Para quê</th><th class="hide-m">Origem</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></section>
+
+<section id="cerebro"><div class="wrap">
+<h2>Monte seu <em>cérebro</em></h2>
+<p class="sub">O que faz o Claude lembrar de você entre uma conversa e outra. São duas peças e uma regra.</p>
+<div class="lessons">
+<div><h3>Obsidian · a memória</h3><ul><li>App gratuito de anotações (<a href="https://obsidian.md">obsidian.md</a>).</li><li>Notas em texto numa pasta sua: decisões, ideias, o que deu certo.</li><li>Ao fim de cada tarefa: "anota isso no cérebro".</li></ul></div>
+<div><h3>Graphify · o mapa</h3><ul><li>Lê as notas e o código e liga tudo.</li><li>O Claude acha a nota ou o arquivo certo sem ler tudo.</li><li>Vem com a skill <code>graphify</code>.</li></ul></div>
+<div><h3>A regra · CLAUDE.md</h3><ul><li>Manda o Claude consultar os dois antes de agir.</li><li>Sem ela, as peças ficam paradas.</li><li><a href="__REPO__/blob/main/modelos-contexto/CLAUDE-cerebro.md">Modelo pronto para copiar</a>.</li></ul></div>
+</div>
+<p class="sub" style="margin-top:1.6rem">Na instalação, o Claude pergunta se você quer montar o cérebro e faz os passos com você. <a href="__REPO__/blob/main/CEREBRO.md">Guia completo</a>.</p>
 </div></section>
 
 <section id="licoes"><div class="wrap">
@@ -158,7 +171,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="lessons">
 <div><h3>Segurança</h3><ul><li>Revise toda skill antes de instalar.</li><li>Senha e chave de API nunca vão no chat.</li><li>Leia a licença antes de usar em trabalho pago.</li></ul></div>
 <div><h3>Trabalho</h3><ul><li>Uma etapa por vez, com o seu "ok".</li><li>"Pronto" tem que vir com prova.</li><li>Quando quebra, primeiro a causa.</li></ul></div>
-<div><h3>Memória</h3><ul><li>Tenha um cérebro: Obsidian + Graphify.</li><li>Uma branch por mudança, nunca direto na main.</li><li>Guarde o que funcionou para reaproveitar.</li></ul></div>
+<div><h3>Memória</h3><ul><li>Tenha um <a href="#cerebro">cérebro</a>: Obsidian + Graphify.</li><li>Uma branch por mudança, nunca direto na main.</li><li>Guarde o que funcionou para reaproveitar.</li></ul></div>
 </div>
 </div></section>
 </main>

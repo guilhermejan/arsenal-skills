@@ -24,6 +24,7 @@ Antes de qualquer outra skill, de qualquer lugar, use a **[skill-inspector](http
 |---|---|
 | [COMECE-AQUI.md](COMECE-AQUI.md) | Do zero: o que é skill, como instalar o Claude Code, primeiro pedido |
 | [CATALOGO.md](CATALOGO.md) | As 190 skills por área, com descrição e link para a origem |
+| [CEREBRO.md](CEREBRO.md) | Monte seu cérebro: Obsidian (memória) + Graphify (mapa) + a regra no `CLAUDE.md` |
 | [LICOES.md](LICOES.md) | O que funcionou: segurança, jeito de trabalhar, memória, custos |
 | [INSTALAR.md](INSTALAR.md) | O roteiro que o Claude segue para instalar (com revisão de segurança) |
 | [skills/](skills) | As 51 skills que eu criei ou adaptei |

@@ -20,7 +20,7 @@ Só os acertos, depois de muita tentativa. Valem para quem está começando e pa
 
 ## Memória e organização
 
-11. **Tenha um "cérebro": Obsidian + Graphify.** O **Obsidian** (gratuito) guarda as anotações: decisões, ideias e o que deu certo. O **Graphify** (skill `graphify`) monta um mapa que liga essas notas, seus projetos e o código. Antes de começar qualquer tarefa, o Claude consulta os dois, em vez de você explicar tudo de novo.
+11. **Tenha um "cérebro": Obsidian + Graphify.** O **Obsidian** (gratuito) guarda as anotações: decisões, ideias e o que deu certo. O **Graphify** (skill `graphify`) monta um mapa que liga essas notas, seus projetos e o código. Antes de começar qualquer tarefa, o Claude consulta os dois, em vez de você explicar tudo de novo. Passo a passo em [CEREBRO.md](CEREBRO.md).
 12. **Em projetos com código, use Git e uma branch por mudança.** Nunca mexa direto na `main`: se der errado, é só descartar a branch.
 13. **Guarde o que funcionou para reaproveitar** (efeitos, scripts, modelos de texto). Da próxima vez, o Claude começa dali.
 
