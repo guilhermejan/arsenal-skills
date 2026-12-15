@@ -20,7 +20,7 @@
  },
  "por_que": {
   "skill-inspector": "Reviews any skill BEFORE you install it. Always use it; it is the first one to install.",
-  "ecc": "Full package for big projects: 300+ skills, agents, commands and automations. Installs as a plugin.",
+  "ecc": "Full package for big projects: one pack with hundreds of skills, agents, commands and automations inside. Installs as a plugin.",
   "find-skills": "Finds and installs new skills for you.",
   "graphify": "Maps a whole project so Claude understands it without reading everything.",
   "knowledge-work-plugins": "A whole team (sales, legal, finance...) in official Anthropic plugins. In the terminal: claude plugin marketplace add anthropics/knowledge-work-plugins, then claude plugin install sales@knowledge-work-plugins (swap sales for the area you need).",
@@ -55,7 +55,7 @@
   "doomscroll": "Know what's trending about a topic without scrolling the feed. Paid per call (cents per search; treg gives US$1 of starting credit) and needs a treg.to account. The official installer is curl | sh: read it first. Apache 2.0 license with extra terms."
  },
  "descricao": {
-  "ecc": "Everything Claude Code: full package with 300+ skills, agents, commands and hooks for big projects. Installs as a plugin.",
+  "ecc": "Everything Claude Code: package with hundreds of its own skills, agents, commands and hooks (counted as one item here) for big projects. Installs as a plugin.",
   "knowledge-work-plugins": "Official Anthropic plugins for everyday work: sales, legal, finance, marketing, HR, support, data and product.",
   "stitch-skills": "16 Google skills to create app screens and websites from a prompt with Stitch (design system, components, export to code).",
   "marketingskills": "53 marketing skills: conversion (CRO), copywriting, SEO, ads, email, launches, pricing and analytics.",
