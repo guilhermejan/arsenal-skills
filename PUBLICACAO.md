@@ -59,3 +59,13 @@ Aprovada pelo dono em 15/12/2026 ("Sim, publica").
   - o catálogo tem 197 skills, com `rea` na categoria Segurança;
   - o roteiro tem a orientação sobre o `rea-agents setup`;
   - o topo mostra "as 197 skills mais úteis".
+
+## Publicação 5 — 15/12/2026
+
+- **O quê:** "para que serve" em PT/EN para todas as skills (PR #9), guia "o melhor e o mais barato" por ocasião, regra CLAUDE-escolha/choice e 7 ferramentas novas (PR #10).
+- **Commit publicado:** 9d2f0ff (merge da PR #10 na main). Destino: projeto Vercel `claudestartshere`, produção https://claudestartshere.vercel.app.
+- **Conferido no ar:**
+  - navegador em pt-BR recebe a página em PT e en-US recebe a página em EN, as duas com a seção de ocasiões;
+  - ocasioes.md, occasions.md, instalar.md (com o passo 3c), catalogo.json e llms.txt respondem 200;
+  - o catálogo tem 209 skills, todas com "para que serve", e 155 estão no repositório;
+  - a varredura de dados pessoais nas páginas não achou nada.
