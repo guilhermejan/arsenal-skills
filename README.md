@@ -2,7 +2,7 @@
 
 🇺🇸 English · 🇧🇷 [Português](README.pt-BR.md)
 
-All the most useful skills for your Claude Code, beginner or not: **202** skills in one place, grouped by area, each with its source, plus a step-by-step guide for anyone starting from zero.
+All the most useful skills for your Claude Code, beginner or not: **209** skills in one place, grouped by area, each with its source, plus a step-by-step guide for anyone starting from zero.
 
 **Website:** https://claudestartshere.vercel.app (opens in your browser's language)
 
@@ -25,7 +25,8 @@ Before any other skill, from anywhere, use **[skill-inspector](https://github.co
 | File | What it is for |
 |---|---|
 | [START-HERE.md](START-HERE.md) | From zero: what a skill is, how to install Claude Code, your first request |
-| [CATALOGO.md](CATALOGO.md) | All 202 skills by area, with a description and a link to the source (Portuguese headings) |
+| [CATALOGO.md](CATALOGO.md) | All 209 skills by area, with a description and a link to the source (Portuguese headings) |
+| [OCCASIONS.md](OCCASIONS.md) | The best and the cheapest skills for each occasion (video, YouTube, website, SEO, sales, finance...), plus the rule that makes Claude always pick them |
 | [BRAIN.md](BRAIN.md) | Build your brain: Obsidian (memory) + Graphify (map) + the rule in `CLAUDE.md` |
 | [LESSONS.md](LESSONS.md) | What worked: security, how to work with Claude, memory, costs |
 | [INSTALAR.md](INSTALAR.md) | The script Claude follows to install (with security review). Claude talks to you in your language. |
@@ -37,7 +38,7 @@ Before any other skill, from anywhere, use **[skill-inspector](https://github.co
 
 Most skills were created by other people and companies (Cloudflare, Google, HeyGen, Emil Kowalski, NVIDIA, Trail of Bits, obra/superpowers and others).
 - The **104 with permissive licenses** (MIT, Apache 2.0, CC-BY) are copied, unchanged, from their official sources into [skills/terceiros/](skills/terceiros). Each one has an `ORIGEM.md` (author and source), and the original license is in [_licencas/](skills/terceiros/_licencas).
-- The **other 47** are link-only. This covers Remotion, Anthropic's document skills, plugins such as ECC and REA, apps such as Maestri and PentAGI, and anything without a copy license or too big to copy. The installer fetches them from the official source.
+- The **other 54** are link-only. This covers Remotion, Anthropic's document skills, plugins such as ECC and REA, apps such as Maestri and PentAGI, and anything without a copy license or too big to copy. The installer fetches them from the official source.
 
 ## Skills made for this pack
 

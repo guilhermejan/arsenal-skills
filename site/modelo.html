@@ -56,6 +56,14 @@ h2 em{font-style:normal;color:var(--accent)}
 .guard-card strong{display:block;font-family:var(--display);font-size:clamp(1.6rem,3vw,2.2rem);margin:.5rem 0 .8rem}
 .guard-card ul{padding-left:1.1rem;color:var(--muted)}
 .guard-card li{margin:.3rem 0}
+.ocas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
+.oca{background:var(--bg);padding:1.3rem 1.3rem 1.4rem}
+.oca h3{font-size:1.05rem;margin:0 0 .3rem}
+.oca .quem{color:var(--muted);font-size:.9rem;margin:0 0 .8rem}
+.oca ul{list-style:none;padding:0;margin:0 0 .8rem;font-size:.9rem}
+.oca li{margin:.35rem 0}
+.oca .bar{font-size:.85rem;margin:0}
+.oca .bar b{color:var(--accent)}
 .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
 .rec{background:var(--bg);padding:1.3rem 1.2rem}
 .rec code{font:700 .95rem var(--mono);color:var(--paper)}
@@ -90,7 +98,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">CLAUDE<span>/</span>STARTS<span>/</span>HERE</a>
-<nav><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#catalogo">Catálogo</a><a href="#cerebro">Cérebro</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a><a class="lang" href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
+<nav><a href="#como">Como funciona</a><a href="#seguranca">Segurança</a><a href="#ocasioes">Ocasiões</a><a href="#catalogo">Catálogo</a><a href="#cerebro">Cérebro</a><a href="#licoes">Lições</a><a href="__REPO__">GitHub</a><a class="lang" href="/en/" hreflang="en" lang="en">EN</a></nav></div></header>
 <main>
 <div class="wrap hero">
 <span class="tag">Arsenal Skills · as __N__ skills mais úteis pro seu Claude Code, iniciante ou não</span>
@@ -147,6 +155,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 <div class="recs" id="recs"></div>
 </div></section>
 
+<section id="ocasioes"><div class="wrap">
+<h2>Para cada <em>ocasião</em></h2>
+<p class="sub">O Claude entende o que você faz e escolhe sempre o melhor e o mais barato. Na dúvida, ele pergunta.</p>
+<div class="ocas" id="ocas"></div>
+</div></section>
+
 <section id="catalogo"><div class="wrap">
 <h2>Todas as <em>__N__ skills</em></h2>
 <p class="sub">Todas com a origem. As minhas e as de licença livre estão no <a href="__REPO__">repositório Arsenal</a> (marca <span class="badge">no repo</span>); as demais o Claude busca na fonte oficial.</p>
@@ -183,6 +197,8 @@ const DATA=__DATA__;
 const $=s=>document.querySelector(s);
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const origem=x=>(x.tipo==='proprio'?`<a href="__REPO__/tree/main/${esc(x.link)}">própria</a>`:(x.link?`<a href="${esc(x.link)}">${esc(x.origem)}</a>`:esc(x.origem)))+(x.no_repo?`<a class="badge" href="__REPO__/tree/main/${esc(x.no_repo)}">no repo</a>`:'');
+const OCAS=__OCAS__;
+$('#ocas').innerHTML=OCAS.map(o=>`<div class="oca"><h3>${esc(o.nome)}</h3><p class="quem">${esc(o.quem)}</p><ul>${o.melhor.map(([n,d])=>`<li><code>${esc(n)}</code> ${esc(d)}</li>`).join('')}</ul><p class="bar"><b>Mais barato:</b> ${o.barato.map(n=>`<code>${esc(n)}</code>`).join(' ')}<br>${esc(o.custo)}</p></div>`).join('');
 $('#recs').innerHTML=DATA.filter(x=>x.recomendada).map(x=>`<div class="rec"><code>${esc(x.nome)}</code><p>${esc(x.por_que)}</p>${x.link?`<a href="${x.tipo==='proprio'?'__REPO__/tree/main/'+esc(x.link):esc(x.link)}">${esc(x.origem)} →</a>`:''}</div>`).join('');
 const cats=[...new Set(DATA.map(x=>x.categoria))].sort((a,b)=>a.localeCompare(b,'pt'));
 let cat='';

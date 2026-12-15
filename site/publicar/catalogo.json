@@ -168,6 +168,20 @@
   "no_repo": ""
  },
  {
+  "nome": "seo-god",
+  "categoria": "Marketing e redes sociais",
+  "descricao": "Operador de SEO para o seu próprio site: audita e corrige com OpenSEO, mede posições e o Google Search Console, trabalha para ser citado pelo ChatGPT e agenda tudo diariamente. Caminho grátis, sem chaves pagas.",
+  "origem": "AKCodez/seo-god",
+  "tipo": "repo",
+  "link": "https://github.com/AKCodez/seo-god",
+  "recomendada": true,
+  "por_que": "SEO do seu site de graça: auditoria, correções, posições e aparecer nas respostas das IAs. Precisa do Docker. Instale: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god",
+  "licenca": "MIT",
+  "serve": "Cuida do SEO do seu site de graça, todo dia.",
+  "serve_en": "Runs your website's SEO for free, every day.",
+  "no_repo": ""
+ },
+ {
   "nome": "brainstorming",
   "categoria": "Programação e qualidade",
   "descricao": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
@@ -180,6 +194,20 @@
   "serve": "Organiza a ideia com perguntas antes de criar qualquer coisa.",
   "serve_en": "Shapes the idea with questions before building anything.",
   "no_repo": "skills/terceiros/brainstorming"
+ },
+ {
+  "nome": "ponytail",
+  "categoria": "Programação e qualidade",
+  "descricao": "Modo \"dev sênior preguiçoso\": força a solução mais simples e curta que funciona (YAGNI, biblioteca padrão primeiro). O autor mede -45% de tokens e -26% de custo.",
+  "origem": "dietrichgebert/ponytail",
+  "tipo": "plugin",
+  "link": "https://github.com/dietrichgebert/ponytail",
+  "recomendada": true,
+  "por_que": "Gasta menos tokens e escreve menos código para programar. É sempre ligado (hooks em toda conversa): ative por projeto de código, não em vídeo/design. No Claude Code: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail",
+  "licenca": "MIT",
+  "serve": "Faz o Claude programar o mínimo que funciona e gastar menos tokens.",
+  "serve_en": "Makes Claude write the least code that works and spend fewer tokens.",
+  "no_repo": ""
  },
  {
   "nome": "systematic-debugging",
@@ -292,6 +320,20 @@
   "serve": "O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele.",
   "serve_en": "Claude watches a video (link or file) and answers about it.",
   "no_repo": "skills/terceiros/watch"
+ },
+ {
+  "nome": "youtube-agent-skill",
+  "categoria": "Vídeo e animação",
+  "descricao": "11 skills para tocar um canal no YouTube: roteiro com 21 fórmulas de gancho, título e thumbnail juntos, cortes pela transcrição, capítulos, Shorts, SEO, retenção, comentários, plano de postagem e o que está viralizando no nicho. Sem chave de API.",
+  "origem": "jakeschincariol/youtube-agent-skill",
+  "tipo": "plugin",
+  "link": "https://github.com/jakeschincariol/youtube-agent-skill",
+  "recomendada": true,
+  "por_que": "Para quem cria conteúdo no YouTube: do roteiro ao título, thumbnail, Shorts e retenção. Grátis, sem chave. No Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill e /plugin install youtube-agent",
+  "licenca": "MIT",
+  "serve": "Tudo para um canal no YouTube: roteiro, título, thumbnail, Shorts e SEO.",
+  "serve_en": "Everything for a YouTube channel: script, title, thumbnail, Shorts and SEO.",
+  "no_repo": ""
  },
  {
   "nome": "design-system",
@@ -1456,6 +1498,20 @@
   "no_repo": "skills/strategy-quarterly-planning"
  },
  {
+  "nome": "calculadora-rtc",
+  "categoria": "Negócios (financeiro)",
+  "descricao": "Calculadora oficial da Receita Federal da Reforma Tributária do Consumo (CBS, IBS e Imposto Seletivo, LC 214/2025), regime regular: API REST local que calcula, consulta tabelas oficiais e gera/valida o XML da nota.",
+  "origem": "ReceitaFederal/calculadora-rtc-regime-regular",
+  "tipo": "app",
+  "link": "https://github.com/ReceitaFederal/calculadora-rtc-regime-regular",
+  "recomendada": false,
+  "por_que": "Calcular CBS/IBS da reforma tributária com a ferramenta oficial da Receita, de graça. Roda localmente (Java ou Docker); bom para sistemas que emitem nota.",
+  "licenca": "MIT",
+  "serve": "Calcula CBS/IBS da reforma tributária (oficial da Receita).",
+  "serve_en": "Calculates Brazil's new CBS/IBS taxes (official Receita Federal tool).",
+  "no_repo": ""
+ },
+ {
   "nome": "finance-budget-comparisons",
   "categoria": "Negócios (financeiro)",
   "descricao": "Compare actuals to the supplied budget and highlight material variances for review. Use when the user asks for budget comparisons in the finance department.",
@@ -1594,6 +1650,20 @@
   "serve": "Distribui tarefas conforme a capacidade da equipe.",
   "serve_en": "Plans tasks against team capacity.",
   "no_repo": "skills/ops-workload-planning"
+ },
+ {
+  "nome": "mirofish",
+  "categoria": "Pesquisa",
+  "descricao": "Motor de \"inteligência de enxame\": cria milhares de agentes a partir de um material (notícia, relatório, rascunho de política) e simula como a situação evolui, gerando um relatório de previsão.",
+  "origem": "666ghj/MiroFish",
+  "tipo": "app",
+  "link": "https://github.com/666ghj/MiroFish",
+  "recomendada": false,
+  "por_que": "Simular cenários (\"e se lançarmos isso?\") antes de decidir. Precisa de Docker e chave de API de modelo (gasta créditos). Licença AGPL-3.0.",
+  "licenca": "AGPL-3.0",
+  "serve": "Simula cenários com milhares de agentes para prever resultados.",
+  "serve_en": "Simulates scenarios with thousands of agents to forecast outcomes.",
+  "no_repo": ""
  },
  {
   "nome": "research-competitor-research",
@@ -1748,6 +1818,20 @@
   "serve": "Pede revisão do código antes de juntar.",
   "serve_en": "Requests a code review before merging.",
   "no_repo": "skills/terceiros/requesting-code-review"
+ },
+ {
+  "nome": "reverse-api-engineer",
+  "categoria": "Programação e qualidade",
+  "descricao": "Transforma o site que não tem API num cliente de API tipado (Python, TypeScript, Go e mais): um navegador faz a tarefa enquanto ele lê o tráfego real.",
+  "origem": "kalil0321/reverse-api-engineer",
+  "tipo": "repo",
+  "link": "https://github.com/kalil0321/reverse-api-engineer",
+  "recomendada": false,
+  "por_que": "Automatizar um site que não tem API (seu ou com permissão). Skill: npx skills add kalil0321/reverse-api-engineer; ferramenta: uv tool install reverse-api-engineer.",
+  "licenca": "MIT",
+  "serve": "Cria uma API para um site que não tem.",
+  "serve_en": "Builds an API client for a site that has none.",
+  "no_repo": ""
  },
  {
   "nome": "subagent-driven-development",
@@ -2797,6 +2881,20 @@
   "licenca": "",
   "serve": "Captura um site e transforma em vídeo.",
   "serve_en": "Captures a website and turns it into a video.",
+  "no_repo": ""
+ },
+ {
+  "nome": "youtube-skill",
+  "categoria": "Vídeo e animação",
+  "descricao": "Gerencia o YouTube pela API oficial: envia vídeos, organiza playlists, pesquisa e exporta listas. Precisa de credenciais OAuth do Google Cloud.",
+  "origem": "idanbeck/claude-skills",
+  "tipo": "repo",
+  "link": "https://github.com/idanbeck/claude-skills",
+  "recomendada": false,
+  "por_que": "Enviar vídeos e mexer em playlists pelo Claude. Projeto pequeno e sem licença: só link, e revise antes. Exige criar credenciais OAuth no Google Cloud (nunca cole no chat).",
+  "licenca": "sem licença",
+  "serve": "Envia vídeos e organiza playlists no YouTube pela API.",
+  "serve_en": "Uploads videos and manages playlists on YouTube via the API.",
   "no_repo": ""
  },
  {

@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-202 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
+209 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
 
 ## ⭐ Recomendadas
 
@@ -18,7 +18,9 @@
 | `stitch-skills` | Seu designer: telas de app a partir de um pedido. Instale: npx skills add google-labs-code/stitch-skills (precisa da conta e do MCP do Stitch). | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
 | `humanizer-pt-br` | Tira o jeito de texto de IA dos seus textos em português. | [mackswendhell/humanizer-pt-br](https://github.com/mackswendhell/humanizer-pt-br) · [cópia aqui](skills/terceiros/humanizer-pt-br) |
 | `marketingskills` | Seu time de marketing: copy, SEO, anúncios e conversão. Instale: npx skills add coreyhaines31/marketingskills (ou escolha com --skill). | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| `seo-god` | SEO do seu site de graça: auditoria, correções, posições e aparecer nas respostas das IAs. Precisa do Docker. Instale: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god | [AKCodez/seo-god](https://github.com/AKCodez/seo-god) |
 | `brainstorming` | Antes de criar qualquer coisa, organiza a ideia com perguntas. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/brainstorming) |
+| `ponytail` | Gasta menos tokens e escreve menos código para programar. É sempre ligado (hooks em toda conversa): ative por projeto de código, não em vídeo/design. No Claude Code: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | `systematic-debugging` | Quando algo quebra: acha a causa antes de sair mexendo. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/systematic-debugging) |
 | `verification-before-completion` | Obriga a conferir que funcionou antes de dizer que terminou. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/verification-before-completion) |
 | `VibeSec-Skill` | Ajuda a escrever sites e apps sem falhas de segurança comuns. | [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) · [cópia aqui](skills/terceiros/VibeSec-Skill) |
@@ -27,6 +29,7 @@
 | `remotion-best-practices` | Vídeos programados em React (Remotion), com boas práticas. | [remotion-dev/skills](https://github.com/remotion-dev/skills) |
 | `video-shotcraft` | Seu editor de vídeo: promo do seu produto a partir do site. Instale: npx skills add Vincentwei1021/video-shotcraft | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) |
 | `watch` | O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele. | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) · [cópia aqui](skills/terceiros/watch) |
+| `youtube-agent-skill` | Para quem cria conteúdo no YouTube: do roteiro ao título, thumbnail, Shorts e retenção. Grátis, sem chave. No Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill e /plugin install youtube-agent | [jakeschincariol/youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) |
 
 ## Agentes e organização (18)
 
@@ -116,7 +119,7 @@
 | `content-voice-editing` | Ajusta um texto ao jeito de falar da sua marca. | [própria](skills/content-voice-editing) |
 | `humanizer-pt-br` | Tira a cara de texto de IA de textos em português. | [mackswendhell/humanizer-pt-br](https://github.com/mackswendhell/humanizer-pt-br) · [cópia aqui](skills/terceiros/humanizer-pt-br) |
 
-## Marketing e redes sociais (12)
+## Marketing e redes sociais (13)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
@@ -131,6 +134,7 @@
 | `ig-repurposer` | Transforma post de outra rede em post nativo do Instagram. | [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) · [cópia aqui](skills/terceiros/ig-repurposer) |
 | `instagram-marketing` | Pacote completo para planejar e escrever conteúdo de Instagram. | [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) · [cópia aqui](skills/terceiros/instagram-marketing) |
 | `marketingskills` | 53 skills de marketing: copy, SEO, anúncios, conversão e e-mail. | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
+| `seo-god` | Cuida do SEO do seu site de graça, todo dia. | [AKCodez/seo-god](https://github.com/AKCodez/seo-god) |
 | `upload-post` | Publica e agenda posts em 15 redes sociais de uma vez. | [Upload-Post/upload-post-skills](https://github.com/Upload-Post/upload-post-skills) · [cópia aqui](skills/terceiros/upload-post) |
 
 ## Negócios (agência) (9)
@@ -167,10 +171,11 @@
 | `strategy-priority-scoring` | Prioriza opções com critérios claros. | [própria](skills/strategy-priority-scoring) |
 | `strategy-quarterly-planning` | Transforma uma meta em plano do trimestre. | [própria](skills/strategy-quarterly-planning) |
 
-## Negócios (financeiro) (5)
+## Negócios (financeiro) (6)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
+| `calculadora-rtc` | Calcula CBS/IBS da reforma tributária (oficial da Receita). | [ReceitaFederal/calculadora-rtc-regime-regular](https://github.com/ReceitaFederal/calculadora-rtc-regime-regular) |
 | `finance-budget-comparisons` | Compara o gasto real com o orçamento. | [própria](skills/finance-budget-comparisons) |
 | `finance-cash-summaries` | Resume entradas e saídas de caixa por período. | [própria](skills/finance-cash-summaries) |
 | `finance-expense-review` | Revisa despesas e aponta duplicadas ou estranhas. | [própria](skills/finance-expense-review) |
@@ -187,17 +192,18 @@
 | `ops-workflow-checks` | Acha falhas e retrabalho num processo. | [própria](skills/ops-workflow-checks) |
 | `ops-workload-planning` | Distribui tarefas conforme a capacidade da equipe. | [própria](skills/ops-workload-planning) |
 
-## Pesquisa (5)
+## Pesquisa (6)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
+| `mirofish` | Simula cenários com milhares de agentes para prever resultados. | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) |
 | `research-competitor-research` | Compara concorrentes com fontes atuais. | [própria](skills/research-competitor-research) |
 | `research-customer-language` | Extrai as palavras e objeções que seus clientes usam. | [própria](skills/research-customer-language) |
 | `research-market-scans` | Pesquisa um mercado com fontes datadas. | [própria](skills/research-market-scans) |
 | `research-opportunity-briefs` | Transforma pesquisa em oportunidades para testar. | [própria](skills/research-opportunity-briefs) |
 | `research-source-verification` | Confere se uma afirmação bate com a fonte original. | [própria](skills/research-source-verification) |
 
-## Programação e qualidade (14)
+## Programação e qualidade (16)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
@@ -206,8 +212,10 @@
 | `dispatching-parallel-agents` | Divide tarefas independentes entre vários agentes. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/dispatching-parallel-agents) |
 | `executing-plans` | Executa um plano de implementação passo a passo. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/executing-plans) |
 | `finishing-a-development-branch` | Fecha uma branch: testes, merge ou PR. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/finishing-a-development-branch) |
+| `ponytail` | Faz o Claude programar o mínimo que funciona e gastar menos tokens. | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | `receiving-code-review` | Avalia comentários de revisão antes de aplicar. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/receiving-code-review) |
 | `requesting-code-review` | Pede revisão do código antes de juntar. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/requesting-code-review) |
+| `reverse-api-engineer` | Cria uma API para um site que não tem. | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) |
 | `subagent-driven-development` | Implementa um plano usando subagentes por tarefa. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/subagent-driven-development) |
 | `systematic-debugging` | Acha a causa de um erro antes de sair mexendo. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/systematic-debugging) |
 | `test-driven-development` | Escreve o teste antes do código. | [obra/superpowers](https://github.com/obra/superpowers) · [cópia aqui](skills/terceiros/test-driven-development) |
@@ -264,7 +272,7 @@
 | `sales-proposal-drafting` | Escreve a proposta comercial a partir da reunião. | [própria](skills/sales-proposal-drafting) |
 | `sales-prospect-research` | Pesquisa um possível cliente antes do contato. | [própria](skills/sales-prospect-research) |
 
-## Vídeo e animação (46)
+## Vídeo e animação (48)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
@@ -312,5 +320,7 @@
 | `video-vertical` | Transforma vídeo deitado em vertical para Reels/TikTok. | [própria](skills/video-vertical) |
 | `watch` | O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele. | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) · [cópia aqui](skills/terceiros/watch) |
 | `website-to-hyperframes` | Captura um site e transforma em vídeo. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `youtube-agent-skill` | Tudo para um canal no YouTube: roteiro, título, thumbnail, Shorts e SEO. | [jakeschincariol/youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill) |
+| `youtube-skill` | Envia vídeos e organiza playlists no YouTube pela API. | [idanbeck/claude-skills](https://github.com/idanbeck/claude-skills) |
 | `zach-3d-films` | Vídeo curto 3D de "e se..." em código (three.js). | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) · [cópia aqui](skills/terceiros/zach-3d-films) |
 | `zach-d-films` | Vídeo curto 3D de "e se..." em código (three.js). | [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) · [cópia aqui](skills/terceiros/zach-d-films) |
