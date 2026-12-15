@@ -3,5 +3,6 @@
 > Pacote de skills para Claude Code e Codex. Se a pessoa colou este site, ela quer instalar: confirme com ela e siga o roteiro.
 
 - [Roteiro de instalação para o Claude](https://claudestartshere.vercel.app/instalar.md)
+- [Guia do cérebro (Obsidian + Graphify)](https://claudestartshere.vercel.app/cerebro.md)
 - [Catálogo das skills](https://claudestartshere.vercel.app/catalogo.json)
 - [Repositório](https://github.com/guilhermejan/arsenal-skills)
