@@ -8,8 +8,7 @@
   "link": "https://github.com/NVIDIA/SkillSpector",
   "recomendada": true,
   "por_que": "Revisa qualquer skill ANTES de instalar. Use sempre, é a primeira a instalar.",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/skill-inspector"
+  "licenca": ""
  },
  {
   "nome": "ecc",
@@ -20,8 +19,7 @@
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": true,
   "por_que": "Pacote completo para projetos grandes: mais de 300 skills, agentes, comandos e automações. Instala como plugin.",
-  "licenca": "MIT",
-  "no_repo": ""
+  "licenca": "MIT"
  },
  {
   "nome": "find-skills",
@@ -32,8 +30,7 @@
   "link": "https://github.com/vercel-labs/skills",
   "recomendada": true,
   "por_que": "Procura e instala skills novas por você.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/find-skills"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "graphify",
@@ -44,8 +41,29 @@
   "link": "https://github.com/Graphify-Labs/graphify",
   "recomendada": true,
   "por_que": "Mapeia um projeto inteiro para o Claude entender sem ler tudo.",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/graphify"
+  "licenca": ""
+ },
+ {
+  "nome": "knowledge-work-plugins",
+  "categoria": "Agentes e organização",
+  "descricao": "Plugins oficiais da Anthropic para trabalho do dia a dia: vendas, jurídico, finanças, marketing, RH, suporte, dados e produto.",
+  "origem": "anthropics/knowledge-work-plugins",
+  "tipo": "plugin",
+  "link": "https://github.com/anthropics/knowledge-work-plugins",
+  "recomendada": true,
+  "por_que": "Um time inteiro (vendas, jurídico, finanças...) em plugins oficiais da Anthropic. No terminal: claude plugin marketplace add anthropics/knowledge-work-plugins e depois claude plugin install sales@knowledge-work-plugins (troque sales pela área).",
+  "licenca": "Apache-2.0"
+ },
+ {
+  "nome": "obsidian-skills",
+  "categoria": "Agentes e organização",
+  "descricao": "Skills oficiais do Obsidian: o Claude passa a escrever notas, Bases e Canvas no formato certo do seu cofre.",
+  "origem": "obsidianmd/obsidian-skills",
+  "tipo": "plugin",
+  "link": "https://github.com/obsidianmd/obsidian-skills",
+  "recomendada": true,
+  "por_que": "Oficial do Obsidian: ensina o Claude a escrever direito no seu cérebro. No Claude Code: /plugin marketplace add obsidianmd/obsidian-skills e /plugin install obsidian@obsidian-skills",
+  "licenca": "MIT"
  },
  {
   "nome": "design-taste-frontend",
@@ -56,8 +74,7 @@
   "link": "https://github.com/Leonxlnx/taste-skill",
   "recomendada": true,
   "por_que": "Sites e landing pages com cara profissional, sem visual genérico de IA.",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "emil-design-eng",
@@ -68,8 +85,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": true,
   "por_que": "Animações e detalhes de interface que parecem de produto caro.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/emil-design-eng"
+  "licenca": ""
  },
  {
   "nome": "impeccable",
@@ -80,8 +96,18 @@
   "link": "https://github.com/pbakaus/impeccable",
   "recomendada": true,
   "por_que": "Revisa e melhora qualquer interface: layout, cores, textos, acessibilidade.",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/impeccable"
+  "licenca": ""
+ },
+ {
+  "nome": "stitch-skills",
+  "categoria": "Design e frontend",
+  "descricao": "16 skills do Google para criar telas de app e sites a partir de um pedido, com o Stitch (design system, componentes, exportar para código).",
+  "origem": "google-labs-code/stitch-skills",
+  "tipo": "repo",
+  "link": "https://github.com/google-labs-code/stitch-skills",
+  "recomendada": true,
+  "por_que": "Seu designer: telas de app a partir de um pedido. Instale: npx skills add google-labs-code/stitch-skills (precisa da conta e do MCP do Stitch).",
+  "licenca": "Apache-2.0"
  },
  {
   "nome": "humanizer-pt-br",
@@ -92,8 +118,18 @@
   "link": "https://github.com/mackswendhell/humanizer-pt-br",
   "recomendada": true,
   "por_que": "Tira o jeito de texto de IA dos seus textos em português.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/humanizer-pt-br"
+  "licenca": "LICENSE file"
+ },
+ {
+  "nome": "marketingskills",
+  "categoria": "Marketing e redes sociais",
+  "descricao": "53 skills de marketing: conversão (CRO), copy, SEO, anúncios, e-mail, lançamentos, preço e analytics.",
+  "origem": "coreyhaines31/marketingskills",
+  "tipo": "repo",
+  "link": "https://github.com/coreyhaines31/marketingskills",
+  "recomendada": true,
+  "por_que": "Seu time de marketing: copy, SEO, anúncios e conversão. Instale: npx skills add coreyhaines31/marketingskills (ou escolha com --skill).",
+  "licenca": "MIT"
  },
  {
   "nome": "brainstorming",
@@ -104,8 +140,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": true,
   "por_que": "Antes de criar qualquer coisa, organiza a ideia com perguntas.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/brainstorming"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "systematic-debugging",
@@ -116,8 +151,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": true,
   "por_que": "Quando algo quebra: acha a causa antes de sair mexendo.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/systematic-debugging"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "verification-before-completion",
@@ -128,8 +162,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": true,
   "por_que": "Obriga a conferir que funcionou antes de dizer que terminou.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/verification-before-completion"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "VibeSec-Skill",
@@ -140,8 +173,7 @@
   "link": "https://github.com/BehiSecc/VibeSec-Skill",
   "recomendada": true,
   "por_que": "Ajuda a escrever sites e apps sem falhas de segurança comuns.",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/VibeSec-Skill"
+  "licenca": ""
  },
  {
   "nome": "hyperframes",
@@ -152,8 +184,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": true,
   "por_que": "Cria vídeos e animações em HTML: legendas, títulos, transições.",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/hyperframes"
+  "licenca": ""
  },
  {
   "nome": "remotion-best-practices",
@@ -164,8 +195,18 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": true,
   "por_que": "Vídeos programados em React (Remotion), com boas práticas.",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
+ },
+ {
+  "nome": "video-shotcraft",
+  "categoria": "Vídeo e animação",
+  "descricao": "Filmes promocionais com cara de cinema a partir do seu próprio site, editáveis, feitos com Remotion (152 receitas de plano).",
+  "origem": "Vincentwei1021/video-shotcraft",
+  "tipo": "repo",
+  "link": "https://github.com/Vincentwei1021/video-shotcraft",
+  "recomendada": true,
+  "por_que": "Seu editor de vídeo: promo do seu produto a partir do site. Instale: npx skills add Vincentwei1021/video-shotcraft",
+  "licenca": "Apache-2.0"
  },
  {
   "nome": "watch",
@@ -176,8 +217,7 @@
   "link": "https://github.com/bradautomates/claude-video",
   "recomendada": true,
   "por_que": "O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele.",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/watch"
+  "licenca": "MIT"
  },
  {
   "nome": "design-system",
@@ -188,8 +228,7 @@
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/design-system"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "maestri",
@@ -200,8 +239,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-chat",
@@ -212,8 +250,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-computer",
@@ -224,8 +261,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-manager",
@@ -236,8 +272,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-portal",
@@ -248,8 +283,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-portal-devices",
@@ -260,8 +294,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-routines",
@@ -272,8 +305,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "maestri-workspace",
@@ -284,8 +316,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "marketing-campaign",
@@ -296,8 +327,7 @@
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/marketing-campaign"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "team-agent-orchestration",
@@ -308,8 +338,7 @@
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/team-agent-orchestration"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "workspace-surface-audit",
@@ -320,8 +349,7 @@
   "link": "https://github.com/affaan-m/ECC",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/workspace-surface-audit"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "bigquery-basics",
@@ -332,8 +360,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/bigquery-basics"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "data-manager-api-audience-ingestion",
@@ -344,8 +371,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/data-manager-api-audience-ingestion"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "data-manager-api-event-ingestion",
@@ -356,8 +382,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/data-manager-api-event-ingestion"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "data-manager-api-setup",
@@ -368,8 +393,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/data-manager-api-setup"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "data-manager-api-troubleshooting",
@@ -380,8 +404,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/data-manager-api-troubleshooting"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "finding-google-skills",
@@ -392,8 +415,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/finding-google-skills"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "google-ads-api-account-diagnostics",
@@ -404,8 +426,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/google-ads-api-account-diagnostics"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "google-ads-api-mcp-setup",
@@ -416,8 +437,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/google-ads-api-mcp-setup"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "google-ads-api-quickstart",
@@ -428,8 +448,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/google-ads-api-quickstart"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "google-analytics-admin-api-basics",
@@ -440,8 +459,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/google-analytics-admin-api-basics"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "google-analytics-data-api-basics",
@@ -452,8 +470,7 @@
   "link": "https://github.com/google/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/google-analytics-data-api-basics"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "animate",
@@ -464,8 +481,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/animate"
+  "licenca": ""
  },
  {
   "nome": "animate-expo",
@@ -476,8 +492,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/animate-expo"
+  "licenca": ""
  },
  {
   "nome": "animation-performance",
@@ -488,8 +503,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/animation-performance"
+  "licenca": ""
  },
  {
   "nome": "animation-vocabulary",
@@ -500,8 +514,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/animation-vocabulary"
+  "licenca": ""
  },
  {
   "nome": "apple-design",
@@ -512,8 +525,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/apple-design"
+  "licenca": ""
  },
  {
   "nome": "ask-sonner",
@@ -524,8 +536,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ask-sonner"
+  "licenca": ""
  },
  {
   "nome": "brag",
@@ -536,8 +547,7 @@
   "link": "https://github.com/latent-spaces/brag",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": ""
+  "licenca": "LICENSE file"
  },
  {
   "nome": "break-ui",
@@ -548,8 +558,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/break-ui"
+  "licenca": ""
  },
  {
   "nome": "find-animation-opportunities",
@@ -560,8 +569,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/find-animation-opportunities"
+  "licenca": ""
  },
  {
   "nome": "improve-animations",
@@ -572,8 +580,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/improve-animations"
+  "licenca": ""
  },
  {
   "nome": "mobile-native",
@@ -584,8 +591,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/mobile-native"
+  "licenca": ""
  },
  {
   "nome": "pick-ui-library",
@@ -596,8 +602,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/pick-ui-library"
+  "licenca": ""
  },
  {
   "nome": "prototype",
@@ -608,8 +613,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/prototype"
+  "licenca": ""
  },
  {
   "nome": "remove-animations",
@@ -620,8 +624,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/remove-animations"
+  "licenca": ""
  },
  {
   "nome": "review-animations",
@@ -632,8 +635,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/review-animations"
+  "licenca": ""
  },
  {
   "nome": "unslop",
@@ -644,8 +646,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "CC-BY-4.0",
-  "no_repo": ""
+  "licenca": "CC-BY-4.0"
  },
  {
   "nome": "write-swift",
@@ -656,8 +657,7 @@
   "link": "https://github.com/emilkowalski/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/write-swift"
+  "licenca": ""
  },
  {
   "nome": "docx",
@@ -668,8 +668,7 @@
   "link": "https://github.com/anthropics/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "ver repositório",
-  "no_repo": ""
+  "licenca": "ver repositório"
  },
  {
   "nome": "pdf",
@@ -680,8 +679,7 @@
   "link": "https://github.com/anthropics/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "ver repositório",
-  "no_repo": ""
+  "licenca": "ver repositório"
  },
  {
   "nome": "pptx",
@@ -692,8 +690,7 @@
   "link": "https://github.com/anthropics/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "ver repositório",
-  "no_repo": ""
+  "licenca": "ver repositório"
  },
  {
   "nome": "skill-creator",
@@ -704,8 +701,7 @@
   "link": "https://github.com/anthropics/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "ver repositório",
-  "no_repo": ""
+  "licenca": "ver repositório"
  },
  {
   "nome": "xlsx",
@@ -716,8 +712,7 @@
   "link": "https://github.com/anthropics/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "ver repositório",
-  "no_repo": ""
+  "licenca": "ver repositório"
  },
  {
   "nome": "content-angle-research",
@@ -728,8 +723,7 @@
   "link": "skills/content-angle-research",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-angle-research"
+  "licenca": ""
  },
  {
   "nome": "content-carousel-outlining",
@@ -740,8 +734,7 @@
   "link": "skills/content-carousel-outlining",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-carousel-outlining"
+  "licenca": ""
  },
  {
   "nome": "content-content-repurposing",
@@ -752,8 +745,7 @@
   "link": "skills/content-content-repurposing",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-content-repurposing"
+  "licenca": ""
  },
  {
   "nome": "content-hook-writing",
@@ -764,8 +756,7 @@
   "link": "skills/content-hook-writing",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-hook-writing"
+  "licenca": ""
  },
  {
   "nome": "content-script-drafting",
@@ -776,8 +767,7 @@
   "link": "skills/content-script-drafting",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-script-drafting"
+  "licenca": ""
  },
  {
   "nome": "content-voice-editing",
@@ -788,8 +778,7 @@
   "link": "skills/content-voice-editing",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/content-voice-editing"
+  "licenca": ""
  },
  {
   "nome": "ig-audience-insights",
@@ -800,8 +789,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-audience-insights"
+  "licenca": ""
  },
  {
   "nome": "ig-caption-writer",
@@ -812,8 +800,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-caption-writer"
+  "licenca": ""
  },
  {
   "nome": "ig-carousel-planner",
@@ -824,8 +811,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-carousel-planner"
+  "licenca": ""
  },
  {
   "nome": "ig-content-planner",
@@ -836,8 +822,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-content-planner"
+  "licenca": ""
  },
  {
   "nome": "ig-hashtag-strategist",
@@ -848,8 +833,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-hashtag-strategist"
+  "licenca": ""
  },
  {
   "nome": "ig-hook-extractor",
@@ -860,8 +844,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-hook-extractor"
+  "licenca": ""
  },
  {
   "nome": "ig-humanizer",
@@ -872,8 +855,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-humanizer"
+  "licenca": ""
  },
  {
   "nome": "ig-profile-optimizer",
@@ -884,8 +866,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-profile-optimizer"
+  "licenca": ""
  },
  {
   "nome": "ig-repurposer",
@@ -896,8 +877,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/ig-repurposer"
+  "licenca": ""
  },
  {
   "nome": "instagram-marketing",
@@ -908,8 +888,7 @@
   "link": "https://github.com/sergebulaev/instagram-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/instagram-marketing"
+  "licenca": ""
  },
  {
   "nome": "upload-post",
@@ -920,8 +899,7 @@
   "link": "https://github.com/Upload-Post/upload-post-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/upload-post"
+  "licenca": "MIT"
  },
  {
   "nome": "agency-analytics-reporting",
@@ -932,8 +910,7 @@
   "link": "skills/agency-analytics-reporting",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-analytics-reporting"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-financial-analysis",
@@ -944,8 +921,7 @@
   "link": "skills/agency-financial-analysis",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-financial-analysis"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-instagram-curation",
@@ -956,8 +932,7 @@
   "link": "skills/agency-instagram-curation",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-instagram-curation"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-interface-design",
@@ -968,8 +943,7 @@
   "link": "skills/agency-interface-design",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-interface-design"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-marketing-strategy",
@@ -980,8 +954,7 @@
   "link": "skills/agency-marketing-strategy",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-marketing-strategy"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-operations-planning",
@@ -992,8 +965,7 @@
   "link": "skills/agency-operations-planning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-operations-planning"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-paid-media",
@@ -1004,8 +976,7 @@
   "link": "skills/agency-paid-media",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-paid-media"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-sales-discovery",
@@ -1016,8 +987,7 @@
   "link": "skills/agency-sales-discovery",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-sales-discovery"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "agency-security-review",
@@ -1028,8 +998,7 @@
   "link": "skills/agency-security-review",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": "skills/agency-security-review"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "delivery-client-handovers",
@@ -1040,8 +1009,7 @@
   "link": "skills/delivery-client-handovers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/delivery-client-handovers"
+  "licenca": ""
  },
  {
   "nome": "delivery-client-onboarding",
@@ -1052,8 +1020,7 @@
   "link": "skills/delivery-client-onboarding",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/delivery-client-onboarding"
+  "licenca": ""
  },
  {
   "nome": "delivery-milestone-planning",
@@ -1064,8 +1031,7 @@
   "link": "skills/delivery-milestone-planning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/delivery-milestone-planning"
+  "licenca": ""
  },
  {
   "nome": "delivery-project-briefs",
@@ -1076,8 +1042,7 @@
   "link": "skills/delivery-project-briefs",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/delivery-project-briefs"
+  "licenca": ""
  },
  {
   "nome": "delivery-quality-checks",
@@ -1088,8 +1053,7 @@
   "link": "skills/delivery-quality-checks",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/delivery-quality-checks"
+  "licenca": ""
  },
  {
   "nome": "strategy-decision-reviews",
@@ -1100,8 +1064,7 @@
   "link": "skills/strategy-decision-reviews",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/strategy-decision-reviews"
+  "licenca": ""
  },
  {
   "nome": "strategy-experiment-planning",
@@ -1112,8 +1075,7 @@
   "link": "skills/strategy-experiment-planning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/strategy-experiment-planning"
+  "licenca": ""
  },
  {
   "nome": "strategy-offer-positioning",
@@ -1124,8 +1086,7 @@
   "link": "skills/strategy-offer-positioning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/strategy-offer-positioning"
+  "licenca": ""
  },
  {
   "nome": "strategy-priority-scoring",
@@ -1136,8 +1097,7 @@
   "link": "skills/strategy-priority-scoring",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/strategy-priority-scoring"
+  "licenca": ""
  },
  {
   "nome": "strategy-quarterly-planning",
@@ -1148,8 +1108,7 @@
   "link": "skills/strategy-quarterly-planning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/strategy-quarterly-planning"
+  "licenca": ""
  },
  {
   "nome": "finance-budget-comparisons",
@@ -1160,8 +1119,7 @@
   "link": "skills/finance-budget-comparisons",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/finance-budget-comparisons"
+  "licenca": ""
  },
  {
   "nome": "finance-cash-summaries",
@@ -1172,8 +1130,7 @@
   "link": "skills/finance-cash-summaries",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/finance-cash-summaries"
+  "licenca": ""
  },
  {
   "nome": "finance-expense-review",
@@ -1184,8 +1141,7 @@
   "link": "skills/finance-expense-review",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/finance-expense-review"
+  "licenca": ""
  },
  {
   "nome": "finance-invoice-tracking",
@@ -1196,8 +1152,7 @@
   "link": "skills/finance-invoice-tracking",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/finance-invoice-tracking"
+  "licenca": ""
  },
  {
   "nome": "finance-project-margins",
@@ -1208,8 +1163,7 @@
   "link": "skills/finance-project-margins",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/finance-project-margins"
+  "licenca": ""
  },
  {
   "nome": "ops-meeting-actions",
@@ -1220,8 +1174,7 @@
   "link": "skills/ops-meeting-actions",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/ops-meeting-actions"
+  "licenca": ""
  },
  {
   "nome": "ops-process-mapping",
@@ -1232,8 +1185,7 @@
   "link": "skills/ops-process-mapping",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/ops-process-mapping"
+  "licenca": ""
  },
  {
   "nome": "ops-sop-writing",
@@ -1244,8 +1196,7 @@
   "link": "skills/ops-sop-writing",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/ops-sop-writing"
+  "licenca": ""
  },
  {
   "nome": "ops-workflow-checks",
@@ -1256,8 +1207,7 @@
   "link": "skills/ops-workflow-checks",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/ops-workflow-checks"
+  "licenca": ""
  },
  {
   "nome": "ops-workload-planning",
@@ -1268,8 +1218,7 @@
   "link": "skills/ops-workload-planning",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/ops-workload-planning"
+  "licenca": ""
  },
  {
   "nome": "research-competitor-research",
@@ -1280,8 +1229,7 @@
   "link": "skills/research-competitor-research",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/research-competitor-research"
+  "licenca": ""
  },
  {
   "nome": "research-customer-language",
@@ -1292,8 +1240,7 @@
   "link": "skills/research-customer-language",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/research-customer-language"
+  "licenca": ""
  },
  {
   "nome": "research-market-scans",
@@ -1304,8 +1251,7 @@
   "link": "skills/research-market-scans",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/research-market-scans"
+  "licenca": ""
  },
  {
   "nome": "research-opportunity-briefs",
@@ -1316,8 +1262,7 @@
   "link": "skills/research-opportunity-briefs",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/research-opportunity-briefs"
+  "licenca": ""
  },
  {
   "nome": "research-source-verification",
@@ -1328,8 +1273,7 @@
   "link": "skills/research-source-verification",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/research-source-verification"
+  "licenca": ""
  },
  {
   "nome": "diagnosing-superpowers",
@@ -1340,8 +1284,7 @@
   "link": "https://github.com/prime-radiant-inc/superpowers-evals",
   "recomendada": false,
   "por_que": "",
-  "licenca": "LICENSE file",
-  "no_repo": ""
+  "licenca": "LICENSE file"
  },
  {
   "nome": "dispatching-parallel-agents",
@@ -1352,8 +1295,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/dispatching-parallel-agents"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "executing-plans",
@@ -1364,8 +1306,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/executing-plans"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "finishing-a-development-branch",
@@ -1376,8 +1317,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/finishing-a-development-branch"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "receiving-code-review",
@@ -1388,8 +1328,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/receiving-code-review"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "requesting-code-review",
@@ -1400,8 +1339,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/requesting-code-review"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "subagent-driven-development",
@@ -1412,8 +1350,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/subagent-driven-development"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "test-driven-development",
@@ -1424,8 +1361,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/test-driven-development"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "using-git-worktrees",
@@ -1436,8 +1372,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/using-git-worktrees"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "writing-plans",
@@ -1448,8 +1383,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/writing-plans"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "writing-skills",
@@ -1460,8 +1394,7 @@
   "link": "https://github.com/obra/superpowers",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/writing-skills"
+  "licenca": "LICENSE file"
  },
  {
   "nome": "differential-review",
@@ -1472,8 +1405,7 @@
   "link": "https://github.com/trailofbits/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "CC-BY-SA-4.0",
-  "no_repo": "skills/terceiros/differential-review"
+  "licenca": ""
  },
  {
   "nome": "find-security-vulnerabilities-in-code",
@@ -1484,8 +1416,7 @@
   "link": "https://github.com/usestrix/strix",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/find-security-vulnerabilities-in-code"
+  "licenca": "Apache-2.0"
  },
  {
   "nome": "fix-security-vulnerabilities-with-strix",
@@ -1496,8 +1427,7 @@
   "link": "https://github.com/usestrix/strix",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/fix-security-vulnerabilities-with-strix"
+  "licenca": "Apache-2.0"
  },
  {
   "nome": "agents-sdk",
@@ -1508,8 +1438,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/agents-sdk"
+  "licenca": ""
  },
  {
   "nome": "basin",
@@ -1520,8 +1449,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/basin"
+  "licenca": ""
  },
  {
   "nome": "cf-cli",
@@ -1532,8 +1460,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cf-cli"
+  "licenca": ""
  },
  {
   "nome": "cloudflare",
@@ -1544,8 +1471,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cloudflare"
+  "licenca": ""
  },
  {
   "nome": "cloudflare-email-service",
@@ -1556,8 +1482,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cloudflare-email-service"
+  "licenca": ""
  },
  {
   "nome": "cloudflare-one",
@@ -1568,8 +1493,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cloudflare-one"
+  "licenca": ""
  },
  {
   "nome": "cloudflare-one-migrations",
@@ -1580,8 +1504,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cloudflare-one-migrations"
+  "licenca": ""
  },
  {
   "nome": "durable-objects",
@@ -1592,8 +1515,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/durable-objects"
+  "licenca": ""
  },
  {
   "nome": "gateway-workers",
@@ -1604,8 +1526,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/gateway-workers"
+  "licenca": ""
  },
  {
   "nome": "k2",
@@ -1616,8 +1537,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/k2"
+  "licenca": ""
  },
  {
   "nome": "nextjs-on-cloudflare",
@@ -1628,8 +1548,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/nextjs-on-cloudflare"
+  "licenca": ""
  },
  {
   "nome": "sandbox-migrate-to-next",
@@ -1640,8 +1559,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/sandbox-migrate-to-next"
+  "licenca": ""
  },
  {
   "nome": "sandbox-next",
@@ -1652,8 +1570,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/sandbox-next"
+  "licenca": ""
  },
  {
   "nome": "sandbox-stable",
@@ -1664,8 +1581,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/sandbox-stable"
+  "licenca": ""
  },
  {
   "nome": "turnstile-spin",
@@ -1676,8 +1592,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/turnstile-spin"
+  "licenca": ""
  },
  {
   "nome": "web-perf",
@@ -1688,8 +1603,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/web-perf"
+  "licenca": ""
  },
  {
   "nome": "workers-best-practices",
@@ -1700,8 +1614,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/workers-best-practices"
+  "licenca": ""
  },
  {
   "nome": "workers-profiling",
@@ -1712,8 +1625,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/workers-profiling"
+  "licenca": ""
  },
  {
   "nome": "wrangler",
@@ -1724,8 +1636,7 @@
   "link": "https://github.com/cloudflare/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/wrangler"
+  "licenca": ""
  },
  {
   "nome": "google-maps-scraper",
@@ -1736,8 +1647,7 @@
   "link": "https://github.com/gosom/google-maps-scraper",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/google-maps-scraper"
+  "licenca": "MIT"
  },
  {
   "nome": "sales-cold-outreach",
@@ -1748,8 +1658,7 @@
   "link": "skills/sales-cold-outreach",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-cold-outreach"
+  "licenca": ""
  },
  {
   "nome": "sales-discovery-prep",
@@ -1760,8 +1669,7 @@
   "link": "skills/sales-discovery-prep",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-discovery-prep"
+  "licenca": ""
  },
  {
   "nome": "sales-follow-up-sequences",
@@ -1772,8 +1680,7 @@
   "link": "skills/sales-follow-up-sequences",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-follow-up-sequences"
+  "licenca": ""
  },
  {
   "nome": "sales-lead-qualification",
@@ -1784,8 +1691,7 @@
   "link": "skills/sales-lead-qualification",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-lead-qualification"
+  "licenca": ""
  },
  {
   "nome": "sales-proposal-drafting",
@@ -1796,8 +1702,7 @@
   "link": "skills/sales-proposal-drafting",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-proposal-drafting"
+  "licenca": ""
  },
  {
   "nome": "sales-prospect-research",
@@ -1808,8 +1713,7 @@
   "link": "skills/sales-prospect-research",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/sales-prospect-research"
+  "licenca": ""
  },
  {
   "nome": "breakdown",
@@ -1820,8 +1724,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/breakdown"
+  "licenca": ""
  },
  {
   "nome": "cli-anything-blender",
@@ -1832,8 +1735,7 @@
   "link": "https://github.com/HKUDS/CLI-Anything",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cli-anything-blender"
+  "licenca": ""
  },
  {
   "nome": "cli-hub-meta-skill",
@@ -1844,8 +1746,7 @@
   "link": "https://github.com/HKUDS/CLI-Anything",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/cli-hub-meta-skill"
+  "licenca": ""
  },
  {
   "nome": "corte-de-pausas",
@@ -1856,8 +1757,7 @@
   "link": "skills/corte-de-pausas",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/corte-de-pausas"
+  "licenca": ""
  },
  {
   "nome": "dan-koe",
@@ -1868,8 +1768,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/dan-koe"
+  "licenca": ""
  },
  {
   "nome": "faceless-channel",
@@ -1880,8 +1779,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "graph",
@@ -1892,8 +1790,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/graph"
+  "licenca": ""
  },
  {
   "nome": "gsap",
@@ -1904,8 +1801,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "hyperframes-cli",
@@ -1916,8 +1812,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/hyperframes-cli"
+  "licenca": ""
  },
  {
   "nome": "hyperframes-registry",
@@ -1928,8 +1823,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/hyperframes-registry"
+  "licenca": ""
  },
  {
   "nome": "imagem-por-frase",
@@ -1940,8 +1834,7 @@
   "link": "skills/imagem-por-frase",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/imagem-por-frase"
+  "licenca": ""
  },
  {
   "nome": "kurzgesagt",
@@ -1952,8 +1845,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/kurzgesagt"
+  "licenca": ""
  },
  {
   "nome": "legenda-no-tempo",
@@ -1964,8 +1856,7 @@
   "link": "skills/legenda-no-tempo",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/legenda-no-tempo"
+  "licenca": ""
  },
  {
   "nome": "lemo-opuscar",
@@ -1976,8 +1867,7 @@
   "link": "https://github.com/lemomo-ai/lemo-opuscar",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "low-poly",
@@ -1988,8 +1878,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/low-poly"
+  "licenca": ""
  },
  {
   "nome": "map-route",
@@ -2000,8 +1889,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/map-route"
+  "licenca": ""
  },
  {
   "nome": "media-use",
@@ -2012,8 +1900,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/media-use"
+  "licenca": ""
  },
  {
   "nome": "minecraft",
@@ -2024,8 +1911,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/minecraft"
+  "licenca": ""
  },
  {
   "nome": "minimalistic-graphics",
@@ -2036,8 +1922,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/minimalistic-graphics"
+  "licenca": ""
  },
  {
   "nome": "narrator",
@@ -2048,8 +1933,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "projeto-premiere",
@@ -2060,8 +1944,7 @@
   "link": "skills/projeto-premiere",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/projeto-premiere"
+  "licenca": ""
  },
  {
   "nome": "remotion-captions",
@@ -2072,8 +1955,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-create",
@@ -2084,8 +1966,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-docs",
@@ -2096,8 +1977,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-interactivity",
@@ -2108,8 +1988,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-maps",
@@ -2120,8 +1999,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-markup",
@@ -2132,8 +2010,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-multimedia",
@@ -2144,8 +2021,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-render",
@@ -2156,8 +2032,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-saas",
@@ -2168,8 +2043,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-studio",
@@ -2180,8 +2054,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "remotion-upgrade",
@@ -2192,8 +2065,7 @@
   "link": "https://github.com/remotion-dev/skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "reverse-any-video",
@@ -2204,8 +2076,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/reverse-any-video"
+  "licenca": ""
  },
  {
   "nome": "stick-figure",
@@ -2216,8 +2087,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/stick-figure"
+  "licenca": ""
  },
  {
   "nome": "style-sampling",
@@ -2228,8 +2098,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "Apache-2.0",
-  "no_repo": "skills/terceiros/style-sampling"
+  "licenca": ""
  },
  {
   "nome": "subtitles",
@@ -2240,8 +2109,7 @@
   "link": "",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "video-vertical",
@@ -2252,8 +2120,7 @@
   "link": "skills/video-vertical",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": "skills/video-vertical"
+  "licenca": ""
  },
  {
   "nome": "website-to-hyperframes",
@@ -2264,8 +2131,7 @@
   "link": "https://github.com/heygen-com/hyperframes",
   "recomendada": false,
   "por_que": "",
-  "licenca": "",
-  "no_repo": ""
+  "licenca": ""
  },
  {
   "nome": "zach-3d-films",
@@ -2276,8 +2142,7 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/zach-3d-films"
+  "licenca": ""
  },
  {
   "nome": "zach-d-films",
@@ -2288,7 +2153,6 @@
   "link": "https://github.com/artemnovitckii/claude-animation-skills",
   "recomendada": false,
   "por_que": "",
-  "licenca": "MIT",
-  "no_repo": "skills/terceiros/zach-d-films"
+  "licenca": ""
  }
 ]
