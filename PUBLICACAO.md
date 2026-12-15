@@ -145,3 +145,11 @@ Aprovada pelo dono em 15/12/2026 ("tira isso, ngm precisa saber").
 
 - **GitHub:** PR #16 juntada na `main` (commit `e3a94a9`). Tira só o parágrafo explicativo; as estrelas e a ordem continuam.
 - **Conferido no ar:** `/pt/` e `/en/` estão sem a nota, mas continuam com a ordenação por estrelas e a estrela amarela.
+
+## Publicação 11 (15/12/2026): aviso de skills verificadas
+
+Aprovada pelo dono em 15/12/2026 ("pode publicar"), com o pedido de tirar a data do aviso.
+
+- **GitHub:** PR #18 juntada na `main` (commit `630a326`). Detalhes em `VERIFICACAO.md`.
+- **Mudança:** a seção de segurança diz que as 154 skills do repositório foram verificadas e que nada malicioso foi encontrado. Ela também traz os avisos da media-use e da watch, e o limite: as skills que ficam só no link são revisadas na instalação.
+- **Conferido no ar:** `/pt/` e `/en/` mostram o aviso, sem data e com o link para `VERIFICACAO.md`, que responde 200.
