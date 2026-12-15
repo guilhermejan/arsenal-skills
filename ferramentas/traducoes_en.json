@@ -49,7 +49,7 @@
   "seo-god": "Free SEO for your website: audit, fixes, rankings and showing up in AI answers. Needs Docker. Install: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god",
   "reverse-api-engineer": "Automate a website that has no API (yours or with permission). Skill: npx skills add kalil0321/reverse-api-engineer; tool: uv tool install reverse-api-engineer.",
   "calculadora-rtc": "Calculate Brazil's tax-reform CBS/IBS with the official Receita Federal tool, for free. Runs locally (Java or Docker); good for systems that issue invoices.",
-  "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Needs Docker and a model API key (uses credits). AGPL-3.0 license.",
+  "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Open source: needs Docker and an AI model, which can be local (Ollama) or free, plus Zep, which has a free monthly quota. AGPL-3.0 license.",
   "youtube-agent-skill": "For YouTube creators: from script to title, thumbnail, Shorts and retention. Free, no key. In Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill and /plugin install youtube-agent",
   "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat).",
   "doomscroll": "Know what's trending about a topic without scrolling the feed. Paid per call (cents per search; treg gives US$1 of starting credit) and needs a treg.to account. The official installer is curl | sh: read it first. Apache 2.0 license with extra terms."

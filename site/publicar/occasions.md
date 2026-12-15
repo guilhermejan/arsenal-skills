@@ -219,11 +219,11 @@ Claude uses this guide to understand what the person does, recommend what is goo
 - `VibeSec-Skill`: Writes websites and apps that avoid common security flaws.
 - `find-security-vulnerabilities-in-code`: Finds security flaws in code and proves each one.
 - `differential-review`: Security review of the code changes in a PR.
-- `pentagi` **(paid)**: AI agents that pentest your own systems.
+- `pentagi`: AI agents that pentest your own systems.
 
 **Cheapest:** `VibeSec-Skill`, `differential-review`
 
-**Cost:** Free; PentAGI uses model credits. Only on your own systems or with permission.
+**Cost:** Free and open source. PentAGI runs with a local model (Ollama) or your own key. Only on your own systems or with permission.
 
 ## Integrate or automate a site with no API
 
@@ -245,12 +245,12 @@ Claude uses this guide to understand what the person does, recommend what is goo
 - `research-market-scans`: Researches a market with dated sources.
 - `research-competitor-research`: Compares competitors using current sources.
 - `research-source-verification`: Checks claims against their original sources.
-- `mirofish` **(paid)**: Simulates scenarios with thousands of agents to forecast outcomes.
+- `mirofish`: Simulates scenarios with thousands of agents to forecast outcomes.
 - `doomscroll` **(paid)**: Shows what's worth seeing about a topic across social media, so you don't scroll.
 
 **Cheapest:** `research-market-scans`, `research-source-verification`
 
-**Cost:** Free; MiroFish and doomscroll use credits (cents per search for doomscroll).
+**Cost:** Free. MiroFish is open source and runs with a local model; doomscroll is paid (cents per search).
 
 ## Memory: Claude remembering you
 

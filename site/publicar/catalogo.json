@@ -1792,9 +1792,9 @@
   "tipo": "app",
   "link": "https://github.com/666ghj/MiroFish",
   "recomendada": false,
-  "por_que": "Simular cenários (\"e se lançarmos isso?\") antes de decidir. Precisa de Docker e chave de API de modelo (gasta créditos). Licença AGPL-3.0.",
+  "por_que": "Simular cenários (\"e se lançarmos isso?\") antes de decidir. Open source: precisa de Docker e de um modelo de IA, que pode ser local (Ollama) ou grátis, e do Zep, que tem cota mensal grátis. Licença AGPL-3.0.",
   "licenca": "AGPL-3.0",
-  "pago": true,
+  "pago": false,
   "serve": "Simula cenários com milhares de agentes para prever resultados.",
   "serve_en": "Simulates scenarios with thousands of agents to forecast outcomes.",
   "no_repo": ""
@@ -2109,7 +2109,7 @@
   "recomendada": false,
   "por_que": "Um time de pentest com IA para testar a segurança do SEU site ou app. Só use em sistemas seus ou com autorização por escrito. Precisa de Docker e chave de API de um modelo.",
   "licenca": "MIT",
-  "pago": true,
+  "pago": false,
   "serve": "Agentes de IA que testam a segurança do seu sistema (pentest).",
   "serve_en": "AI agents that pentest your own systems.",
   "no_repo": ""

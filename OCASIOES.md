@@ -219,11 +219,11 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `VibeSec-Skill`: Escreve sites e apps evitando falhas de segurança comuns.
 - `find-security-vulnerabilities-in-code`: Acha falhas de segurança no código e prova cada uma.
 - `differential-review`: Revisa a segurança das mudanças de código de um PR.
-- `pentagi` **(pago)**: Agentes de IA que testam a segurança do seu sistema (pentest).
+- `pentagi`: Agentes de IA que testam a segurança do seu sistema (pentest).
 
 **Mais barato:** `VibeSec-Skill`, `differential-review`
 
-**Custo:** Grátis; o PentAGI gasta créditos de modelo. Só em sistemas seus ou com autorização.
+**Custo:** Grátis e open source. O PentAGI roda com modelo local (Ollama) ou com uma chave sua. Só em sistemas seus ou com autorização.
 
 ## Integrar ou automatizar um site sem API
 
@@ -245,12 +245,12 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `research-market-scans`: Pesquisa um mercado com fontes datadas.
 - `research-competitor-research`: Compara concorrentes com fontes atuais.
 - `research-source-verification`: Confere se uma afirmação bate com a fonte original.
-- `mirofish` **(pago)**: Simula cenários com milhares de agentes para prever resultados.
+- `mirofish`: Simula cenários com milhares de agentes para prever resultados.
 - `doomscroll` **(pago)**: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `research-market-scans`, `research-source-verification`
 
-**Custo:** Grátis; MiroFish e doomscroll gastam créditos (centavos por busca no doomscroll).
+**Custo:** Grátis. O MiroFish é open source e roda com modelo local; o doomscroll é pago (centavos por busca).
 
 ## Memória: o Claude lembrar de você
 
