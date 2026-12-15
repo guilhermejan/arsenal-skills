@@ -73,3 +73,58 @@ Aprovada pelo dono em 15/12/2026 ("Sim, publica").
   - `/en/`, `/pt/`, `instalar.md`, `cerebro.md`, `catalogo.json` e `llms.txt` respondem 200;
   - o catálogo tem 202 skills, 155 com cópia no repositório (`no_repo` corrigido);
   - nenhum dado pessoal na página em inglês.
+
+## Publicação 5 (15/12/2026): "para que serve" e guia por ocasião
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **O quê:** "para que serve" em PT/EN para todas as skills (PR #9), guia "o melhor e o mais barato" por ocasião, regra CLAUDE-escolha/choice e 7 ferramentas novas (PR #10).
+- **Commit publicado:** 9d2f0ff (merge da PR #10 na main). Destino: projeto Vercel `claudestartshere`, produção https://claudestartshere.vercel.app.
+- **Conferido no ar:**
+  - navegador em pt-BR recebe a página em PT e en-US recebe a página em EN, as duas com a seção de ocasiões;
+  - ocasioes.md, occasions.md, instalar.md (com o passo 3c), catalogo.json e llms.txt respondem 200;
+  - o catálogo tem 209 skills, todas com "para que serve", e 155 estão no repositório;
+  - a varredura de dados pessoais nas páginas não achou nada.
+
+## Publicação 6 (15/12/2026): Doomscroll
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:** PR #12 juntada na `main` (commit `518d3bf`).
+- **Vercel:** site gerado a partir da `main` e publicado em https://claudestartshere.vercel.app.
+- **Conferido no ar:**
+  - pt-BR recebe PT e en-US recebe EN, as duas com o doomscroll;
+  - o catálogo tem 210 skills, todas com "para que serve";
+  - ocasioes.md e occasions.md citam o doomscroll em Pesquisa, YouTube e Instagram;
+  - nenhum dado pessoal nas páginas, nem o token do link de origem.
+
+## Publicação 7 (15/12/2026): revisão do site e cabeçalhos de segurança
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:** PR #13 juntada na `main` (commit `590f263`).
+- **Mudanças:**
+  - menu ☰ no celular;
+  - bloco do Claude recolhido;
+  - og-pt.png e og-en.png;
+  - tabela recolhida nas 24 recomendadas;
+  - 8 destaques;
+  - duplicada `zach-3d-films` removida, ficando 209 skills;
+  - CSP com hash dos scripts e demais cabeçalhos de segurança (revisão VibeSec).
+- **Conferido no ar:**
+  - os cabeçalhos CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy, HSTS e COOP estão presentes;
+  - og-pt.png e og-en.png respondem 200, e cada idioma aponta a sua imagem;
+  - a página roda sob a CSP sem erro no console;
+  - a página mostra 8 destaques, 18 ocasiões e 24 de 209 linhas.
+
+## Publicação 8 (15/12/2026): etiqueta "pago"
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:** PR #14 juntada na `main` (commit `d74c340`).
+- **Decisão:** a etiqueta "pago" vai só no que cobra de verdade para usar. Hoje é só o doomscroll, porque o treg cobra por chamada. PentAGI, MiroFish e Strix são open source e rodam com modelo local ou grátis.
+- **Conferido no ar:**
+  - o catálogo marca como pago só o doomscroll;
+  - a página tem 4 etiquetas PAGO, e a versão em inglês mostra PAID;
+  - ocasioes.md tem 3 "(pago)" e diz que o MiroFish é open source;
+  - nenhum erro no console.
