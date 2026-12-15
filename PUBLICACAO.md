@@ -18,4 +18,18 @@ Aprovado pelo dono do repositório em 15/12/2026 ("pode publicar").
 
 ## Resultado
 
-(preenchido depois da publicação)
+Publicado em 15/12/2026.
+
+- **GitHub:** https://github.com/guilhermejan/arsenal-skills (público).
+  - `main` e `feat/estrutura-inicial` no commit `7529fbe`.
+  - Commits assinados com o e-mail `noreply` do GitHub.
+- **Vercel:** https://claudestartshere.vercel.app (projeto `claudestartshere`, produção).
+- **Conferido no ar:**
+  - o site responde 200;
+  - `instalar.md`, `catalogo.json` e `llms.txt` respondem 200;
+  - o `git clone` público funciona e traz `skills/terceiros/skill-inspector`;
+  - o ZIP da `main` baixa (200);
+  - `ferramentas/privadas.txt` e `.vercel/` ficaram fora do Git.
+- **Varredura de dados pessoais no clone público:**
+  - nenhum nome, e-mail, telefone, caminho local ou segredo;
+  - o único identificador é o usuário `guilhermejan` nos links do repositório.
