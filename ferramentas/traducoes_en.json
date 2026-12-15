@@ -51,7 +51,8 @@
   "calculadora-rtc": "Calculate Brazil's tax-reform CBS/IBS with the official Receita Federal tool, for free. Runs locally (Java or Docker); good for systems that issue invoices.",
   "mirofish": "Simulate scenarios (\"what if we launch this?\") before deciding. Needs Docker and a model API key (uses credits). AGPL-3.0 license.",
   "youtube-agent-skill": "For YouTube creators: from script to title, thumbnail, Shorts and retention. Free, no key. In Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill and /plugin install youtube-agent",
-  "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat)."
+  "youtube-skill": "Upload videos and manage playlists from Claude. Small project with no license: link only, review it first. Requires creating Google Cloud OAuth credentials (never paste them in the chat).",
+  "doomscroll": "Know what's trending about a topic without scrolling the feed. Paid per call (cents per search; treg gives US$1 of starting credit) and needs a treg.to account. The official installer is curl | sh: read it first. Apache 2.0 license with extra terms."
  },
  "descricao": {
   "ecc": "Everything Claude Code: full package with 300+ skills, agents, commands and hooks for big projects. Installs as a plugin.",
@@ -88,6 +89,7 @@
   "calculadora-rtc": "Receita Federal's official calculator for Brazil's consumption tax reform (CBS, IBS, Selective Tax, LC 214/2025), regular regime: a local REST API that calculates, queries official tables and builds/validates the invoice XML.",
   "mirofish": "Swarm-intelligence engine: creates thousands of agents from source material (news, reports, policy drafts) and simulates how things unfold, producing a forecast report.",
   "youtube-agent-skill": "11 skills to run a YouTube channel: scripts off 21 hook formulas, title and thumbnail as one pairing, edits from the transcript, chapters, Shorts, SEO, retention, comments, upload plan and what is going viral in your niche. No API key.",
-  "youtube-skill": "Manages YouTube through the official API: uploads videos, organizes playlists, searches and exports lists. Needs Google Cloud OAuth credentials."
+  "youtube-skill": "Manages YouTube through the official API: uploads videos, organizes playlists, searches and exports lists. Needs Google Cloud OAuth credentials.",
+  "doomscroll": "Scrolls X, TikTok, YouTube, Reddit, Hacker News and Product Hunt for a topic over the last hours and returns only the posts worth seeing, grouped into stories, with links. Remembers what it already showed. Runs on treg (a pay-per-call tool catalog)."
  }
 }

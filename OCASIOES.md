@@ -43,10 +43,11 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `narrator`: Gera narração pronta para vídeo, com voz consistente.
 - `faceless-channel`: Produz vídeo narrado completo para canal sem rosto.
 - `hyperframes`: Faz vídeos e animações em HTML: legendas, títulos, transições.
+- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `youtube-agent-skill`, `watch`
 
-**Custo:** Grátis (sem chave de API). Narração com voz de IA pode ser paga.
+**Custo:** Grátis (sem chave de API). Narração com voz de IA pode ser paga. O doomscroll custa centavos por busca.
 
 ## Vídeo de lançamento ou promo do produto
 
@@ -129,10 +130,11 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `humanizer-pt-br`: Tira a cara de texto de IA de textos em português.
 - `content-hook-writing`: Escreve ganchos (as primeiras frases) que prendem atenção.
 - `upload-post`: Publica e agenda posts em 15 redes sociais de uma vez.
+- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `instagram-marketing`, `humanizer-pt-br`
 
-**Custo:** Grátis; publicar automaticamente em várias redes (upload-post) tem plano pago.
+**Custo:** Grátis; publicar automaticamente em várias redes (upload-post) tem plano pago. O doomscroll custa centavos por busca.
 
 ## Marketing e anúncios
 
@@ -244,10 +246,11 @@ O Claude usa este guia para entender o que a pessoa faz, recomendar o que é bom
 - `research-competitor-research`: Compara concorrentes com fontes atuais.
 - `research-source-verification`: Confere se uma afirmação bate com a fonte original.
 - `mirofish`: Simula cenários com milhares de agentes para prever resultados.
+- `doomscroll`: Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.
 
 **Mais barato:** `research-market-scans`, `research-source-verification`
 
-**Custo:** Grátis; o MiroFish gasta créditos de modelo.
+**Custo:** Grátis; MiroFish e doomscroll gastam créditos (centavos por busca no doomscroll).
 
 ## Memória: o Claude lembrar de você
 

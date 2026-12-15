@@ -1,6 +1,6 @@
 # Catálogo de skills
 
-209 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
+210 skills. As **recomendadas** vêm primeiro. "Própria" = criada por mim, em `skills/`. "Cópia aqui" = skill de outro autor com licença livre, copiada em `skills/terceiros/` com o crédito. As demais ficam só na fonte original.
 
 ## ⭐ Recomendadas
 
@@ -192,10 +192,11 @@
 | `ops-workflow-checks` | Acha falhas e retrabalho num processo. | [própria](skills/ops-workflow-checks) |
 | `ops-workload-planning` | Distribui tarefas conforme a capacidade da equipe. | [própria](skills/ops-workload-planning) |
 
-## Pesquisa (6)
+## Pesquisa (7)
 
 | Skill | Para que serve | Origem |
 |---|---|---|
+| `doomscroll` | Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed. | [superdesigndev/treg](https://github.com/superdesigndev/treg/tree/main/skills/doomscroll) |
 | `mirofish` | Simula cenários com milhares de agentes para prever resultados. | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) |
 | `research-competitor-research` | Compara concorrentes com fontes atuais. | [própria](skills/research-competitor-research) |
 | `research-customer-language` | Extrai as palavras e objeções que seus clientes usam. | [própria](skills/research-customer-language) |
