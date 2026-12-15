@@ -1,6 +1,6 @@
 # Arsenal Skills
 
-Todas as skills que eu uso no Claude Code e no Codex, num lugar só: as **190** que tenho instaladas, organizadas por área, com a origem de cada uma, mais o passo a passo para quem está começando do zero.
+Todas as skills mais úteis pro seu Claude Code, iniciante ou não: **196** skills num lugar só, organizadas por área, com a origem de cada uma, mais o passo a passo para quem está começando do zero.
 
 **Site:** https://claudestartshere.vercel.app
 
