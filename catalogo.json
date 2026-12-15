@@ -10,6 +10,7 @@
   "por_que": "Revisa qualquer skill ANTES de instalar. Use sempre, é a primeira a instalar.",
   "licenca": "",
   "pago": false,
+  "estrelas": 29779,
   "serve": "Revisa se uma skill é segura antes de você instalar.",
   "serve_en": "Checks whether a skill is safe before you install it.",
   "no_repo": "skills/terceiros/skill-inspector"
@@ -25,6 +26,7 @@
   "por_que": "Pacote completo para projetos grandes: um pacote só, com centenas de skills, agentes, comandos e automações dentro. Instala como plugin.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 323306,
   "serve": "Pacote enorme de skills, agentes e comandos para projetos grandes.",
   "serve_en": "Huge pack of skills, agents and commands for big projects.",
   "no_repo": ""
@@ -40,6 +42,7 @@
   "por_que": "Procura e instala skills novas por você.",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 43787,
   "serve": "Procura e instala a skill certa para o que você quer fazer.",
   "serve_en": "Finds and installs the right skill for what you want to do.",
   "no_repo": "skills/terceiros/find-skills"
@@ -55,6 +58,7 @@
   "por_que": "Mapeia um projeto inteiro para o Claude entender sem ler tudo.",
   "licenca": "",
   "pago": false,
+  "estrelas": 161279,
   "serve": "Mapeia projetos e notas para o Claude achar tudo sem ler tudo.",
   "serve_en": "Maps projects and notes so Claude finds things without reading everything.",
   "no_repo": "skills/terceiros/graphify"
@@ -70,6 +74,7 @@
   "por_que": "Um time inteiro (vendas, jurídico, finanças...) em plugins oficiais da Anthropic. No terminal: claude plugin marketplace add anthropics/knowledge-work-plugins e depois claude plugin install sales@knowledge-work-plugins (troque sales pela área).",
   "licenca": "Apache-2.0",
   "pago": false,
+  "estrelas": 38104,
   "serve": "Plugins oficiais da Anthropic para vendas, jurídico, finanças, RH e mais.",
   "serve_en": "Official Anthropic plugins for sales, legal, finance, HR and more.",
   "no_repo": ""
@@ -85,6 +90,7 @@
   "por_que": "Oficial do Obsidian: ensina o Claude a escrever direito no seu cérebro. No Claude Code: /plugin marketplace add obsidianmd/obsidian-skills e /plugin install obsidian@obsidian-skills",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 58917,
   "serve": "Ensina o Claude a escrever notas, Bases e Canvas do Obsidian.",
   "serve_en": "Teaches Claude to write Obsidian notes, Bases and Canvas.",
   "no_repo": ""
@@ -100,6 +106,7 @@
   "por_que": "Sites e landing pages com cara profissional, sem visual genérico de IA.",
   "licenca": "",
   "pago": false,
+  "estrelas": 129579,
   "serve": "Sites e landing pages com cara profissional, sem visual genérico.",
   "serve_en": "Websites and landing pages that look designed, not generic.",
   "no_repo": ""
@@ -115,6 +122,7 @@
   "por_que": "Animações e detalhes de interface que parecem de produto caro.",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Acabamento de interface e animações no nível de produto premium.",
   "serve_en": "Premium-level interface polish and animation decisions.",
   "no_repo": "skills/terceiros/emil-design-eng"
@@ -130,6 +138,7 @@
   "por_que": "Revisa e melhora qualquer interface: layout, cores, textos, acessibilidade.",
   "licenca": "",
   "pago": false,
+  "estrelas": 126840,
   "serve": "Revisa e melhora qualquer interface: layout, cores, textos, acessibilidade.",
   "serve_en": "Reviews and improves any interface: layout, color, copy, accessibility.",
   "no_repo": "skills/terceiros/impeccable"
@@ -145,6 +154,7 @@
   "por_que": "Seu designer: telas de app a partir de um pedido. Instale: npx skills add google-labs-code/stitch-skills (precisa da conta e do MCP do Stitch).",
   "licenca": "Apache-2.0",
   "pago": false,
+  "estrelas": 18179,
   "serve": "Cria telas de app e sites a partir de um pedido, com o Google Stitch.",
   "serve_en": "Creates app screens and websites from a prompt with Google Stitch.",
   "no_repo": ""
@@ -160,6 +170,7 @@
   "por_que": "Tira o jeito de texto de IA dos seus textos em português.",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 98,
   "serve": "Tira a cara de texto de IA de textos em português.",
   "serve_en": "Removes the AI feel from Portuguese texts.",
   "no_repo": "skills/terceiros/humanizer-pt-br"
@@ -175,6 +186,7 @@
   "por_que": "Seu time de marketing: copy, SEO, anúncios e conversão. Instale: npx skills add coreyhaines31/marketingskills (ou escolha com --skill).",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 66493,
   "serve": "53 skills de marketing: copy, SEO, anúncios, conversão e e-mail.",
   "serve_en": "53 marketing skills: copy, SEO, ads, conversion and email.",
   "no_repo": ""
@@ -190,6 +202,7 @@
   "por_que": "SEO do seu site de graça: auditoria, correções, posições e aparecer nas respostas das IAs. Precisa do Docker. Instale: git clone https://github.com/AKCodez/seo-god ~/.claude/skills/seo-god",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 140,
   "serve": "Cuida do SEO do seu site de graça, todo dia.",
   "serve_en": "Runs your website's SEO for free, every day.",
   "no_repo": ""
@@ -205,6 +218,7 @@
   "por_que": "Antes de criar qualquer coisa, organiza a ideia com perguntas.",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Organiza a ideia com perguntas antes de criar qualquer coisa.",
   "serve_en": "Shapes the idea with questions before building anything.",
   "no_repo": "skills/terceiros/brainstorming"
@@ -220,6 +234,7 @@
   "por_que": "Gasta menos tokens e escreve menos código para programar. É sempre ligado (hooks em toda conversa): ative por projeto de código, não em vídeo/design. No Claude Code: /plugin marketplace add DietrichGebert/ponytail e /plugin install ponytail@ponytail",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 213745,
   "serve": "Faz o Claude programar o mínimo que funciona e gastar menos tokens.",
   "serve_en": "Makes Claude write the least code that works and spend fewer tokens.",
   "no_repo": ""
@@ -235,6 +250,7 @@
   "por_que": "Quando algo quebra: acha a causa antes de sair mexendo.",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Acha a causa de um erro antes de sair mexendo.",
   "serve_en": "Finds the root cause of a bug before changing things.",
   "no_repo": "skills/terceiros/systematic-debugging"
@@ -250,6 +266,7 @@
   "por_que": "Obriga a conferir que funcionou antes de dizer que terminou.",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Obriga a provar que funcionou antes de dizer que terminou.",
   "serve_en": "Requires proof that it works before claiming it's done.",
   "no_repo": "skills/terceiros/verification-before-completion"
@@ -265,6 +282,7 @@
   "por_que": "Ajuda a escrever sites e apps sem falhas de segurança comuns.",
   "licenca": "",
   "pago": false,
+  "estrelas": 1456,
   "serve": "Escreve sites e apps evitando falhas de segurança comuns.",
   "serve_en": "Writes websites and apps that avoid common security flaws.",
   "no_repo": "skills/terceiros/VibeSec-Skill"
@@ -280,6 +298,7 @@
   "por_que": "Tira a cara de IA do som dos seus vídeos: cria o efeito certo em código e encaixa no quadro. Skills: npx skills add Leonxlnx/earshot. Ferramenta: pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\" (instale pelo GitHub; o nome no PyPI é de outro projeto).",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 7241,
   "serve": "Cria efeitos sonoros em código a partir de uma descrição em palavras.",
   "serve_en": "Creates sound effects in code from a plain-words description.",
   "no_repo": ""
@@ -295,6 +314,7 @@
   "por_que": "Cria vídeos e animações em HTML: legendas, títulos, transições.",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Faz vídeos e animações em HTML: legendas, títulos, transições.",
   "serve_en": "Makes videos and animations in HTML: captions, titles, transitions.",
   "no_repo": "skills/terceiros/hyperframes"
@@ -310,6 +330,7 @@
   "por_que": "Vídeos programados em React (Remotion), com boas práticas.",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Porta de entrada para fazer vídeos em código com Remotion.",
   "serve_en": "Entry point for making videos in code with Remotion.",
   "no_repo": ""
@@ -325,6 +346,7 @@
   "por_que": "Seu editor de vídeo: promo do seu produto a partir do site. Instale: npx skills add Vincentwei1021/video-shotcraft",
   "licenca": "Apache-2.0",
   "pago": false,
+  "estrelas": 27235,
   "serve": "Faz vídeo promocional com cara de cinema a partir do seu site.",
   "serve_en": "Makes cinematic promo videos from your own website.",
   "no_repo": ""
@@ -340,6 +362,7 @@
   "por_que": "O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 23697,
   "serve": "O Claude assiste a um vídeo (link ou arquivo) e responde sobre ele.",
   "serve_en": "Claude watches a video (link or file) and answers about it.",
   "no_repo": "skills/terceiros/watch"
@@ -355,6 +378,7 @@
   "por_que": "Para quem cria conteúdo no YouTube: do roteiro ao título, thumbnail, Shorts e retenção. Grátis, sem chave. No Claude Code: /plugin marketplace add Jakeschincariol/youtube-agent-skill e /plugin install youtube-agent",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 10175,
   "serve": "Tudo para um canal no YouTube: roteiro, título, thumbnail, Shorts e SEO.",
   "serve_en": "Everything for a YouTube channel: script, title, thumbnail, Shorts and SEO.",
   "no_repo": ""
@@ -370,6 +394,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 323306,
   "serve": "Extrai ou audita o design system (cores, fontes, espaços) de um projeto.",
   "serve_en": "Extracts or audits a project's design system (colors, type, spacing).",
   "no_repo": "skills/terceiros/design-system"
@@ -385,6 +410,7 @@
   "por_que": "Usa modelos grátis no Claude Code. Atenção: muda o ANTHROPIC_BASE_URL do Claude, seus prompts vão para o provedor escolhido (não use com dados de clientes) e o instalador baixa e roda outros instaladores. Licença AGPL-3.0.",
   "licenca": "AGPL-3.0",
   "pago": false,
+  "estrelas": 80411,
   "serve": "Faz o Claude Code usar modelos grátis de outros provedores (com riscos).",
   "serve_en": "Lets Claude Code use free models from other providers (with risks).",
   "no_repo": ""
@@ -400,6 +426,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Conversa com outros agentes de IA no canvas do Maestri.",
   "serve_en": "Talks to other AI agents on the Maestri canvas.",
   "no_repo": ""
@@ -415,6 +442,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Responde mensagens que chegam pelo chat do Maestri.",
   "serve_en": "Handles messages that arrive through Maestri Chat.",
   "no_repo": ""
@@ -430,6 +458,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Deixa o agente usar o computador por você, pelo Maestri.",
   "serve_en": "Lets the agent operate your computer through Maestri.",
   "no_repo": ""
@@ -445,6 +474,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Monta e coordena um time de agentes no Maestri.",
   "serve_en": "Builds and coordinates a team of agents in Maestri.",
   "no_repo": ""
@@ -460,6 +490,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Navega e testa sites num navegador dentro do Maestri.",
   "serve_en": "Browses and tests websites in a browser inside Maestri.",
   "no_repo": ""
@@ -475,6 +506,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Controla um celular ou emulador Android pelo Maestri.",
   "serve_en": "Drives an Android phone or emulator through Maestri.",
   "no_repo": ""
@@ -490,6 +522,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Agenda tarefas e lembretes recorrentes no Maestri.",
   "serve_en": "Schedules recurring tasks and reminders in Maestri.",
   "no_repo": ""
@@ -505,6 +538,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Cria e organiza espaços de trabalho no Maestri.",
   "serve_en": "Creates and manages Maestri workspaces.",
   "no_repo": ""
@@ -520,6 +554,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 323306,
   "serve": "Planeja uma campanha de marketing completa, do público aos anúncios.",
   "serve_en": "Plans a full marketing campaign, from audience to ads.",
   "no_repo": "skills/terceiros/marketing-campaign"
@@ -535,6 +570,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 323306,
   "serve": "Coordena vários agentes trabalhando em paralelo com segurança.",
   "serve_en": "Coordinates several agents working in parallel safely.",
   "no_repo": "skills/terceiros/team-agent-orchestration"
@@ -550,6 +586,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 323306,
   "serve": "Audita sua configuração do Claude e recomenda o que instalar.",
   "serve_en": "Audits your Claude setup and recommends what to add.",
   "no_repo": "skills/terceiros/workspace-surface-audit"
@@ -565,6 +602,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Consulta e gerencia dados no BigQuery do Google.",
   "serve_en": "Queries and manages data in Google BigQuery.",
   "no_repo": "skills/terceiros/bigquery-basics"
@@ -580,6 +618,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Envia listas de público para os produtos do Google (Data Manager).",
   "serve_en": "Uploads audience lists to Google products (Data Manager).",
   "no_repo": "skills/terceiros/data-manager-api-audience-ingestion"
@@ -595,6 +634,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Envia conversões e eventos para o Google Ads (Data Manager).",
   "serve_en": "Sends conversions and events to Google Ads (Data Manager).",
   "no_repo": "skills/terceiros/data-manager-api-event-ingestion"
@@ -610,6 +650,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Configura o acesso à Data Manager API do Google.",
   "serve_en": "Sets up access to Google's Data Manager API.",
   "no_repo": "skills/terceiros/data-manager-api-setup"
@@ -625,6 +666,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Resolve erros e dados faltando na Data Manager API.",
   "serve_en": "Fixes errors and missing data in the Data Manager API.",
   "no_repo": "skills/terceiros/data-manager-api-troubleshooting"
@@ -640,6 +682,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Ajuda a escolher e configurar serviços do Google Cloud.",
   "serve_en": "Helps choose and set up Google Cloud services.",
   "no_repo": "skills/terceiros/finding-google-skills"
@@ -655,6 +698,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Descobre por que a conta do Google Ads caiu de desempenho.",
   "serve_en": "Finds out why a Google Ads account's performance dropped.",
   "no_repo": "skills/terceiros/google-ads-api-account-diagnostics"
@@ -670,6 +714,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Conecta o Claude à sua conta do Google Ads.",
   "serve_en": "Connects Claude to your Google Ads account.",
   "no_repo": "skills/terceiros/google-ads-api-mcp-setup"
@@ -685,6 +730,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Primeiros passos com a API do Google Ads.",
   "serve_en": "Getting started with the Google Ads API.",
   "no_repo": "skills/terceiros/google-ads-api-quickstart"
@@ -700,6 +746,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Gerencia contas e propriedades do Google Analytics.",
   "serve_en": "Manages Google Analytics accounts and properties.",
   "no_repo": "skills/terceiros/google-analytics-admin-api-basics"
@@ -715,6 +762,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 26117,
   "serve": "Puxa relatórios do Google Analytics.",
   "serve_en": "Pulls reports from Google Analytics.",
   "no_repo": "skills/terceiros/google-analytics-data-api-basics"
@@ -730,6 +778,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Cria uma animação do zero tomando as decisões na ordem certa.",
   "serve_en": "Builds an animation from scratch, making decisions in the right order.",
   "no_repo": "skills/terceiros/animate"
@@ -745,6 +794,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Animações em apps React Native e Expo.",
   "serve_en": "Animations in React Native and Expo apps.",
   "no_repo": "skills/terceiros/animate-expo"
@@ -760,6 +810,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Deixa animações de sites leves e sem travar.",
   "serve_en": "Keeps web animations smooth and jank-free.",
   "no_repo": "skills/terceiros/animation-performance"
@@ -775,6 +826,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Descobre o nome técnico de um efeito que você só sabe descrever.",
   "serve_en": "Finds the technical name of an effect you can only describe.",
   "no_repo": "skills/terceiros/animation-vocabulary"
@@ -790,6 +842,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Interfaces e movimentos no estilo da Apple, para a web.",
   "serve_en": "Apple-style interfaces and motion, for the web.",
   "no_repo": "skills/terceiros/apple-design"
@@ -805,6 +858,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Guia da biblioteca Sonner de avisos (toasts) em React.",
   "serve_en": "Guide to the Sonner toast library for React.",
   "no_repo": "skills/terceiros/ask-sonner"
@@ -820,6 +874,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 24275,
   "serve": "Transforma o site do projeto num vídeo curto de lançamento.",
   "serve_en": "Turns your project website into a short launch video.",
   "no_repo": ""
@@ -835,6 +890,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Testa a interface com dados extremos para achar o que quebra.",
   "serve_en": "Stress-tests the UI with extreme data to find what breaks.",
   "no_repo": "skills/terceiros/break-ui"
@@ -850,6 +906,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Aponta onde a interface deveria ter animação (e onde não).",
   "serve_en": "Points out where the UI should animate (and where not).",
   "no_repo": "skills/terceiros/find-animation-opportunities"
@@ -865,6 +922,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Audita as animações do projeto e monta um plano de melhoria.",
   "serve_en": "Audits a project's animations and builds an improvement plan.",
   "no_repo": "skills/terceiros/improve-animations"
@@ -880,6 +938,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Faz um site parecer app nativo no celular.",
   "serve_en": "Makes a website feel like a native app on phones.",
   "no_repo": "skills/terceiros/mobile-native"
@@ -895,6 +954,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Indica a melhor biblioteca para cada tarefa de frontend.",
   "serve_en": "Recommends the right library for each frontend task.",
   "no_repo": "skills/terceiros/pick-ui-library"
@@ -910,6 +970,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Cria várias versões de um componente para você escolher a melhor.",
   "serve_en": "Builds several versions of a component so you pick the best.",
   "no_repo": "skills/terceiros/prototype"
@@ -925,6 +986,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Tira animações desnecessárias da interface.",
   "serve_en": "Removes animations the interface doesn't need.",
   "no_repo": "skills/terceiros/remove-animations"
@@ -940,6 +1002,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Revisa animações com padrão alto de qualidade.",
   "serve_en": "Reviews animations against a high quality bar.",
   "no_repo": "skills/terceiros/review-animations"
@@ -955,6 +1018,7 @@
   "por_que": "Ponto de partida rápido: de uma imagem de tela para código. Use como base e refine depois; não copie o site de outra empresa.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 81796,
   "serve": "Transforma um print ou mockup em código de site.",
   "serve_en": "Turns a screenshot or mockup into website code.",
   "no_repo": ""
@@ -970,6 +1034,7 @@
   "por_que": "",
   "licenca": "CC-BY-4.0",
   "pago": false,
+  "estrelas": null,
   "serve": "Tira a cara de IA de uma interface e dá personalidade própria.",
   "serve_en": "Removes the AI look from a UI and gives it its own character.",
   "no_repo": ""
@@ -985,6 +1050,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 65565,
   "serve": "Escreve código Swift moderno e bem feito (apps Apple).",
   "serve_en": "Writes modern, well-crafted Swift (Apple apps).",
   "no_repo": "skills/terceiros/write-swift"
@@ -1000,6 +1066,7 @@
   "por_que": "",
   "licenca": "ver repositório",
   "pago": false,
+  "estrelas": 208344,
   "serve": "Cria e edita documentos do Word.",
   "serve_en": "Creates and edits Word documents.",
   "no_repo": ""
@@ -1015,6 +1082,7 @@
   "por_que": "",
   "licenca": "ver repositório",
   "pago": false,
+  "estrelas": 208344,
   "serve": "Lê, cria, junta e preenche PDFs.",
   "serve_en": "Reads, creates, merges and fills PDFs.",
   "no_repo": ""
@@ -1030,6 +1098,7 @@
   "por_que": "",
   "licenca": "ver repositório",
   "pago": false,
+  "estrelas": 208344,
   "serve": "Cria e edita apresentações do PowerPoint.",
   "serve_en": "Creates and edits PowerPoint presentations.",
   "no_repo": ""
@@ -1045,6 +1114,7 @@
   "por_que": "",
   "licenca": "ver repositório",
   "pago": false,
+  "estrelas": 208344,
   "serve": "Ajuda a criar e melhorar as suas próprias skills.",
   "serve_en": "Helps you create and improve your own skills.",
   "no_repo": ""
@@ -1060,6 +1130,7 @@
   "por_que": "",
   "licenca": "ver repositório",
   "pago": false,
+  "estrelas": 208344,
   "serve": "Cria e edita planilhas do Excel.",
   "serve_en": "Creates and edits Excel spreadsheets.",
   "no_repo": ""
@@ -1075,6 +1146,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Encontra ângulos de conteúdo que interessam ao seu público.",
   "serve_en": "Finds content angles your audience cares about.",
   "no_repo": "skills/content-angle-research"
@@ -1090,6 +1162,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Monta o roteiro de um carrossel, slide por slide.",
   "serve_en": "Outlines a carousel, slide by slide.",
   "no_repo": "skills/content-carousel-outlining"
@@ -1105,6 +1178,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Adapta um conteúdo pronto para outras redes.",
   "serve_en": "Adapts existing content for other platforms.",
   "no_repo": "skills/content-content-repurposing"
@@ -1120,6 +1194,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve ganchos (as primeiras frases) que prendem atenção.",
   "serve_en": "Writes hooks (opening lines) that grab attention.",
   "no_repo": "skills/content-hook-writing"
@@ -1135,6 +1210,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve roteiro de vídeo curto com gancho e chamada final.",
   "serve_en": "Writes short-video scripts with a hook and call to action.",
   "no_repo": "skills/content-script-drafting"
@@ -1150,6 +1226,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Ajusta um texto ao jeito de falar da sua marca.",
   "serve_en": "Edits a draft to match your brand voice.",
   "no_repo": "skills/content-voice-editing"
@@ -1165,6 +1242,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Lê dados reais do seu nicho e perfil no Instagram.",
   "serve_en": "Reads real data about your Instagram niche and profile.",
   "no_repo": "skills/terceiros/ig-audience-insights"
@@ -1180,6 +1258,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Escreve legenda de Instagram com gancho e chamada clara.",
   "serve_en": "Writes Instagram captions with a hook and a clear CTA.",
   "no_repo": "skills/terceiros/ig-caption-writer"
@@ -1195,6 +1274,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Planeja carrossel de Instagram que gera salvamentos.",
   "serve_en": "Plans Instagram carousels that earn saves.",
   "no_repo": "skills/terceiros/ig-carousel-planner"
@@ -1210,6 +1290,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Monta o calendário semanal de posts do Instagram.",
   "serve_en": "Builds a weekly Instagram content calendar.",
   "no_repo": "skills/terceiros/ig-content-planner"
@@ -1225,6 +1306,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Escolhe poucas hashtags certas para cada post.",
   "serve_en": "Picks a small, well-sized hashtag set per post.",
   "no_repo": "skills/terceiros/ig-hashtag-strategist"
@@ -1240,6 +1322,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Descobre o gancho de um Reel ou carrossel que viralizou.",
   "serve_en": "Reverse-engineers the hook of a viral Reel or carousel.",
   "no_repo": "skills/terceiros/ig-hook-extractor"
@@ -1255,6 +1338,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Tira a cara de IA de legendas do Instagram.",
   "serve_en": "Removes the AI feel from Instagram captions.",
   "no_repo": "skills/terceiros/ig-humanizer"
@@ -1270,6 +1354,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Revisa e reescreve seu perfil do Instagram inteiro.",
   "serve_en": "Audits and rewrites your whole Instagram profile.",
   "no_repo": "skills/terceiros/ig-profile-optimizer"
@@ -1285,6 +1370,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Transforma post de outra rede em post nativo do Instagram.",
   "serve_en": "Turns a post from another platform into a native Instagram post.",
   "no_repo": "skills/terceiros/ig-repurposer"
@@ -1300,6 +1386,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 1046,
   "serve": "Pacote completo para planejar e escrever conteúdo de Instagram.",
   "serve_en": "Full pack to plan and write Instagram content.",
   "no_repo": "skills/terceiros/instagram-marketing"
@@ -1315,6 +1402,7 @@
   "por_que": "",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 0,
   "serve": "Publica e agenda posts em 15 redes sociais de uma vez.",
   "serve_en": "Publishes and schedules posts on 15 social networks at once.",
   "no_repo": "skills/terceiros/upload-post"
@@ -1330,6 +1418,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Monta relatórios de negócio com métricas confiáveis.",
   "serve_en": "Builds business reports with reliable metrics.",
   "no_repo": "skills/agency-analytics-reporting"
@@ -1345,6 +1434,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Analisa caixa, custos e cenários financeiros da empresa.",
   "serve_en": "Analyzes a company's cash, costs and financial scenarios.",
   "no_repo": "skills/agency-financial-analysis"
@@ -1360,6 +1450,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Planeja perfil, calendário e legendas do Instagram.",
   "serve_en": "Plans Instagram profile, calendar and captions.",
   "no_repo": "skills/agency-instagram-curation"
@@ -1375,6 +1466,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Revisa a interface sem quebrar o visual que já existe.",
   "serve_en": "Reviews an interface without breaking the existing look.",
   "no_repo": "skills/agency-interface-design"
@@ -1390,6 +1482,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Planeja conteúdo e campanhas com público e oferta.",
   "serve_en": "Plans content and campaigns around audience and offer.",
   "no_repo": "skills/agency-marketing-strategy"
@@ -1405,6 +1498,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Mapeia processos, gargalos e responsáveis da operação.",
   "serve_en": "Maps processes, bottlenecks and owners in operations.",
   "no_repo": "skills/agency-operations-planning"
@@ -1420,6 +1514,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Diagnostica e planeja anúncios pagos.",
   "serve_en": "Diagnoses and plans paid ads.",
   "no_repo": "skills/agency-paid-media"
@@ -1435,6 +1530,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Qualifica clientes e responde objeções em vendas.",
   "serve_en": "Qualifies leads and handles objections in sales.",
   "no_repo": "skills/agency-sales-discovery"
@@ -1450,6 +1546,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": null,
   "serve": "Revisa a segurança de apps e agentes.",
   "serve_en": "Reviews the security of apps and agents.",
   "no_repo": "skills/agency-security-review"
@@ -1465,6 +1562,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Prepara a entrega final do trabalho para o cliente.",
   "serve_en": "Packages the final handover of work to a client.",
   "no_repo": "skills/delivery-client-handovers"
@@ -1480,6 +1578,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Organiza o início de um projeto com o cliente.",
   "serve_en": "Organizes the kickoff of a client project.",
   "no_repo": "skills/delivery-client-onboarding"
@@ -1495,6 +1594,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Divide a entrega em etapas com prazos e responsáveis.",
   "serve_en": "Breaks delivery into milestones with dates and owners.",
   "no_repo": "skills/delivery-milestone-planning"
@@ -1510,6 +1610,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve o briefing do projeto com critérios de aceite.",
   "serve_en": "Writes a project brief with acceptance criteria.",
   "no_repo": "skills/delivery-project-briefs"
@@ -1525,6 +1626,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Confere uma entrega contra o que foi combinado.",
   "serve_en": "Checks a deliverable against what was agreed.",
   "no_repo": "skills/delivery-quality-checks"
@@ -1540,6 +1642,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Revisa uma decisão: o que manter, mudar ou parar.",
   "serve_en": "Reviews a decision: what to keep, change or stop.",
   "no_repo": "skills/strategy-decision-reviews"
@@ -1555,6 +1658,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Planeja um teste pequeno para validar uma ideia.",
   "serve_en": "Plans a small experiment to validate an idea.",
   "no_repo": "skills/strategy-experiment-planning"
@@ -1570,6 +1674,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Define o posicionamento da sua oferta.",
   "serve_en": "Defines your offer's positioning.",
   "no_repo": "skills/strategy-offer-positioning"
@@ -1585,6 +1690,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Prioriza opções com critérios claros.",
   "serve_en": "Prioritizes options with clear criteria.",
   "no_repo": "skills/strategy-priority-scoring"
@@ -1600,6 +1706,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Transforma uma meta em plano do trimestre.",
   "serve_en": "Turns a goal into a quarterly plan.",
   "no_repo": "skills/strategy-quarterly-planning"
@@ -1615,6 +1722,7 @@
   "por_que": "Calcular CBS/IBS da reforma tributária com a ferramenta oficial da Receita, de graça. Roda localmente (Java ou Docker); bom para sistemas que emitem nota.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 1420,
   "serve": "Calcula CBS/IBS da reforma tributária (oficial da Receita).",
   "serve_en": "Calculates Brazil's new CBS/IBS taxes (official Receita Federal tool).",
   "no_repo": ""
@@ -1630,6 +1738,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Compara o gasto real com o orçamento.",
   "serve_en": "Compares actual spending with the budget.",
   "no_repo": "skills/finance-budget-comparisons"
@@ -1645,6 +1754,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Resume entradas e saídas de caixa por período.",
   "serve_en": "Summarizes cash in and out by period.",
   "no_repo": "skills/finance-cash-summaries"
@@ -1660,6 +1770,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Revisa despesas e aponta duplicadas ou estranhas.",
   "serve_en": "Reviews expenses and flags duplicates or oddities.",
   "no_repo": "skills/finance-expense-review"
@@ -1675,6 +1786,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Acompanha faturas, vencimentos e atrasos.",
   "serve_en": "Tracks invoices, due dates and overdue amounts.",
   "no_repo": "skills/finance-invoice-tracking"
@@ -1690,6 +1802,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Calcula a margem de lucro de cada projeto.",
   "serve_en": "Calculates each project's profit margin.",
   "no_repo": "skills/finance-project-margins"
@@ -1705,6 +1818,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Tira decisões e tarefas das anotações de reunião.",
   "serve_en": "Pulls decisions and tasks from meeting notes.",
   "no_repo": "skills/ops-meeting-actions"
@@ -1720,6 +1834,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Desenha um processo do início ao fim.",
   "serve_en": "Maps a process from start to finish.",
   "no_repo": "skills/ops-process-mapping"
@@ -1735,6 +1850,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve o passo a passo padrão (POP) de uma tarefa.",
   "serve_en": "Writes a standard operating procedure (SOP).",
   "no_repo": "skills/ops-sop-writing"
@@ -1750,6 +1866,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Acha falhas e retrabalho num processo.",
   "serve_en": "Finds gaps and rework in a process.",
   "no_repo": "skills/ops-workflow-checks"
@@ -1765,6 +1882,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Distribui tarefas conforme a capacidade da equipe.",
   "serve_en": "Plans tasks against team capacity.",
   "no_repo": "skills/ops-workload-planning"
@@ -1780,6 +1898,7 @@
   "licenca": "Apache-2.0 + termos extras",
   "link": "https://github.com/superdesigndev/treg/tree/main/skills/doomscroll",
   "pago": true,
+  "estrelas": 10947,
   "serve": "Mostra o que vale a pena sobre um assunto nas redes, sem você rolar o feed.",
   "serve_en": "Shows what's worth seeing about a topic across social media, so you don't scroll.",
   "no_repo": ""
@@ -1795,6 +1914,7 @@
   "por_que": "Simular cenários (\"e se lançarmos isso?\") antes de decidir. Open source: precisa de Docker e de um modelo de IA, que pode ser local (Ollama) ou grátis, e do Zep, que tem cota mensal grátis. Licença AGPL-3.0.",
   "licenca": "AGPL-3.0",
   "pago": false,
+  "estrelas": 88245,
   "serve": "Simula cenários com milhares de agentes para prever resultados.",
   "serve_en": "Simulates scenarios with thousands of agents to forecast outcomes.",
   "no_repo": ""
@@ -1810,6 +1930,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Compara concorrentes com fontes atuais.",
   "serve_en": "Compares competitors using current sources.",
   "no_repo": "skills/research-competitor-research"
@@ -1825,6 +1946,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Extrai as palavras e objeções que seus clientes usam.",
   "serve_en": "Extracts the words and objections your customers use.",
   "no_repo": "skills/research-customer-language"
@@ -1840,6 +1962,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Pesquisa um mercado com fontes datadas.",
   "serve_en": "Researches a market with dated sources.",
   "no_repo": "skills/research-market-scans"
@@ -1855,6 +1978,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Transforma pesquisa em oportunidades para testar.",
   "serve_en": "Turns research into opportunities worth testing.",
   "no_repo": "skills/research-opportunity-briefs"
@@ -1870,6 +1994,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Confere se uma afirmação bate com a fonte original.",
   "serve_en": "Checks claims against their original sources.",
   "no_repo": "skills/research-source-verification"
@@ -1885,6 +2010,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 158,
   "serve": "Descobre por que uma sessão de trabalho do Claude deu errado.",
   "serve_en": "Finds out why a Claude work session went wrong.",
   "no_repo": ""
@@ -1900,6 +2026,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Divide tarefas independentes entre vários agentes.",
   "serve_en": "Splits independent tasks across several agents.",
   "no_repo": "skills/terceiros/dispatching-parallel-agents"
@@ -1915,6 +2042,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Executa um plano de implementação passo a passo.",
   "serve_en": "Executes an implementation plan step by step.",
   "no_repo": "skills/terceiros/executing-plans"
@@ -1930,6 +2058,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Fecha uma branch: testes, merge ou PR.",
   "serve_en": "Wraps up a branch: tests, merge or PR.",
   "no_repo": "skills/terceiros/finishing-a-development-branch"
@@ -1945,6 +2074,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Avalia comentários de revisão antes de aplicar.",
   "serve_en": "Evaluates code review feedback before applying it.",
   "no_repo": "skills/terceiros/receiving-code-review"
@@ -1960,6 +2090,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Pede revisão do código antes de juntar.",
   "serve_en": "Requests a code review before merging.",
   "no_repo": "skills/terceiros/requesting-code-review"
@@ -1975,6 +2106,7 @@
   "por_que": "Automatizar um site que não tem API (seu ou com permissão). Skill: npx skills add kalil0321/reverse-api-engineer; ferramenta: uv tool install reverse-api-engineer.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 5597,
   "serve": "Cria uma API para um site que não tem.",
   "serve_en": "Builds an API client for a site that has none.",
   "no_repo": ""
@@ -1990,6 +2122,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Implementa um plano usando subagentes por tarefa.",
   "serve_en": "Implements a plan with one subagent per task.",
   "no_repo": "skills/terceiros/subagent-driven-development"
@@ -2005,6 +2138,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Escreve o teste antes do código.",
   "serve_en": "Writes the test before the code.",
   "no_repo": "skills/terceiros/test-driven-development"
@@ -2020,6 +2154,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Isola cada trabalho numa cópia separada do projeto.",
   "serve_en": "Isolates each piece of work in a separate project copy.",
   "no_repo": "skills/terceiros/using-git-worktrees"
@@ -2035,6 +2170,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Escreve um plano detalhado antes de programar.",
   "serve_en": "Writes a detailed plan before coding.",
   "no_repo": "skills/terceiros/writing-plans"
@@ -2050,6 +2186,7 @@
   "por_que": "",
   "licenca": "LICENSE file",
   "pago": false,
+  "estrelas": 338331,
   "serve": "Ensina a escrever e testar skills novas.",
   "serve_en": "Teaches how to write and test new skills.",
   "no_repo": "skills/terceiros/writing-skills"
@@ -2065,6 +2202,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 8882,
   "serve": "Revisa a segurança das mudanças de código de um PR.",
   "serve_en": "Security review of the code changes in a PR.",
   "no_repo": "skills/terceiros/differential-review"
@@ -2080,6 +2218,7 @@
   "por_que": "",
   "licenca": "Apache-2.0",
   "pago": false,
+  "estrelas": 80564,
   "serve": "Acha falhas de segurança no código e prova cada uma.",
   "serve_en": "Finds security flaws in code and proves each one.",
   "no_repo": "skills/terceiros/find-security-vulnerabilities-in-code"
@@ -2095,6 +2234,7 @@
   "por_que": "",
   "licenca": "Apache-2.0",
   "pago": false,
+  "estrelas": 80564,
   "serve": "Corrige falhas achadas pelo Strix e confirma a correção.",
   "serve_en": "Fixes flaws found by Strix and confirms each fix.",
   "no_repo": "skills/terceiros/fix-security-vulnerabilities-with-strix"
@@ -2110,6 +2250,7 @@
   "por_que": "Um time de pentest com IA para testar a segurança do SEU site ou app. Só use em sistemas seus ou com autorização por escrito. Precisa de Docker e chave de API de um modelo.",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 36259,
   "serve": "Agentes de IA que testam a segurança do seu sistema (pentest).",
   "serve_en": "AI agents that pentest your own systems.",
   "no_repo": ""
@@ -2125,6 +2266,7 @@
   "por_que": "Para entender por dentro um app, site ou programa (seu ou com autorização). Instale: npx rea-agents setup (precisa do Node.js; pode instalar Ghidra/Hopper para análise de binários).",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 500306,
   "serve": "Engenharia reversa: entende como um app ou programa funciona.",
   "serve_en": "Reverse engineering: understand how an app or program works.",
   "no_repo": ""
@@ -2140,6 +2282,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Cria agentes de IA na Cloudflare.",
   "serve_en": "Builds AI agents on Cloudflare.",
   "no_repo": "skills/terceiros/agents-sdk"
@@ -2155,6 +2298,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Fluxos de dados e análises na Cloudflare (Basin).",
   "serve_en": "Data pipelines and analytics on Cloudflare (Basin).",
   "no_repo": "skills/terceiros/basin"
@@ -2170,6 +2314,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Usa a linha de comando oficial da Cloudflare.",
   "serve_en": "Uses Cloudflare's official command line.",
   "no_repo": "skills/terceiros/cf-cli"
@@ -2185,6 +2330,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Ajuda a escolher o produto certo da Cloudflare.",
   "serve_en": "Helps choose the right Cloudflare product.",
   "no_repo": "skills/terceiros/cloudflare"
@@ -2200,6 +2346,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Envio e roteamento de e-mails pela Cloudflare.",
   "serve_en": "Email sending and routing with Cloudflare.",
   "no_repo": "skills/terceiros/cloudflare-email-service"
@@ -2215,6 +2362,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Configura segurança de rede Zero Trust da Cloudflare.",
   "serve_en": "Sets up Cloudflare Zero Trust network security.",
   "no_repo": "skills/terceiros/cloudflare-one"
@@ -2230,6 +2378,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Planeja migrar VPN ou firewall para a Cloudflare One.",
   "serve_en": "Plans migrating VPN or firewall to Cloudflare One.",
   "no_repo": "skills/terceiros/cloudflare-one-migrations"
@@ -2245,6 +2394,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Guarda estado e coordena dados na Cloudflare.",
   "serve_en": "Stores state and coordinates data on Cloudflare.",
   "no_repo": "skills/terceiros/durable-objects"
@@ -2260,6 +2410,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Workers que rodam dentro das regras do Gateway da Cloudflare.",
   "serve_en": "Workers that run inside Cloudflare Gateway policies.",
   "no_repo": "skills/terceiros/gateway-workers"
@@ -2275,6 +2426,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Logs e filas de eventos duráveis na Cloudflare (K2).",
   "serve_en": "Durable logs and event streams on Cloudflare (K2).",
   "no_repo": "skills/terceiros/k2"
@@ -2290,6 +2442,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Publica sites Next.js na Cloudflare.",
   "serve_en": "Deploys Next.js sites on Cloudflare.",
   "no_repo": "skills/terceiros/nextjs-on-cloudflare"
@@ -2305,6 +2458,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Migra apps de Sandbox da Cloudflare para a versão nova.",
   "serve_en": "Migrates Cloudflare Sandbox apps to the new version.",
   "no_repo": "skills/terceiros/sandbox-migrate-to-next"
@@ -2320,6 +2474,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Cria apps com a nova Sandbox da Cloudflare.",
   "serve_en": "Builds apps with the new Cloudflare Sandbox.",
   "no_repo": "skills/terceiros/sandbox-next"
@@ -2335,6 +2490,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Cria apps com a Sandbox estável da Cloudflare.",
   "serve_en": "Builds apps with the stable Cloudflare Sandbox.",
   "no_repo": "skills/terceiros/sandbox-stable"
@@ -2350,6 +2506,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Coloca verificação anti-robô (Turnstile) no seu site.",
   "serve_en": "Adds Turnstile anti-bot verification to your site.",
   "no_repo": "skills/terceiros/turnstile-spin"
@@ -2365,6 +2522,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Deixa o site mais rápido (Core Web Vitals, Lighthouse).",
   "serve_en": "Makes your site faster (Core Web Vitals, Lighthouse).",
   "no_repo": "skills/terceiros/web-perf"
@@ -2380,6 +2538,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Boas práticas para Workers da Cloudflare em produção.",
   "serve_en": "Best practices for Cloudflare Workers in production.",
   "no_repo": "skills/terceiros/workers-best-practices"
@@ -2395,6 +2554,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Acha o que deixa um Worker lento ou pesado.",
   "serve_en": "Finds what makes a Worker slow or heavy.",
   "no_repo": "skills/terceiros/workers-profiling"
@@ -2410,6 +2570,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 3681,
   "serve": "Usa o Wrangler para rodar e publicar projetos da Cloudflare.",
   "serve_en": "Uses Wrangler to run and deploy Cloudflare projects.",
   "no_repo": "skills/terceiros/wrangler"
@@ -2425,6 +2586,7 @@
   "por_que": "",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 8790,
   "serve": "Busca empresas, contatos e avaliações no Google Maps.",
   "serve_en": "Finds businesses, contacts and reviews on Google Maps.",
   "no_repo": "skills/terceiros/google-maps-scraper"
@@ -2440,6 +2602,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve o primeiro e-mail para um possível cliente.",
   "serve_en": "Writes a first email to a prospect.",
   "no_repo": "skills/sales-cold-outreach"
@@ -2455,6 +2618,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Prepara as perguntas para uma reunião de vendas.",
   "serve_en": "Prepares questions for a sales discovery call.",
   "no_repo": "skills/sales-discovery-prep"
@@ -2470,6 +2634,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve follow-ups ligados à conversa real.",
   "serve_en": "Writes follow-ups tied to the actual conversation.",
   "no_repo": "skills/sales-follow-up-sequences"
@@ -2485,6 +2650,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Avalia se um contato tem perfil de cliente.",
   "serve_en": "Scores whether a lead fits your ideal customer.",
   "no_repo": "skills/sales-lead-qualification"
@@ -2500,6 +2666,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escreve a proposta comercial a partir da reunião.",
   "serve_en": "Drafts a sales proposal from call notes.",
   "no_repo": "skills/sales-proposal-drafting"
@@ -2515,6 +2682,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Pesquisa um possível cliente antes do contato.",
   "serve_en": "Researches a prospect before reaching out.",
   "no_repo": "skills/sales-prospect-research"
@@ -2530,6 +2698,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação 3D de um produto se desmontando em camadas.",
   "serve_en": "3D exploded-view animation of a product.",
   "no_repo": "skills/terceiros/breakdown"
@@ -2545,6 +2714,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 73811,
   "serve": "Controla o Blender (3D) pela linha de comando.",
   "serve_en": "Controls Blender (3D) from the command line.",
   "no_repo": "skills/terceiros/cli-anything-blender"
@@ -2560,6 +2730,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 73811,
   "serve": "Encontra ferramentas de linha de comando para softwares profissionais.",
   "serve_en": "Finds command-line tools for professional software.",
   "no_repo": "skills/terceiros/cli-hub-meta-skill"
@@ -2575,6 +2746,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Corta pausas e silêncios de um vídeo de fala.",
   "serve_en": "Cuts pauses and silences from a talking video.",
   "no_repo": "skills/corte-de-pausas"
@@ -2590,6 +2762,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação minimalista preto e branco no estilo Dan Koe.",
   "serve_en": "Minimal black-and-white animation in Dan Koe style.",
   "no_repo": "skills/terceiros/dan-koe"
@@ -2605,6 +2778,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Produz vídeo narrado completo para canal sem rosto.",
   "serve_en": "Produces a full narrated video for a faceless channel.",
   "no_repo": ""
@@ -2620,6 +2794,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação de gráfico de linha com número subindo.",
   "serve_en": "Line-graph animation with a counting number.",
   "no_repo": "skills/terceiros/graph"
@@ -2635,6 +2810,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Referência de animação GSAP para HyperFrames.",
   "serve_en": "GSAP animation reference for HyperFrames.",
   "no_repo": ""
@@ -2650,6 +2826,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Comandos do HyperFrames: criar, revisar e renderizar vídeos.",
   "serve_en": "HyperFrames commands: create, check and render videos.",
   "no_repo": "skills/terceiros/hyperframes-cli"
@@ -2665,6 +2842,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Instala blocos e componentes prontos no HyperFrames.",
   "serve_en": "Installs ready-made blocks and components in HyperFrames.",
   "no_repo": "skills/terceiros/hyperframes-registry"
@@ -2680,6 +2858,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Escolhe uma imagem grátis para cada frase da narração.",
   "serve_en": "Picks a free image for each sentence of the narration.",
   "no_repo": "skills/imagem-por-frase"
@@ -2695,6 +2874,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Cena de explicação no espaço, no estilo Kurzgesagt.",
   "serve_en": "Space explainer shot in Kurzgesagt style.",
   "no_repo": "skills/terceiros/kurzgesagt"
@@ -2710,6 +2890,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Gera legenda sincronizada com a fala.",
   "serve_en": "Generates captions synced with the speech.",
   "no_repo": "skills/legenda-no-tempo"
@@ -2725,6 +2906,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 29973,
   "serve": "Dirige um curta feito em código em estilos artísticos.",
   "serve_en": "Directs a code-made short film in artistic styles.",
   "no_repo": ""
@@ -2740,6 +2922,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação 3D retrô estilo PS1/N64.",
   "serve_en": "Retro PS1/N64-style low-poly 3D animation.",
   "no_repo": "skills/terceiros/low-poly"
@@ -2755,6 +2938,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação 3D de mapa com rota sendo desenhada.",
   "serve_en": "3D map animation with a route drawing itself.",
   "no_repo": "skills/terceiros/map-route"
@@ -2770,6 +2954,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Busca ou cria música, sons, imagens e voz para vídeos.",
   "serve_en": "Finds or makes music, sounds, images and voice for videos.",
   "no_repo": "skills/terceiros/media-use"
@@ -2785,6 +2970,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação em blocos no estilo Minecraft.",
   "serve_en": "Minecraft-style blocky voxel animation.",
   "no_repo": "skills/terceiros/minecraft"
@@ -2800,6 +2986,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Animação minimalista de linhas em preto e branco.",
   "serve_en": "Minimal black-and-white line-art animation.",
   "no_repo": "skills/terceiros/minimalistic-graphics"
@@ -2815,6 +3002,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Gera narração pronta para vídeo, com voz consistente.",
   "serve_en": "Produces video-ready narration with a consistent voice.",
   "no_repo": ""
@@ -2830,6 +3018,7 @@
   "por_que": "O agente busca sons e imagens abertos sem instalar nada: https://api.openverse.org/v1/audio/?q=whoosh. Confira a licença de cada arquivo (evite NC em anúncios).",
   "licenca": "MIT",
   "pago": false,
+  "estrelas": 1187,
   "serve": "Busca e baixa áudios e imagens livres (Creative Commons).",
   "serve_en": "Searches and downloads free Creative Commons audio and images.",
   "no_repo": ""
@@ -2845,6 +3034,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Monta o projeto do Premiere de um vídeo já cortado.",
   "serve_en": "Builds the Premiere project of an already cut video.",
   "no_repo": "skills/projeto-premiere"
@@ -2860,6 +3050,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Transcreve e anima legendas no Remotion.",
   "serve_en": "Transcribes and animates captions in Remotion.",
   "no_repo": ""
@@ -2875,6 +3066,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Cria um vídeo novo no Remotion.",
   "serve_en": "Creates a new Remotion video.",
   "no_repo": ""
@@ -2890,6 +3082,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Pesquisa a documentação do Remotion.",
   "serve_en": "Searches the Remotion documentation.",
   "no_repo": ""
@@ -2905,6 +3098,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Organiza vídeos do Remotion para serem interativos.",
   "serve_en": "Structures Remotion videos for interactivity.",
   "no_repo": ""
@@ -2920,6 +3114,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Animações de mapa no Remotion.",
   "serve_en": "Map animations in Remotion.",
   "no_repo": ""
@@ -2935,6 +3130,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Boas práticas de conteúdo e efeitos no Remotion.",
   "serve_en": "Content and effects best practices in Remotion.",
   "no_repo": ""
@@ -2950,6 +3146,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Trabalha com arquivos de áudio e vídeo no Remotion.",
   "serve_en": "Works with audio and video files in Remotion.",
   "no_repo": ""
@@ -2965,6 +3162,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Exporta (renderiza) um vídeo do Remotion.",
   "serve_en": "Exports (renders) a Remotion video.",
   "no_repo": ""
@@ -2980,6 +3178,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Cria um app de vídeo com Remotion.",
   "serve_en": "Builds a video app with Remotion.",
   "no_repo": ""
@@ -2995,6 +3194,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Abre a prévia de um vídeo do Remotion.",
   "serve_en": "Previews a Remotion video.",
   "no_repo": ""
@@ -3010,6 +3210,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 9444,
   "serve": "Atualiza o Remotion e os pacotes ligados a ele.",
   "serve_en": "Upgrades Remotion and related packages.",
   "no_repo": ""
@@ -3025,6 +3226,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Recria qualquer vídeo como projeto editável do HyperFrames.",
   "serve_en": "Rebuilds any video as an editable HyperFrames project.",
   "no_repo": "skills/terceiros/reverse-any-video"
@@ -3040,6 +3242,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Vídeo explicativo com bonequinhos de palito animados.",
   "serve_en": "Animated stick-figure explainer video.",
   "no_repo": "skills/terceiros/stick-figure"
@@ -3055,6 +3258,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Faz um episódio novo num estilo de vídeo já aprovado.",
   "serve_en": "Makes a new episode in a proven video style.",
   "no_repo": "skills/terceiros/style-sampling"
@@ -3070,6 +3274,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Grava legendas sincronizadas dentro do vídeo.",
   "serve_en": "Burns timed subtitles into a video.",
   "no_repo": ""
@@ -3085,6 +3290,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": null,
   "serve": "Transforma vídeo deitado em vertical para Reels/TikTok.",
   "serve_en": "Turns a horizontal video into vertical for Reels/TikTok.",
   "no_repo": "skills/video-vertical"
@@ -3100,6 +3306,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 106259,
   "serve": "Captura um site e transforma em vídeo.",
   "serve_en": "Captures a website and turns it into a video.",
   "no_repo": ""
@@ -3115,6 +3322,7 @@
   "por_que": "Enviar vídeos e mexer em playlists pelo Claude. Projeto pequeno e sem licença: só link, e revise antes. Exige criar credenciais OAuth no Google Cloud (nunca cole no chat).",
   "licenca": "sem licença",
   "pago": false,
+  "estrelas": 14,
   "serve": "Envia vídeos e organiza playlists no YouTube pela API.",
   "serve_en": "Uploads videos and manages playlists on YouTube via the API.",
   "no_repo": ""
@@ -3130,6 +3338,7 @@
   "por_que": "",
   "licenca": "",
   "pago": false,
+  "estrelas": 2855,
   "serve": "Vídeo curto 3D de \"e se...\" em código (three.js).",
   "serve_en": "Short 3D \"what if\" explainer made in code (three.js).",
   "no_repo": "skills/terceiros/zach-d-films"

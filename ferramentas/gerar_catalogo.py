@@ -117,6 +117,11 @@ out=[_x for _x in out if _x['nome'] not in DUPLICADAS]
 # Ferramentas que cobram para usar (créditos, API ou plano): ganham a etiqueta "pago" no site
 PAGOS={'doomscroll'}  # open source que roda com modelo local/grátis NÃO entra aqui
 for _x in out: _x['pago']=_x['nome'] in PAGOS
+# Estrelas do GitHub do repositório de origem (ferramentas/buscar_estrelas.py). Skills próprias ficam sem número.
+_estrelas=__import__("json").load(open('ferramentas/estrelas.json',encoding='utf-8')) if os.path.exists('ferramentas/estrelas.json') else {'repos':{}}
+for _x in out:
+    _r=_x['origem'] if _x['tipo']!='proprio' else None
+    _x['estrelas']=_estrelas['repos'].get(_r) if _r else None
 # "para que serve": frase curta em PT e EN para TODAS as skills (ferramentas/para_que_serve.json)
 import json as _json
 _serve=_json.load(open('ferramentas/para_que_serve.json',encoding='utf-8'))

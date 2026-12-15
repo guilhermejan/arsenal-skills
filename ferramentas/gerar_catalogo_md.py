@@ -12,7 +12,7 @@ cats=sorted({x['categoria'] for x in c})
 for cat in cats:
     xs=[x for x in c if x['categoria']==cat]
     L+=['',f'## {cat} ({len(xs)})','','| Skill | Para que serve | Origem |','|---|---|---|']
-    for x in sorted(xs,key=lambda x:x['nome']):
+    for x in sorted(xs,key=lambda x:(-(x.get('estrelas') if x.get('estrelas') is not None else -1),x['nome'])):
         d=(x.get('serve') or x['descricao']).replace('|','/'); d=d if len(d)<180 else d[:177].rsplit(' ',1)[0]+'…'
-        L.append(f"| `{x['nome']}`{' **(pago)**' if x.get('pago') else ''} | {d} | {orig(x)} |")
+        L.append(f"| `{x['nome']}`{' **(pago)**' if x.get('pago') else ''}{(' ⭐ ' + format(x['estrelas'], ',').replace(',', '.')) if x.get('estrelas') is not None else ''} | {d} | {orig(x)} |")
 open('CATALOGO.md','w',encoding='utf-8').write('\n'.join(L)+'\n'); print(len(cats),'categorias')
