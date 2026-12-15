@@ -33,3 +33,17 @@ Publicado em 15/12/2026.
 - **Varredura de dados pessoais no clone público:**
   - nenhum nome, e-mail, telefone, caminho local ou segredo;
   - o único identificador é o usuário `guilhermejan` nos links do repositório.
+
+## Publicação 2 (15/12/2026): guia do cérebro, 5 skills novas e novo slogan
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:** PRs #1, #2 e #3 juntados na `main` (commit `53dc111`).
+- **Vercel:** `site/publicar/` gerado a partir da `main` e publicado em https://claudestartshere.vercel.app.
+- **Conferido no ar:**
+  - `/`, `/instalar.md`, `/cerebro.md`, `/catalogo.json` e `/llms.txt` respondem 200;
+  - o slogan "iniciante ou não" aparece no site;
+  - a seção "Monte seu cérebro" está no site;
+  - o catálogo tem 196 skills, incluindo `stitch-skills`, `video-shotcraft`, `knowledge-work-plugins`, `obsidian-skills`, `marketingskills` e `ecc`;
+  - o roteiro tem o passo 3b (cérebro);
+  - nenhum dado pessoal na página.
