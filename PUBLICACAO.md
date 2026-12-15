@@ -59,3 +59,17 @@ Aprovada pelo dono em 15/12/2026 ("Sim, publica").
   - o catálogo tem 197 skills, com `rea` na categoria Segurança;
   - o roteiro tem a orientação sobre o `rea-agents setup`;
   - o topo mostra "as 197 skills mais úteis".
+
+## Publicação 4 (15/12/2026): site e repositório em inglês, idioma automático
+
+Aprovada pelo dono em 15/12/2026 ("Sim, publica").
+
+- **GitHub:**
+  - PRs #6 e #7 juntados na `main` (commit `d3ba102`).
+  - Descrição do repositório trocada para o inglês.
+- **Vercel:** publicados `/en/` e `/pt/`. A raiz `/` é um rewrite pelo `Accept-Language`: quem pede `pt*` recebe PT; os demais, EN.
+- **Conferido no ar:**
+  - `Accept-Language` `pt-BR` → PT; `en-US` → EN; `es-ES` → EN; sem cabeçalho → EN;
+  - `/en/`, `/pt/`, `instalar.md`, `cerebro.md`, `catalogo.json` e `llms.txt` respondem 200;
+  - o catálogo tem 202 skills, 155 com cópia no repositório (`no_repo` corrigido);
+  - nenhum dado pessoal na página em inglês.
